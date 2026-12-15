@@ -1,0 +1,18 @@
+init|p|
+best|hide|
+css|no1|border-bottom-color:#8000FF !important; color:#FFFFFF !important;
+css|no2|border-bottom-color:#00FF00 !important; color:#000000 !important;
+css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center;
+effects||Mostrar Efectos
+comments||Comentarios
+title1||
+title2||Sesión
+dyn1|text|
+light|lf|
+wth1||
+wth2||
+wth3||
+track||Pista Principal (1560m)
+com||<p><b>23:57</b><span data-flag="chequered"></span>Llegada</p>
+grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="22" data-min="16">Piloto</td><td data-id="c6" data-type="s1" data-pr="3" data-width="8" data-min="6">S1</td><td data-id="c7" data-type="s2" data-pr="3" data-width="8" data-min="6">S2</td><td data-id="c8" data-type="s3" data-pr="3" data-width="8" data-min="6">S3</td><td data-id="c9" data-type="llp" data-pr="2" data-width="12" data-min="7">Última vuelta</td><td data-id="c10" data-type="blp" data-pr="1" data-width="12" data-min="7">Mejor vuelta</td><td data-id="c11" data-type="gap" data-pr="4" data-width="8" data-min="7">Gap</td><td data-id="c12" data-type="tlp" data-pr="5" data-width="4" data-min="4">Vueltas</td><td data-id="c13" data-type="pit" data-pr="2" data-width="6" data-min="4">Pits</td><td data-id="c14" data-type="" data-pr="6" data-width="7" data-min="5">Penalización</td></tr><tr data-id="r2298" data-pos="1"><td data-id="r2298c1" class="gf"></td><td data-id="r2298c2" class="sf"></td><td class="rk"><div><p data-id="r2298c3" class="">1</p></div></td><td class="no"><div data-id="r2298c4" class="no1">1</div></td><td data-id="r2298c5" class="dr">PUL EQUIPO A</td><td data-id="r2298c6" class="ib">12.497</td><td data-id="r2298c7" class="ib">14.097</td><td data-id="r2298c8" class="ib">7.244</td><td data-id="r2298c9" class="tb">33.838</td><td data-id="r2298c10" class="ib">33.838</td><td data-id="r2298c11" class="in"></td><td data-id="r2298c12" class="in">9</td><td data-id="r2298c13" class="in">1</td><td data-id="r2298c14" class=""></td></tr><tr data-id="r2299" data-pos="2"><td data-id="r2299c1" class="gl"></td><td data-id="r2299c2" class="sf"></td><td class="rk"><div><p data-id="r2299c3" class="">2</p></div></td><td class="no"><div data-id="r2299c4" class="no1">2</div></td><td data-id="r2299c5" class="dr">PUL EQUIPO B</td><td data-id="r2299c6" class="ib">12.833</td><td data-id="r2299c7" class="ib">14.517</td><td data-id="r2299c8" class="ib">7.451</td><td data-id="r2299c9" class="tn">34.833</td><td data-id="r2299c10" class="ib">34.801</td><td data-id="r2299c11" class="in">0.963</td><td data-id="r2299c12" class="in">12</td><td data-id="r2299c13" class="in"></td><td data-id="r2299c14" class=""></td></tr></tbody>
+msg||

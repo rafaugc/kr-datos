@@ -1,0 +1,111 @@
+[
+ {
+  "slug": "ariza-racing-circuit",
+  "nombre": "Ariza Racing Circuit",
+  "tz": "Europe/Madrid",
+  "grabar": true,
+  "url": "https://www.apex-timing.com/live-timing/ariza-racing-circuit/index.html",
+  "lat": 40.0661,
+  "lon": -4.1938
+ },
+ {
+  "slug": "circuito-dr7",
+  "nombre": "DR7",
+  "tz": "Europe/Madrid",
+  "grabar": true,
+  "url": "https://live.apex-timing.com/circuito-dr7/",
+  "lat": 40.0198,
+  "lon": -3.0272
+ },
+ {
+  "slug": "grancanaria-karting",
+  "nombre": "Gran Karting Club (Gran Canaria)",
+  "tz": "Atlantic/Canary",
+  "grabar": true,
+  "url": "https://live.apex-timing.com/grancanaria-karting/",
+  "lat": 27.8,
+  "lon": -15.5
+ },
+ {
+  "slug": "henakart",
+  "nombre": "Henakart",
+  "tz": "Europe/Madrid",
+  "grabar": true,
+  "url": "https://www.apex-timing.com/live-timing/henakart/index.html",
+  "lat": 40.4288,
+  "lon": -3.4437
+ },
+ {
+  "slug": "karting-cabanillas",
+  "nombre": "Karting Cabanillas",
+  "url": "https://live.apex-timing.com/karting-cabanillas/index.html",
+  "tz": "Europe/Madrid",
+  "grabar": true,
+  "lat": 40.6292,
+  "lon": -3.2459
+ },
+ {
+  "slug": "karting-campillos",
+  "nombre": "Karting Campillos",
+  "tz": "Europe/Madrid",
+  "grabar": true,
+  "port": 9373,
+  "port_fijo": true,
+  "lat": 37.05,
+  "lon": -4.86
+ },
+ {
+  "slug": "karting-los-santos",
+  "nombre": "Karting Los Santos",
+  "url": "https://www.apex-timing.com/live-timing/karting-lossantos/index.html",
+  "tz": "Europe/Madrid",
+  "grabar": true,
+  "lat": 40.4943,
+  "lon": -3.2508
+ },
+ {
+  "slug": "karting-rivas",
+  "nombre": "Karting Rivas",
+  "tz": "Europe/Madrid",
+  "grabar": true,
+  "url": "https://www.apex-timing.com/live-timing/karting-rivas/index.html",
+  "lat": 40.36,
+  "lon": -3.52
+ },
+ {
+  "slug": "karting-sevilla",
+  "nombre": "Karting Sevilla",
+  "tz": "Europe/Madrid",
+  "grabar": true,
+  "url": "https://www.apex-timing.com/live-timing/karting-sevilla/index.html",
+  "lat": 37.39,
+  "lon": -5.98
+ },
+ {
+  "slug": "karting-vendrell",
+  "nombre": "Karting Vendrell",
+  "tz": "Europe/Madrid",
+  "grabar": true,
+  "url": "https://www.apex-timing.com/live-timing/karting-vendrell/index.html",
+  "lat": 41.22,
+  "lon": 1.53
+ },
+ {
+  "slug": "kartodromo-lucas-guerrero",
+  "nombre": "Kartódromo Lucas Guerrero",
+  "tz": "Europe/Madrid",
+  "grabar": true,
+  "url": "https://www.apex-timing.com/live-timing/kartodromo-lucas-guerrero/index.html",
+  "lat": 39.47,
+  "lon": -0.72
+ },
+ {
+  "slug": "kartodromodeviana",
+  "nombre": "Kartódromo de Viana do Castelo",
+  "tz": "Europe/Lisbon",
+  "grabar": true,
+  "url": "https://www.apex-timing.com/live-timing/kartodromodeviana/index.html",
+  "lat": 41.69,
+  "lon": -8.83
+ }
+]

@@ -1,0 +1,59 @@
+name: Grabar circuitos
+
+# El grabador en marcha lanza él mismo a su sustituto cuando lleva 5 h, ~50 min antes de terminar:
+# así no se pierde nada. El aviso programado de cada 30 min queda de reserva (GitHub lo retrasa o se lo
+# salta a menudo): si ya hay un grabador de hace menos de 5 h, ese turno se cierra solo en segundos.
+# El grabador está siempre atento, pero solo guarda cuando hay vueltas.
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+    inputs:
+      minutos:
+        description: 'Minutos de grabación (para una prueba rápida, pon 5)'
+        default: '350'
+      solo:
+        description: 'Grabar solo estos circuitos (nombres cortos separados por espacios; vacío = todos)'
+        default: ''
+      forzar:
+        description: 'Grabar aunque ya haya otro grabador en marcha'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  grabar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: ¿Hace falta grabar?
+        id: turno
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORZAR: ${{ github.event.inputs.forzar || 'false' }}
+        run: python -m grabador.turno
+      - if: steps.turno.outputs.grabar == 'true'
+        run: pip install -r requirements.txt
+      - name: Grabar
+        if: steps.turno.outputs.grabar == 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "blr-grabador"
+          git config user.email "blr-grabador@users.noreply.github.com"
+          python -m grabador.grabar --minutos "${{ github.event.inputs.minutos || '350' }}" ${{ github.event.inputs.solo && format('--solo {0}', github.event.inputs.solo) || '' }}
+      - name: Guardar copia en bruto (30 días)
+        if: always() && steps.turno.outputs.grabar == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: bruto-${{ github.run_id }}
+          path: raw/
+          retention-days: 30
+          if-no-files-found: ignore

@@ -681,3 +681,14 @@ r106c2|in| ⏎
 r107c2|sr| ⏎ 
 r107c6|tn|1:07.281 ⏎ r107c9|in|8 ⏎ r107|*|67172| ⏎ 
 dyn1|countdown|43861 ⏎ 
+r107c2|in| ⏎ 
+r108c2|sr| ⏎ 
+r108c6|tn|1:02.277 ⏎ r108c9|in|9 ⏎ r108|*|61961| ⏎ 
+r108c2|in| ⏎ 
+dyn1|countdown|13865 ⏎ 
+light|lf| ⏎ com||<p><b>22:20</b><span data-flag="chequered"></span>Llegada</p> ⏎ r105c2|sf| ⏎ dyn1|text| ⏎ 
+r106c2|sf| ⏎ 
+r107c2|sf| ⏎ 
+r108c2|sf| ⏎ 
+r105c6|tn|7:37.233 ⏎ 
+r105c9|in|4 ⏎ r105|*|| ⏎ 

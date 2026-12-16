@@ -1,4 +1,4 @@
-init|p|
+init|r|
 best|hide|
 css|no1|border-bottom-color:#FF8484 !important; color:#000000 !important;
 css|no2|border-bottom-color:#0080FF !important; color:#FFFFFF !important;
@@ -8,13 +8,13 @@ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center;
 effects||Mostrar Efectos
 comments||Comentarios
 title1||
-title2||Sesión 9
-dyn1|text|00:10:00
-light|lr|
+title2||Carrera 8
+dyn1|text|Vuelta 10/10
+light|lf|
 wth1||
 wth2||
 wth3||
 track||Pista Principal (1428m)
-com||
-grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="31" data-min="16">Piloto</td><td data-id="c6" data-type="llp" data-pr="2" data-width="22" data-min="7">Última vuelta</td><td data-id="c7" data-type="blp" data-pr="1" data-width="22" data-min="7">Mejor vuelta</td><td data-id="c8" data-type="gap" data-pr="4" data-width="15" data-min="7">Gap</td><td data-id="c9" data-type="tlp" data-pr="5" data-width="8" data-min="4">Vueltas</td></tr><tr data-id="r5" data-pos="1"><td data-id="r5c1" class="in"></td><td data-id="r5c2" class="in"></td><td class="rk"><div><p data-id="r5c3" class=""></p></div></td><td class="no"><div data-id="r5c4" class="no1">12</div></td><td data-id="r5c5" class="dr">KOKOOK</td><td data-id="r5c6" class=""></td><td data-id="r5c7" class="ib"></td><td data-id="r5c8" class="in"></td><td data-id="r5c9" class="in"></td></tr></tbody>
-msg||
+com||<p><b>15:58</b><span data-flag="chequered"></span>Llegada</p>
+grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="26" data-min="16">Piloto</td><td data-id="c6" data-type="llp" data-pr="2" data-width="18" data-min="7">Última vuelta</td><td data-id="c7" data-type="gap" data-pr="1" data-width="18" data-min="8">Gap</td><td data-id="c8" data-type="int" data-pr="5" data-width="13" data-min="7">Interv.</td><td data-id="c9" data-type="blp" data-pr="6" data-width="15" data-min="7">Mejor vuelta</td><td data-id="c10" data-type="tlp" data-pr="5" data-width="7" data-min="4">Vueltas</td></tr><tr data-id="r8" data-pos="1"><td data-id="r8c1" class="gs"></td><td data-id="r8c2" class="si"></td><td class="rk"><div><p data-id="r8c3" class="">1</p></div></td><td class="no"><div data-id="r8c4" class="no1">18</div></td><td data-id="r8c5" class="dr">ALEXXX</td><td data-id="r8c6" class="tn">1:28.288</td><td data-id="r8c7" class="in">Vuelta 10</td><td data-id="r8c8" class="in"></td><td data-id="r8c9" class="tb">1:26.944</td><td data-id="r8c10" class="in">10</td></tr><tr data-id="r9" data-pos="2"><td data-id="r9c1" class="gs"></td><td data-id="r9c2" class="si"></td><td class="rk"><div><p data-id="r9c3" class="">2</p></div></td><td class="no"><div data-id="r9c4" class="no1">19</div></td><td data-id="r9c5" class="dr">HARPY</td><td data-id="r9c6" class="tn">1:30.320</td><td data-id="r9c7" class="ib">21.238</td><td data-id="r9c8" class="in">21.238</td><td data-id="r9c9" class="in">1:29.278</td><td data-id="r9c10" class="in">10</td></tr></tbody>
+msg||Mejor vuelta : ALEXXX - 1:34.001 (54.69 Km/h)

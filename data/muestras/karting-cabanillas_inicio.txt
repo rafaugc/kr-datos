@@ -818,3 +818,15 @@ r8c6|ti|1:13.569 ⏎ r8c7|ib|1:13.569 ⏎ r8c8|in|8.801 ⏎ r8c9|in|7 ⏎ r8|*|7
 r5c2|sr| ⏎ 
 r5c6|tn|1:16.251 ⏎ r5c9|in|8 ⏎ r5|*|65355| ⏎ 
 r8c2|in| ⏎ 
+r5c2|in| ⏎ 
+r7c2|sr| ⏎ 
+r7c6|tn|1:07.919 ⏎ r7c9|in|8 ⏎ r7|*|67719| ⏎ 
+dyn1|countdown|29360 ⏎ 
+r7c2|in| ⏎ 
+light|lf| ⏎ com||<p><b>12:59</b><span data-flag="chequered"></span>Llegada</p><p><b>12:49</b><span data-flag="green"></span>Start</p> ⏎ 
+dyn1|text| ⏎ 
+r6c2|sf| ⏎ 
+r6c6|tn|1:28.264 ⏎ r6c9|in|8 ⏎ r6|*|| ⏎ 
+r5c2|sf| ⏎ r5c6|tn|1:05.971 ⏎ r5c9|in|9 ⏎ r5|*|| ⏎ 
+r8c2|sf| ⏎ r8c6|tn|1:13.953 ⏎ r8c9|in|8 ⏎ r8|*|| ⏎ 
+r7c1|gf| ⏎ r7c2|sf| ⏎ r7c3||2 ⏎ r7c6|ti|1:06.658 ⏎ r7c7|ib|1:06.658 ⏎ r7c8|in|1.890 ⏎ r7c9|in|9 ⏎ r6c1|gl| ⏎ r6c3||3 ⏎ r6|#|3 ⏎ r7|*|| ⏎ r7|#|2 ⏎ 

@@ -590,11 +590,6 @@ r13c6|ti|1:04.595 ⏎ r13c7|ib|1:04.595 ⏎ r13c8|in|2.297 ⏎ r13c9|in|10 ⏎ r
  ⏎ 
  ⏎ 
  ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
 dyn1|text|00:11:00 ⏎ 
  ⏎ 
  ⏎ 
@@ -726,3 +721,13 @@ r25c6|ti|1:14.194 ⏎ r25c7|ib|1:14.194 ⏎ r25c8|in|18.534 ⏎ r25c9|in|7 ⏎ r
 r26c2|in| ⏎ 
 r28c2|sr| ⏎ 
 r28c6|tb|55.297 ⏎ r28c7|ib|55.297 ⏎ r28c9|in|9 ⏎ r27c8|in|6.057 ⏎ r24c1|gf| ⏎ r24c8|in|7.118 ⏎ r26c1|gl| ⏎ r26c8|in|7.520 ⏎ r25c8|in|18.897 ⏎ r28|*|55297| ⏎ 
+r25c2|in| ⏎ 
+r28c2|in| ⏎ 
+dyn1|countdown|1031 ⏎ 
+light|lf| ⏎ 
+com||<p><b>19:35</b><span data-flag="chequered"></span>Llegada</p><p><b>19:24</b><span data-flag="green"></span>Start</p> ⏎ dyn1|text| ⏎ 
+r27c2|sf| ⏎ 
+r27c6|tn|1:09.315 ⏎ r27c9|in|10 ⏎ r27|*|| ⏎ 
+r24c2|sf| ⏎ r24c6|tn|1:09.990 ⏎ r24c9|in|10 ⏎ r24|*|| ⏎ 
+r26c2|sf| ⏎ r26c6|ti|1:02.699 ⏎ r26c7|ib|1:02.699 ⏎ r26c8|in|7.402 ⏎ r26c9|in|9 ⏎ r26|*|| ⏎ 
+r28c2|sf| ⏎ r28c6|tn|55.663 ⏎ r28c9|in|10 ⏎ r28|*|| ⏎ 

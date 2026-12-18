@@ -681,3 +681,14 @@ r3c1|gs| ⏎
 r3c2|su| ⏎ r3c3||1 ⏎ r3c6|tb|1:02.002 ⏎ r3c7|ib|1:02.002 ⏎ r3c9|in|2 ⏎ r3|*|62002| ⏎ 
 r3c2|in| ⏎ 
 dyn1|countdown|448168 ⏎ 
+init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#FF8000 !important; color:#FFFFFF !important; ⏎ css|no2|border-bottom-color:#0080FF !important; color:#FFFFFF !important; ⏎ css|no3|border-bottom-color:#80FFFF !important; color:#000000 !important; ⏎ css|no4|border-bottom-color:#000000 !important; color:#FFFFFF !important; ⏎ css|no5|border-bottom-color:#8000FF !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1|| ⏎ title2||Sesión 15 ⏎ dyn1|countdown|420500 ⏎ light|lg| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Pista Principal (850m) ⏎ com||<p><b>13:02</b><span data-flag="green"></span>Start</p> ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="31" data-min="16">Piloto</td><td data-id="c6" data-type="llp" data-pr="2" data-width="22" data-min="7">Última vuelta</td><td data-id="c7" data-type="blp" data-pr="1" data-width="22" data-min="7">Mejor vuelta</td><td data-id="c8" data-type="gap" data-pr="4" data-width="15" data-min="7">Gap</td><td data-id="c9" data-type="tlp" data-pr="5" data-width="8" data-min="4">Vueltas</td></tr><tr data-id="r3" data-pos="1"><td data-id="r3c1" class="gs"></td><td data-id="r3c2" class="in"></td><td class="rk"><div><p data-id="r3c3" class="">1</p></div></td><td class="no"><div data-id="r3c4" class="no1">11</div></td><td data-id="r3c5" class="dr">SANDRA GOMEZ</td><td data-id="r3c6" class="tb">1:02.002</td><td data-id="r3c7" class="ib">1:02.002</td><td data-id="r3c8" class="in"></td><td data-id="r3c9" class="in">2</td></tr><tr data-id="r9" data-pos="2"><td data-id="r9c1" class="in"></td><td data-id="r9c2" class="sr"></td><td class="rk"><div><p data-id="r9c3" class=""></p></div></td><td class="no"><div data-id="r9c4" class="no1">9</div></td><td data-id="r9c5" class="dr">KART 9</td><td data-id="r9c6" class=""></td><td data-id="r9c7" class="ib"></td><td data-id="r9c8" class="in"></td><td data-id="r9c9" class="in"></td></tr></tbody> ⏎ msg|| ⏎ 
+r9c2|in| ⏎ 
+r3c2|sr| ⏎ r3c6|tb|1:01.336 ⏎ r3c7|ib|1:01.336 ⏎ r3c9|in|3 ⏎ r3|*|61336| ⏎ 
+r3c2|in| ⏎ 
+dyn1|countdown|390499 ⏎ 
+r9c1|gs| ⏎ r9c2|su| ⏎ r9c3||2 ⏎ r9c6|ti|1:05.709 ⏎ r9c7|ib|1:05.709 ⏎ r9c8|in|4.373 ⏎ r9c9|in|1 ⏎ r9|*|65709| ⏎ 
+dyn1|countdown|360363 ⏎ 
+r9c2|in| ⏎ 
+r3c2|sr| ⏎ r3c6|tb|1:00.993 ⏎ r3c7|ib|1:00.993 ⏎ r3c9|in|4 ⏎ r9c8|in|4.716 ⏎ r3|*|60993| ⏎ 
+r3c2|in| ⏎ 
+dyn1|countdown|330230 ⏎ 

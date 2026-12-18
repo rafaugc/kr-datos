@@ -67,6 +67,136 @@
  ⏎ 
  ⏎ 
  ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
 init|r| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#000000 !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1||SPRINT CUP CLASH ⏎ title2||HEAT 2 B ⏎ dyn1|text|Vuelta 15/12 ⏎ light|lg| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Pista Principal (590m) ⏎ com|| ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="sta" data-pr="1"></td><td data-id="c2" data-type="rk" data-pr="1">Clasif.</td><td data-id="c3" data-type="no" data-pr="1">Kart</td><td data-id="c4" data-type="dr" data-pr="1" data-width="21" data-min="16">Piloto</td><td data-id="c5" data-type="tlp" data-pr="5" data-width="8" data-min="4">Vueltas</td><td data-id="c6" data-type="blp" data-pr="6" data-width="17" data-min="7">Mejor vuelta</td><td data-id="c7" data-type="llp" data-pr="2" data-width="21" data-min="7">Última vuelta</td><td data-id="c8" data-type="gap" data-pr="1" data-width="10" data-min="8">Gap</td><td data-id="c9" data-type="int" data-pr="5" data-width="10" data-min="7">Interv.</td><td data-id="c10" data-type="otr" data-pr="2" data-width="10" data-min="5">Tiempo en PIT</td></tr><tr data-id="r10015" data-pos="1"><td data-id="r10015c1" class="ss"></td><td class="rk"><div><p data-id="r10015c2" class="">1</p></div></td><td class="no"><div data-id="r10015c3" class="no1">20</div></td><td data-id="r10015c4" class="dr">SERGIO GONZALEZ</td><td data-id="r10015c5" class="in">15</td><td data-id="r10015c6" class="in">36.437</td><td data-id="r10015c7" class="tn">58.605</td><td data-id="r10015c8" class="in">Vuelta 15</td><td data-id="r10015c9" class="in"></td><td data-id="r10015c10" class="in">0:11</td></tr><tr data-id="r10033" data-pos="2"><td data-id="r10033c1" class="ss"></td><td class="rk"><div><p data-id="r10033c2" class="">2</p></div></td><td class="no"><div data-id="r10033c3" class="no1">24</div></td><td data-id="r10033c4" class="dr">FELIX SERNANDEZ</td><td data-id="r10033c5" class="in">15</td><td data-id="r10033c6" class="in">35.551</td><td data-id="r10033c7" class="tn">59.062</td><td data-id="r10033c8" class="ib">6.869</td><td data-id="r10033c9" class="in">6.869</td><td data-id="r10033c10" class="in">0:11</td></tr><tr data-id="r10014" data-pos="3"><td data-id="r10014c1" class="ss"></td><td class="rk"><div><p data-id="r10014c2" class="">3</p></div></td><td class="no"><div data-id="r10014c3" class="no1">21</div></td><td data-id="r10014c4" class="dr">JOSE ANTONIO NOGUERA</td><td data-id="r10014c5" class="in">15</td><td data-id="r10014c6" class="in">36.021</td><td data-id="r10014c7" class="tn">58.087</td><td data-id="r10014c8" class="ib">14.035</td><td data-id="r10014c9" class="in">7.166</td><td data-id="r10014c10" class="in">0:11</td></tr><tr data-id="r10016" data-pos="4"><td data-id="r10016c1" class="ss"></td><td class="rk"><div><p data-id="r10016c2" class="">4</p></div></td><td class="no"><div data-id="r10016c3" class="no1">15</div></td><td data-id="r10016c4" class="dr">IVAN DE DIEGO</td><td data-id="r10016c5" class="in">15</td><td data-id="r10016c6" class="in">36.180</td><td data-id="r10016c7" class="tn">58.305</td><td data-id="r10016c8" class="ib">14.409</td><td data-id="r10016c9" class="in">0.374</td><td data-id="r10016c10" class="in">0:11</td></tr><tr data-id="r10029" data-pos="5"><td data-id="r10029c1" class="ss"></td><td class="rk"><div><p data-id="r10029c2" class="">5</p></div></td><td class="no"><div data-id="r10029c3" class="no1">18</div></td><td data-id="r10029c4" class="dr">JAVIER VELASCO</td><td data-id="r10029c5" class="in">15</td><td data-id="r10029c6" class="in">35.645</td><td data-id="r10029c7" class="tn">58.847</td><td data-id="r10029c8" class="ib">19.682</td><td data-id="r10029c9" class="in">5.273</td><td data-id="r10029c10" class="in">0:11</td></tr><tr data-id="r10035" data-pos="6"><td data-id="r10035c1" class="ss"></td><td class="rk"><div><p data-id="r10035c2" class="">6</p></div></td><td class="no"><div data-id="r10035c3" class="no1">13</div></td><td data-id="r10035c4" class="dr">MARIO BERTA</td><td data-id="r10035c5" class="in">15</td><td data-id="r10035c6" class="in">36.462</td><td data-id="r10035c7" class="tn">59.223</td><td data-id="r10035c8" class="ib">30.667</td><td data-id="r10035c9" class="in">10.985</td><td data-id="r10035c10" class="in">0:11</td></tr><tr data-id="r10013" data-pos="7"><td data-id="r10013c1" class="ss"></td><td class="rk"><div><p data-id="r10013c2" class="">7</p></div></td><td class="no"><div data-id="r10013c3" class="no1">1</div></td><td data-id="r10013c4" class="dr">LUIS RAMOS</td><td data-id="r10013c5" class="in">15</td><td data-id="r10013c6" class="in">36.537</td><td data-id="r10013c7" class="tn">59.971</td><td data-id="r10013c8" class="ib">31.164</td><td data-id="r10013c9" class="in">0.497</td><td data-id="r10013c10" class="in">0:11</td></tr><tr data-id="r10018" data-pos="8"><td data-id="r10018c1" class="ss"></td><td class="rk"><div><p data-id="r10018c2" class="">8</p></div></td><td class="no"><div data-id="r10018c3" class="no1">17</div></td><td data-id="r10018c4" class="dr">ROBERTO HERNAN</td><td data-id="r10018c5" class="in">15</td><td data-id="r10018c6" class="in">36.976</td><td data-id="r10018c7" class="tn">59.349</td><td data-id="r10018c8" class="ib">33.793</td><td data-id="r10018c9" class="in">2.629</td><td data-id="r10018c10" class="in">0:11</td></tr><tr data-id="r10020" data-pos="9"><td data-id="r10020c1" class="ss"></td><td class="rk"><div><p data-id="r10020c2" class="">9</p></div></td><td class="no"><div data-id="r10020c3" class="no1">25</div></td><td data-id="r10020c4" class="dr">MARCOS GONZALEZ</td><td data-id="r10020c5" class="in">15</td><td data-id="r10020c6" class="in">37.646</td><td data-id="r10020c7" class="tn">58.382</td><td data-id="r10020c8" class="ib">35.439</td><td data-id="r10020c9" class="in">1.646</td><td data-id="r10020c10" class="in">0:11</td></tr><tr data-id="r10024" data-pos="10"><td data-id="r10024c1" class="ss"></td><td class="rk"><div><p data-id="r10024c2" class="">10</p></div></td><td class="no"><div data-id="r10024c3" class="no1">3</div></td><td data-id="r10024c4" class="dr">ALVARO FERNANDEZ</td><td data-id="r10024c5" class="in">15</td><td data-id="r10024c6" class="in">36.595</td><td data-id="r10024c7" class="tn">59.901</td><td data-id="r10024c8" class="ib">36.865</td><td data-id="r10024c9" class="in">1.426</td><td data-id="r10024c10" class="in">0:11</td></tr><tr data-id="r10034" data-pos="11"><td data-id="r10034c1" class="ss"></td><td class="rk"><div><p data-id="r10034c2" class="">11</p></div></td><td class="no"><div data-id="r10034c3" class="no1">16</div></td><td data-id="r10034c4" class="dr">SERGIO POVEDA</td><td data-id="r10034c5" class="in">15</td><td data-id="r10034c6" class="in">37.038</td><td data-id="r10034c7" class="tn">59.649</td><td data-id="r10034c8" class="ib">37.266</td><td data-id="r10034c9" class="in">0.401</td><td data-id="r10034c10" class="in">0:11</td></tr><tr data-id="r10007" data-pos="12"><td data-id="r10007c1" class="ss"></td><td class="rk"><div><p data-id="r10007c2" class="">12</p></div></td><td class="no"><div data-id="r10007c3" class="no1">12</div></td><td data-id="r10007c4" class="dr">CHRISTIAN SUAREZ</td><td data-id="r10007c5" class="in">15</td><td data-id="r10007c6" class="in">36.192</td><td data-id="r10007c7" class="tn">59.931</td><td data-id="r10007c8" class="ib">37.424</td><td data-id="r10007c9" class="in">0.158</td><td data-id="r10007c10" class="in">0:11</td></tr><tr data-id="r10025" data-pos="13"><td data-id="r10025c1" class="ss"></td><td class="rk"><div><p data-id="r10025c2" class="">13</p></div></td><td class="no"><div data-id="r10025c3" class="no1">23</div></td><td data-id="r10025c4" class="dr">JONATHAN ROMERO</td><td data-id="r10025c5" class="in">15</td><td data-id="r10025c6" class="in">37.230</td><td data-id="r10025c7" class="tn">59.430</td><td data-id="r10025c8" class="ib">42.428</td><td data-id="r10025c9" class="in">5.004</td><td data-id="r10025c10" class="in">0:11</td></tr><tr data-id="r10021" data-pos="14"><td data-id="r10021c1" class="ss"></td><td class="rk"><div><p data-id="r10021c2" class="">14</p></div></td><td class="no"><div data-id="r10021c3" class="no1">26</div></td><td data-id="r10021c4" class="dr">ALEJANDRO ARRIBAS</td><td data-id="r10021c5" class="in">15</td><td data-id="r10021c6" class="in">38.079</td><td data-id="r10021c7" class="tn">58.978</td><td data-id="r10021c8" class="ib">43.006</td><td data-id="r10021c9" class="in">0.578</td><td data-id="r10021c10" class="in">0:11</td></tr><tr data-id="r10009" data-pos="15"><td data-id="r10009c1" class="ss"></td><td class="rk"><div><p data-id="r10009c2" class="">15</p></div></td><td class="no"><div data-id="r10009c3" class="no1">22</div></td><td data-id="r10009c4" class="dr">OSCAR PEREZ</td><td data-id="r10009c5" class="in">15</td><td data-id="r10009c6" class="in">38.324</td><td data-id="r10009c7" class="tn">58.889</td><td data-id="r10009c8" class="ib">43.537</td><td data-id="r10009c9" class="in">0.531</td><td data-id="r10009c10" class="in">0:11</td></tr><tr data-id="r10017" data-pos="16"><td data-id="r10017c1" class="ss"></td><td class="rk"><div><p data-id="r10017c2" class="">16</p></div></td><td class="no"><div data-id="r10017c3" class="no1">11</div></td><td data-id="r10017c4" class="dr">ANDRES IGNACIO PEREZ</td><td data-id="r10017c5" class="in">14</td><td data-id="r10017c6" class="in">36.740</td><td data-id="r10017c7" class="tn">1:06.027</td><td data-id="r10017c8" class="ib">1 Vuelta</td><td data-id="r10017c9" class="in">1 Vuelta</td><td data-id="r10017c10" class="in">0:11</td></tr><tr data-id="r10019" data-pos="17"><td data-id="r10019c1" class="ss"></td><td class="rk"><div><p data-id="r10019c2" class="">17</p></div></td><td class="no"><div data-id="r10019c3" class="no1">2</div></td><td data-id="r10019c4" class="dr">JAVIER DELGADO</td><td data-id="r10019c5" class="in">14</td><td data-id="r10019c6" class="tb">34.080</td><td data-id="r10019c7" class="tn">1:08.463</td><td data-id="r10019c8" class="ib">1.908</td><td data-id="r10019c9" class="in">1.908</td><td data-id="r10019c10" class="in">0:11</td></tr><tr data-id="r10027" data-pos="18"><td data-id="r10027c1" class="ss"></td><td class="rk"><div><p data-id="r10027c2" class="">18</p></div></td><td class="no"><div data-id="r10027c3" class="no1">6</div></td><td data-id="r10027c4" class="dr">VICTOR FERNANDEZ</td><td data-id="r10027c5" class="in">14</td><td data-id="r10027c6" class="in">34.151</td><td data-id="r10027c7" class="tn">1:07.701</td><td data-id="r10027c8" class="ib">5.998</td><td data-id="r10027c9" class="in">4.090</td><td data-id="r10027c10" class="in">0:11</td></tr><tr data-id="r10010" data-pos="19"><td data-id="r10010c1" class="ss"></td><td class="rk"><div><p data-id="r10010c2" class="">19</p></div></td><td class="no"><div data-id="r10010c3" class="no1">29</div></td><td data-id="r10010c4" class="dr">LUIS LOPEZ</td><td data-id="r10010c5" class="in">14</td><td data-id="r10010c6" class="in">38.504</td><td data-id="r10010c7" class="tn">1:02.975</td><td data-id="r10010c8" class="ib">7.029</td><td data-id="r10010c9" class="in">1.031</td><td data-id="r10010c10" class="in">0:11</td></tr><tr data-id="r10011" data-pos="20"><td data-id="r10011c1" class="ss"></td><td class="rk"><div><p data-id="r10011c2" class="">20</p></div></td><td class="no"><div data-id="r10011c3" class="no1">7</div></td><td data-id="r10011c4" class="dr">IGNACIO RAMOS</td><td data-id="r10011c5" class="in">14</td><td data-id="r10011c6" class="in">36.062</td><td data-id="r10011c7" class="tn">1:05.461</td><td data-id="r10011c8" class="ib">11.436</td><td data-id="r10011c9" class="in">4.407</td><td data-id="r10011c10" class="in">0:11</td></tr><tr data-id="r10022" data-pos="21"><td data-id="r10022c1" class="ss"></td><td class="rk"><div><p data-id="r10022c2" class="">21</p></div></td><td class="no"><div data-id="r10022c3" class="no1">8</div></td><td data-id="r10022c4" class="dr">BORJA SAENZ</td><td data-id="r10022c5" class="in">14</td><td data-id="r10022c6" class="in">37.102</td><td data-id="r10022c7" class="tn">1:05.026</td><td data-id="r10022c8" class="ib">12.534</td><td data-id="r10022c9" class="in">1.098</td><td data-id="r10022c10" class="in">0:11</td></tr><tr data-id="r10023" data-pos="22"><td data-id="r10023c1" class="ss"></td><td class="rk"><div><p data-id="r10023c2" class="">22</p></div></td><td class="no"><div data-id="r10023c3" class="no1">10</div></td><td data-id="r10023c4" class="dr">YERAY ESCOBAR</td><td data-id="r10023c5" class="in">14</td><td data-id="r10023c6" class="in">37.756</td><td data-id="r10023c7" class="tn">1:04.249</td><td data-id="r10023c8" class="ib">19.246</td><td data-id="r10023c9" class="in">6.712</td><td data-id="r10023c10" class="in">0:11</td></tr><tr data-id="r10008" data-pos="23"><td data-id="r10008c1" class="ss"></td><td class="rk"><div><p data-id="r10008c2" class="">23</p></div></td><td class="no"><div data-id="r10008c3" class="no1">14</div></td><td data-id="r10008c4" class="dr">RAFAEL BLANCO</td><td data-id="r10008c5" class="in">14</td><td data-id="r10008c6" class="in">38.654</td><td data-id="r10008c7" class="tn">1:03.684</td><td data-id="r10008c8" class="ib">19.996</td><td data-id="r10008c9" class="in">0.750</td><td data-id="r10008c10" class="in">0:11</td></tr><tr data-id="r10030" data-pos="24"><td data-id="r10030c1" class="ss"></td><td class="rk"><div><p data-id="r10030c2" class="">24</p></div></td><td class="no"><div data-id="r10030c3" class="no1">30</div></td><td data-id="r10030c4" class="dr">ALEXANDER TERRANOVA</td><td data-id="r10030c5" class="in">14</td><td data-id="r10030c6" class="in">39.128</td><td data-id="r10030c7" class="tn">1:01.655</td><td data-id="r10030c8" class="ib">20.495</td><td data-id="r10030c9" class="in">0.499</td><td data-id="r10030c10" class="in">0:11</td></tr><tr data-id="r10026" data-pos="25"><td data-id="r10026c1" class="ss"></td><td class="rk"><div><p data-id="r10026c2" class="">25</p></div></td><td class="no"><div data-id="r10026c3" class="no1">28</div></td><td data-id="r10026c4" class="dr">VICTOR OLIVA</td><td data-id="r10026c5" class="in">14</td><td data-id="r10026c6" class="in">38.260</td><td data-id="r10026c7" class="tn">1:02.506</td><td data-id="r10026c8" class="ib">25.031</td><td data-id="r10026c9" class="in">4.536</td><td data-id="r10026c10" class="in">0:11</td></tr><tr data-id="r10036" data-pos="26"><td data-id="r10036c1" class="ss"></td><td class="rk"><div><p data-id="r10036c2" class="">26</p></div></td><td class="no"><div data-id="r10036c3" class="no1">19</div></td><td data-id="r10036c4" class="dr">LIONEL CHEN</td><td data-id="r10036c5" class="in">14</td><td data-id="r10036c6" class="in">39.735</td><td data-id="r10036c7" class="tn">1:03.525</td><td data-id="r10036c8" class="ib">45.628</td><td data-id="r10036c9" class="in">20.597</td><td data-id="r10036c10" class="in">0:11</td></tr><tr data-id="r10032" data-pos="27"><td data-id="r10032c1" class="ss"></td><td class="rk"><div><p data-id="r10032c2" class="">27</p></div></td><td class="no"><div data-id="r10032c3" class="no1">27</div></td><td data-id="r10032c4" class="dr">RAFA URBINA</td><td data-id="r10032c5" class="in">14</td><td data-id="r10032c6" class="in">39.228</td><td data-id="r10032c7" class="tn">1:03.167</td><td data-id="r10032c8" class="ib">47.270</td><td data-id="r10032c9" class="in">1.642</td><td data-id="r10032c10" class="in">0:11</td></tr><tr data-id="r10031" data-pos="28"><td data-id="r10031c1" class="ss"></td><td class="rk"><div><p data-id="r10031c2" class="">28</p></div></td><td class="no"><div data-id="r10031c3" class="no1">9</div></td><td data-id="r10031c4" class="dr">JORGE IZCUE</td><td data-id="r10031c5" class="in">14</td><td data-id="r10031c6" class="in">38.754</td><td data-id="r10031c7" class="tn">1:04.680</td><td data-id="r10031c8" class="ib">51.396</td><td data-id="r10031c9" class="in">4.126</td><td data-id="r10031c10" class="in">0:11</td></tr><tr data-id="r10012" data-pos="29"><td data-id="r10012c1" class="ss"></td><td class="rk"><div><p data-id="r10012c2" class="">29</p></div></td><td class="no"><div data-id="r10012c3" class="no1">5</div></td><td data-id="r10012c4" class="dr">JOSE LUIS FERNANDEZ</td><td data-id="r10012c5" class="in">13</td><td data-id="r10012c6" class="in">37.541</td><td data-id="r10012c7" class="tn">1:12.783</td><td data-id="r10012c8" class="ib">2 Vueltas</td><td data-id="r10012c9" class="in">1 Vuelta</td><td data-id="r10012c10" class="in">0:11</td></tr><tr data-id="r10028" data-pos="30"><td data-id="r10028c1" class="ss"></td><td class="rk"><div><p data-id="r10028c2" class="">30</p></div></td><td class="no"><div data-id="r10028c3" class="no1">4</div></td><td data-id="r10028c4" class="dr">NICOLA SICOLO</td><td data-id="r10028c5" class="in">13</td><td data-id="r10028c6" class="in">35.773</td><td data-id="r10028c7" class="tn">1:12.829</td><td data-id="r10028c8" class="ib">7.120</td><td data-id="r10028c9" class="in">7.120</td><td data-id="r10028c10" class="in">0:11</td></tr></tbody> ⏎ msg||Mejor vuelta : JAVIER DELGADO - 34.080 (62.32 Km/h) ⏎ 
 r10017c1|sr| ⏎ 
 r10017c5|in|15 ⏎ r10017c7|tn|1:00.744 ⏎ r10017c8|ib|50.586 ⏎ r10017c9|in|7.049 ⏎ r10019c8|ib|1 Vuelta ⏎ r10019c9|in|1 Vuelta ⏎ r10027c8|ib|4.090 ⏎ r10010c8|ib|5.121 ⏎ r10011c8|ib|9.528 ⏎ r10022c8|ib|10.626 ⏎ r10023c8|ib|17.338 ⏎ r10008c8|ib|18.088 ⏎ r10030c8|ib|18.587 ⏎ r10026c8|ib|23.123 ⏎ r10036c8|ib|43.720 ⏎ r10032c8|ib|45.362 ⏎ r10031c8|ib|49.488 ⏎ r10017|*|55323| ⏎ 
@@ -78,6 +208,7 @@ r10015c1|sr| ⏎ r10015c5|in|16 ⏎ r10015c7|tn|56.056 ⏎ r10015c8|in|Vuelta 16
 r10027c1|sd| ⏎ r10027c5|in|15 ⏎ r10027c7|tn|1:03.075 ⏎ r10027c8|ib|2.828 ⏎ r10027c9|in|2.828 ⏎ r10011c8|ib|2 Vueltas ⏎ r10011c9|in|1 Vuelta ⏎ r10022c8|ib|1.098 ⏎ r10023c8|ib|7.810 ⏎ r10008c8|ib|8.560 ⏎ r10030c8|ib|9.059 ⏎ r10026c8|ib|13.595 ⏎ r10036c8|ib|34.192 ⏎ r10032c8|ib|35.834 ⏎ r10031c8|ib|39.960 ⏎ r10027|*|57629| ⏎ 
 r10028c1|sr| ⏎ r10028c5|in|14 ⏎ r10028c7|tn|1:07.364 ⏎ r10028c8|ib|2 Vueltas ⏎ r10028c9|in|8.239 ⏎ r10028|*|60767| ⏎ 
 r10011c1|sr| ⏎ r10011c5|in|15 ⏎ r10011c7|tn|1:02.024 ⏎ r10011c8|ib|7.215 ⏎ r10011c9|in|4.387 ⏎ r10022c8|ib|2 Vueltas ⏎ r10022c9|in|1 Vuelta ⏎ r10023c8|ib|6.712 ⏎ r10008c8|ib|7.462 ⏎ r10030c8|ib|7.961 ⏎ r10026c8|ib|12.497 ⏎ r10036c8|ib|33.094 ⏎ r10032c8|ib|34.736 ⏎ r10031c8|ib|38.862 ⏎ r10011|*|57140| ⏎ 
+r10022c1|sr| ⏎ 
 r10022c5|in|15 ⏎ r10022c7|tn|1:01.833 ⏎ r10022c8|ib|8.122 ⏎ r10022c9|in|0.907 ⏎ r10023c8|ib|2 Vueltas ⏎ r10023c9|in|1 Vuelta ⏎ r10008c8|ib|0.750 ⏎ r10030c8|ib|1.249 ⏎ r10026c8|ib|5.785 ⏎ r10036c8|ib|26.382 ⏎ r10032c8|ib|28.024 ⏎ r10031c8|ib|32.150 ⏎ r10022|*|57110| ⏎ r10033c1|sr| ⏎ r10033c5|in|16 ⏎ r10033c7|tn|57.511 ⏎ r10033c8|ib|8.324 ⏎ r10033c9|in|8.324 ⏎ r10014c8|ib|1 Vuelta ⏎ r10014c9|in|1 Vuelta ⏎ r10016c8|ib|0.374 ⏎ r10029c8|ib|5.647 ⏎ r10035c8|ib|16.632 ⏎ r10013c8|ib|17.129 ⏎ r10018c8|ib|19.758 ⏎ r10020c8|ib|21.404 ⏎ r10024c8|ib|22.830 ⏎ r10034c8|ib|23.231 ⏎ r10007c8|ib|23.389 ⏎ r10025c8|ib|28.393 ⏎ r10021c8|ib|28.971 ⏎ r10009c8|ib|29.502 ⏎ r10033|*|54478| ⏎ 
 r10030c1|su| ⏎ r10030c2||22 ⏎ r10030c5|in|15 ⏎ r10030c7|tn|1:00.192 ⏎ r10030c8|ib|14.442 ⏎ r10030c9|in|6.320 ⏎ r10023c2||23 ⏎ r10008c2||24 ⏎ r10026c9|in|5.035 ⏎ r10023|#|23 ⏎ r10008|#|24 ⏎ r10030|*|56710| ⏎ r10030|#|22 ⏎ 
 r10010c1|sr| ⏎ r10027c1|sr| ⏎ 
@@ -207,7 +338,6 @@ r10028c6|in|1:07.328 ⏎ r10028c7|ti|1:07.328 ⏎ r10028c8|ib|48.380 ⏎ r10028c
 r10035c10|in|0:05 ⏎ r10013c10|in|0:05 ⏎ r10020c10|in|0:05 ⏎ r10018c10|in|0:05 ⏎ r10034c10|in|0:05 ⏎ r10024c10|in|0:05 ⏎ r10007c10|in|0:05 ⏎ r10021c10|in|0:05 ⏎ r10025c10|in|0:05 ⏎ r10009c10|in|0:05 ⏎ r10036c10|in|0:05 ⏎ r10032c10|in|0:05 ⏎ r10015c10|in|0:05 ⏎ r10031c10|in|0:05 ⏎ r10017c10|in|0:05 ⏎ r10010c10|in|0:05 ⏎ r10033c10|in|0:05 ⏎ r10019c10|in|0:05 ⏎ r10027c10|in|0:05 ⏎ r10012c10|in|0:05 ⏎ r10011c10|in|0:05 ⏎ r10014c10|in|0:05 ⏎ r10022c10|in|0:05 ⏎ r10016c10|in|0:05 ⏎ r10030c10|in|0:05 ⏎ r10008c10|in|0:05 ⏎ r10023c10|in|0:05 ⏎ r10029c10|in|0:05 ⏎ r10028c10|in|0:05 ⏎ r10026c10|in|0:05 ⏎ 
 r10026c1|sr| ⏎ r10026c5|in|4 ⏎ r10026c7|tn|1:01.633 ⏎ r10026c8|ib|50.690 ⏎ r10026c9|in|2.310 ⏎ r10026|*|61622| ⏎ 
 r10027c1|sr| ⏎ r10012c1|sr| ⏎ 
-r10014c1|sr| ⏎ 
 r10022c1|sr| ⏎ 
 r10016c1|sr| ⏎ 
 r10030c1|sr| ⏎ 
@@ -321,20 +451,6 @@ r10007|*|| ⏎
 r10021|*|| ⏎ 
 r10009|*|| ⏎ 
 init|n| ⏎ best|hide| ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ track|| ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
  ⏎ 
  ⏎ 
  ⏎ 

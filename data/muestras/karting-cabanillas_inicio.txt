@@ -210,3 +210,24 @@ dyn1|countdown|320733 ⏎
 r13c2|sr| ⏎ 
 r13c6|ti|1:05.274 ⏎ r13c7|ib|1:05.274 ⏎ r13c8|in|2.386 ⏎ r13c9|in|5 ⏎ r13|*|65274| ⏎ 
 r11c2|sr| ⏎ 
+r11c6|tn|1:11.848 ⏎ r11c9|in|5 ⏎ r11|*|64297| ⏎ 
+r12c2|in| ⏎ 
+r13c2|in| ⏎ 
+r11c2|in| ⏎ 
+r15c2|ss| ⏎ 
+dyn1|countdown|290679 ⏎ 
+r14c2|sr| ⏎ 
+r14c6|tn|1:11.691 ⏎ r14c9|in|5 ⏎ r14|*|71323| ⏎ 
+r14c2|in| ⏎ 
+dyn1|countdown|260625 ⏎ 
+r13c2|sr| ⏎ r13c6|tn|1:06.550 ⏎ r13c9|in|6 ⏎ r13|*|65274| ⏎ 
+r11c2|sr| ⏎ r11c6|tn|1:07.357 ⏎ r11c9|in|6 ⏎ r11|*|65839| ⏎ 
+r12c2|sr| ⏎ 
+r12c6|tn|1:15.456 ⏎ r12c9|in|6 ⏎ r12|*|68744| ⏎ 
+r13c2|in| ⏎ 
+r11c2|in| ⏎ 
+r12c2|in| ⏎ 
+dyn1|countdown|230564 ⏎ 
+r14c2|sr| ⏎ r14c6|tn|1:12.457 ⏎ r14c9|in|6 ⏎ r14|*|71495| ⏎ 
+r14c2|in| ⏎ 
+dyn1|countdown|200400 ⏎ 

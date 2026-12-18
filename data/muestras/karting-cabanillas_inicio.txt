@@ -857,3 +857,16 @@ r9c2|in| ⏎
 r3c2|sr| ⏎ r3c6|tb|1:00.993 ⏎ r3c7|ib|1:00.993 ⏎ r3c9|in|4 ⏎ r9c8|in|4.716 ⏎ r3|*|60993| ⏎ 
 r3c2|in| ⏎ 
 dyn1|countdown|330230 ⏎ 
+dyn1|countdown|300250 ⏎ 
+r9c2|sr| ⏎ r9c6|ti|1:03.152 ⏎ r9c7|ib|1:03.152 ⏎ r9c8|in|2.159 ⏎ r9c9|in|2 ⏎ r9|*|63152| ⏎ 
+r3c2|sr| ⏎ r3c6|tn|1:01.315 ⏎ r3c9|in|5 ⏎ r3|*|60993| ⏎ 
+r9c2|in| ⏎ 
+r3c2|in| ⏎ 
+dyn1|countdown|270116 ⏎ 
+dyn1|countdown|240024 ⏎ 
+r9c2|sr| ⏎ r9c6|ti|1:02.999 ⏎ r9c7|ib|1:02.999 ⏎ r9c8|in|2.006 ⏎ r9c9|in|3 ⏎ r9|*|62999| ⏎ 
+r3c2|sr| ⏎ 
+r3c6|tb|1:00.455 ⏎ r3c7|ib|1:00.455 ⏎ r3c9|in|6 ⏎ r9c8|in|2.544 ⏎ r3|*|60455| ⏎ 
+r9c2|in| ⏎ 
+r3c2|in| ⏎ 
+dyn1|countdown|209986 ⏎ 

@@ -2237,3 +2237,15 @@ r50c2|in| ⏎
 r63c2|in| ⏎ 
 dyn1|countdown|27282 ⏎ 
 dyn1|countdown| ⏎ 
+r49c2|si| ⏎ r49|*in|0 ⏎ 
+r58c2|si| ⏎ 
+r58|*in|0 ⏎ 
+r61c2|si| ⏎ r61|*in|0 ⏎ 
+r60c2|si| ⏎ r60|*in|0 ⏎ 
+r51c2|si| ⏎ 
+r51|*in|0 ⏎ 
+r48c2|si| ⏎ 
+r48|*in|0 ⏎ 
+r50c2|si| ⏎ r50|*in|0 ⏎ 
+r63c2|si| ⏎ r63|*in|0 ⏎ 
+ ⏎ 

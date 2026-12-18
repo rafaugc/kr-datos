@@ -1553,3 +1553,26 @@ r2c1|gf| ⏎
 r4c1|gl| ⏎ r4c2|su| ⏎ r4c3||12 ⏎ r4c6|ti|1:31.400 ⏎ r4c7|ib|35.355 ⏎ r4c8|in|0.462 ⏎ r4c9|in|1:31.400 ⏎ r4c10|in|2 ⏎ r10c3||13 ⏎ r10|#|13 ⏎ r4|*|91400| ⏎ r4|#|12 ⏎ 
 r10c2|sd| ⏎ r10c6|tn|1:45.943 ⏎ r10c7|ib|38.102 ⏎ r10c8|in|2.747 ⏎ r10c10|in|2 ⏎ r10|*|99089| ⏎ 
 r2c2|sr| ⏎ 
+dyn1|text|Vuelta 3/8 ⏎ r5c6|tb|1:22.659 ⏎ r5c7|in|Vuelta 3 ⏎ r5c9|tb|1:22.659 ⏎ r5c10|in|3 ⏎ r13c2|in| ⏎ r1c2|in| ⏎ r9c2|in| ⏎ r6c2|in| ⏎ r12c2|in| ⏎ r3c2|in| ⏎ r11c2|in| ⏎ r7c2|in| ⏎ r8c2|in| ⏎ r2c2|in| ⏎ r4c2|in| ⏎ r10c2|in| ⏎ r5|*|82659| ⏎ msg||Mejor vuelta : BENJA10 - 1:22.659 (62.19 Km/h) ⏎ 
+r1c1|gf| ⏎ r1c2|su| ⏎ r1c3||2 ⏎ r1c6|tn|1:28.008 ⏎ r1c7|ib|16.678 ⏎ r1c8|in|16.678 ⏎ r1c10|in|3 ⏎ r13c1|gl| ⏎ r13c2|sd| ⏎ r13c3||3 ⏎ r13c8|in| ⏎ r9c1|gf| ⏎ r9c8|in|1.477 ⏎ r13|#|3 ⏎ r1|*|87584| ⏎ r1|#|2 ⏎ 
+r13c1|gm| ⏎ r13c6|tn|1:29.043 ⏎ r13c7|ib|17.216 ⏎ r13c8|in|0.538 ⏎ r13c10|in|3 ⏎ r12c1|gm| ⏎ r12c2|su| ⏎ r12c3||4 ⏎ r12c6|tn|1:27.164 ⏎ r12c7|ib|17.354 ⏎ r12c8|in|0.138 ⏎ r12c10|in|3 ⏎ r9c1|gm| ⏎ r9c2|sd| ⏎ r9c3||5 ⏎ r9c8|in| ⏎ r6c1|gl| ⏎ r6c2|sd| ⏎ r6c3||6 ⏎ r3c8|in|7.137 ⏎ r13|*|87873| ⏎ r9|#|5 ⏎ r6|#|6 ⏎ r12|*|85703| ⏎ r12|#|4 ⏎ 
+r12c1|gl| ⏎ r9c1|gf| ⏎ r9c6|tn|1:29.652 ⏎ r9c7|ib|19.302 ⏎ r9c8|in|1.948 ⏎ r9c10|in|3 ⏎ r9|*|87887| ⏎ 
+r9c1|gs| ⏎ r11c1|gf| ⏎ r11c2|su| ⏎ r11c3||6 ⏎ r11c6|ti|1:23.875 ⏎ r11c7|ib|22.923 ⏎ r11c8|in|3.621 ⏎ r11c9|in|1:23.875 ⏎ r11c10|in|3 ⏎ r6c3||7 ⏎ r6c8|in| ⏎ r3c2|sd| ⏎ r3c3||8 ⏎ r7c8|in|3.256 ⏎ r6|#|7 ⏎ r11|*|83875| ⏎ r11|#|6 ⏎ r3|#|8 ⏎ 
+r11c1|gs| ⏎ r6c1|gs| ⏎ r6c6|tn|1:36.073 ⏎ r6c7|ib|26.029 ⏎ r6c8|in|3.106 ⏎ r6c10|in|3 ⏎ r6|*|87923| ⏎ 
+r3c6|tn|1:31.179 ⏎ 
+r3c7|ib|28.272 ⏎ r3c8|in|2.243 ⏎ r3c10|in|3 ⏎ r3|*|90891| ⏎ 
+r7c2|sr| ⏎ 
+r7c6|ti|1:30.197 ⏎ r7c7|ib|30.546 ⏎ r7c8|in|2.274 ⏎ r7c9|in|1:30.197 ⏎ r7c10|in|3 ⏎ r7|*|90197| ⏎ 
+r1c2|sr| ⏎ r13c2|sr| ⏎ 
+r12c2|sr| ⏎ r9c2|sr| ⏎ 
+r8c2|sr| ⏎ r8c6|ti|1:31.385 ⏎ r8c7|ib|32.779 ⏎ r8c8|in|2.233 ⏎ r8c9|in|1:31.385 ⏎ r8c10|in|3 ⏎ r8|*|91385| ⏎ 
+r11c2|sr| ⏎ 
+r6c2|sr| ⏎ r3c2|sr| ⏎ 
+r4c1|gf| ⏎ r4c2|su| ⏎ r4c3||11 ⏎ r4c6|tn|1:34.775 ⏎ r4c7|ib|47.471 ⏎ r4c8|in|14.692 ⏎ r4c10|in|3 ⏎ r2c1|gl| ⏎ r2c2|sd| ⏎ r2c3||12 ⏎ r2c8|in| ⏎ r10c8|in|3.209 ⏎ r2|#|12 ⏎ r4|*|91400| ⏎ r4|#|11 ⏎ 
+r4c1|gs| ⏎ 
+r2c1|gs| ⏎ r2c6|ti|1:37.564 ⏎ r2c7|ib|49.798 ⏎ r2c8|in|2.327 ⏎ r2c9|in|1:37.564 ⏎ r2c10|in|3 ⏎ r2|*|97564| ⏎ 
+r2c1|gf| ⏎ 
+r10c1|gl| ⏎ r10c2|sr| ⏎ r10c6|ti|1:34.851 ⏎ r10c7|ib|50.294 ⏎ r10c8|in|0.496 ⏎ r10c9|in|1:34.851 ⏎ r10c10|in|3 ⏎ r10|*|94851| ⏎ 
+r4c2|sr| ⏎ r2c2|sr| ⏎ 
+dyn1|text|Vuelta 4/8 ⏎ 
+r5c6|tb|1:22.615 ⏎ r5c7|in|Vuelta 4 ⏎ r5c9|tb|1:22.615 ⏎ r5c10|in|4 ⏎ r1c2|in| ⏎ r13c2|in| ⏎ r12c2|in| ⏎ r9c2|in| ⏎ r11c2|in| ⏎ r6c2|in| ⏎ r3c2|in| ⏎ r7c2|in| ⏎ r8c2|in| ⏎ r4c2|in| ⏎ r2c2|in| ⏎ r10c2|in| ⏎ r5|*|82615| ⏎ msg||Mejor vuelta : BENJA10 - 1:22.615 (62.23 Km/h) ⏎ 

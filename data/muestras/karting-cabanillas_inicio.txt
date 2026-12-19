@@ -797,3 +797,10 @@ r73c6|ti|1:16.755 ⏎ r73c7|ib|1:16.755 ⏎ r73c8|in|14.252 ⏎ r73c9|in|2 ⏎ r
  ⏎ 
  ⏎ 
  ⏎ 
+ ⏎ 
+light|lg| ⏎ com||<p><b>20:25</b><span data-flag="green"></span>Start</p> ⏎ 
+dyn1|countdown|600425 ⏎ r74c2|sr| ⏎ r74|*|| ⏎ 
+r74c2|in| ⏎ 
+dyn1|countdown|570350 ⏎ 
+r75c2|sr| ⏎ 
+r75|*|| ⏎ 

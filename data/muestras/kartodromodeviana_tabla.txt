@@ -9,7 +9,7 @@ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center;
 effects||Efeitos do display
 comments||Comentários
 title1||
-title2||Sessão 1
+title2||Sessão 2
 dyn1|text|00:15:00
 light|lr|
 wth1||

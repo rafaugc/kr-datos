@@ -734,3 +734,21 @@ r72c2|sr| ⏎
 r72c6|tn|1:08.593 ⏎ r72c9|in|4 ⏎ r72|*|67012| ⏎ 
 r72c2|in| ⏎ 
 dyn1|countdown|240249 ⏎ 
+r68c2|sr| ⏎ r68c6|tn|1:09.157 ⏎ r68c9|in|6 ⏎ r68|*|63600| ⏎ 
+r68c2|in| ⏎ 
+dyn1|countdown|210311 ⏎ 
+r72c2|sr| ⏎ r72c6|tn|1:05.509 ⏎ r72c9|in|5 ⏎ r72|*|65480| ⏎ 
+r72c2|in| ⏎ 
+dyn1|countdown|180283 ⏎ 
+r72c2|so| ⏎ 
+r72c6|tn|26.817 ⏎ r72c9|in|6 ⏎ r72|*out|0 ⏎ 
+r72c2|si| ⏎ 
+r72|*in|0 ⏎ 
+r68c2|sr| ⏎ 
+r68c6|tn|1:03.790 ⏎ r68c9|in|7 ⏎ r68|*|63695| ⏎ 
+dyn1|countdown|150110 ⏎ 
+r68c2|in| ⏎ 
+r72c2|so| ⏎ r72c6|tn|48.830 ⏎ r72c9|in|7 ⏎ r72|*out|0 ⏎ 
+dyn1|countdown|120078 ⏎ 
+init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#FF8000 !important; color:#FFFFFF !important; ⏎ css|no2|border-bottom-color:#0080FF !important; color:#FFFFFF !important; ⏎ css|no3|border-bottom-color:#80FFFF !important; color:#000000 !important; ⏎ css|no4|border-bottom-color:#000000 !important; color:#FFFFFF !important; ⏎ css|no5|border-bottom-color:#8000FF !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1|| ⏎ title2||Sesión 45 ⏎ dyn1|countdown|114432 ⏎ light|lg| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Pista Principal (850m) ⏎ com||<p><b>19:45</b><span data-flag="green"></span>Start</p><p><b>19:44</b><span data-flag="green"></span>Start</p> ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="31" data-min="16">Piloto</td><td data-id="c6" data-type="llp" data-pr="2" data-width="22" data-min="7">Última vuelta</td><td data-id="c7" data-type="blp" data-pr="1" data-width="22" data-min="7">Mejor vuelta</td><td data-id="c8" data-type="gap" data-pr="4" data-width="15" data-min="7">Gap</td><td data-id="c9" data-type="tlp" data-pr="5" data-width="8" data-min="4">Vueltas</td></tr><tr data-id="r68" data-pos="1"><td data-id="r68c1" class="gs"></td><td data-id="r68c2" class="in"></td><td class="rk"><div><p data-id="r68c3" class="">1</p></div></td><td class="no"><div data-id="r68c4" class="no1">19</div></td><td data-id="r68c5" class="dr">BARRUCCI</td><td data-id="r68c6" class="tn">1:03.790</td><td data-id="r68c7" class="ib">1:03.600</td><td data-id="r68c8" class="in"></td><td data-id="r68c9" class="in">7</td></tr><tr data-id="r72" data-pos="2"><td data-id="r72c1" class="gs"></td><td data-id="r72c2" class="so"></td><td class="rk"><div><p data-id="r72c3" class="">2</p></div></td><td class="no"><div data-id="r72c4" class="no1">17</div></td><td data-id="r72c5" class="dr">KART 17</td><td data-id="r72c6" class="tn">48.830</td><td data-id="r72c7" class="ib">1:05.406</td><td data-id="r72c8" class="in">1.806</td><td data-id="r72c9" class="in">7</td></tr><tr data-id="r73" data-pos="3"><td data-id="r73c1" class="in"></td><td data-id="r73c2" class="sr"></td><td class="rk"><div><p data-id="r73c3" class=""></p></div></td><td class="no"><div data-id="r73c4" class="no1">18</div></td><td data-id="r73c5" class="dr">KART 18</td><td data-id="r73c6" class=""></td><td data-id="r73c7" class="ib"></td><td data-id="r73c8" class="in"></td><td data-id="r73c9" class="in"></td></tr></tbody> ⏎ msg|| ⏎ 
+r73c2|in| ⏎ 

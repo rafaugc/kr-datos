@@ -1921,3 +1921,55 @@ r3383c1|sr| ⏎
 r3383c5|ti|49.257 ⏎ r3383c6|ib|20.949 ⏎ r3383c7|in|5.605 ⏎ r3383c8|in|49.257 ⏎ r3383|*|49257| ⏎ 
 r3388c4|dr|NEO LEVELAP ⏎ 
 r3389c4|dr|ESCUELADEKART.COM ⏎ r3386c4|dr|KARTING NOW ⏎ r3387c4|dr|MV RACING TEAM ⏎ r3390c4|dr|ASR MOTORSPORT GREY ⏎ r3385c4|dr|KARTÁSTROFE RACING TEAM ⏎ r3383c4|dr|KARTÁSTROFE ⏎ r3384c4|dr|DERRAPANDO ANDO ⏎ r3407c4|dr|RHG PERFORMANCE ⏎ 
+r3407c1|sr| ⏎ 
+r3407c5|ti|55.973 ⏎ r3407c6|ib|29.625 ⏎ r3407c7|in|29.625 ⏎ r3407c8|in|55.973 ⏎ r3407|*|55973| ⏎ 
+dyn1|countdown|6869686 ⏎ 
+r3388c5|tb|46.711 ⏎ r3388c6|in|Vuelta 7 ⏎ r3388c8|tb|46.711 ⏎ r3389c1|in| ⏎ r3386c1|in| ⏎ r3386c8|in|46.922 ⏎ r3387c1|in| ⏎ r3390c1|in| ⏎ r3385c1|in| ⏎ r3383c1|in| ⏎ r3384c1|in| ⏎ r3407c1|in| ⏎ r3388|*|46711| ⏎ msg||Mejor vuelta : NEO LEVELAP - 46.711 (53.95 Km/h) ⏎ 
+r3388c5|ti|46.711 ⏎ r3388c8|in|46.711 ⏎ r3389c1|sr| ⏎ r3389c5|tb|46.644 ⏎ r3389c6|ib|0.629 ⏎ r3389c7|in|0.629 ⏎ r3389c8|tb|46.644 ⏎ r3389|*|46644| ⏎ msg||Mejor vuelta : ESCUELADEKART.COM - 46.644 (54.03 Km/h) ⏎ 
+r3386c1|sr| ⏎ 
+r3386c5|tn|47.157 ⏎ r3386c6|ib|2.067 ⏎ r3386c7|in|1.438 ⏎ r3386|*|47091| ⏎ 
+r3387c1|sr| ⏎ r3387c5|ti|47.004 ⏎ r3387c6|ib|2.309 ⏎ r3387c7|in|0.242 ⏎ r3387c8|in|47.004 ⏎ r3387|*|47004| ⏎ 
+r3388c4|drteam|JON DEL VALLE [0:05] ⏎ r3389c4|drteam|IKER RAMOS [0:05] ⏎ r3386c4|drteam|MATÍAS GARCÍA [0:05] ⏎ r3387c4|drteam|DARÍO FERRERAS [0:05] ⏎ r3390c4|drteam|STEPHEN MULHERN LÓPEZ-OLIVA [0:05] ⏎ r3385c4|drteam|RAÚL IGLESIAS [0:05] ⏎ r3383c4|drteam|MIGUEL ÁNGEL RUEDA DE LA CASA [0:05] ⏎ r3384c4|drteam|DANIEL GÓMEZ JEREZ [0:05] ⏎ r3407c4|drteam|HÉCTOR SOLA BALAÑA [0:05] ⏎ 
+r3390c1|sr| ⏎ r3390c5|ti|47.571 ⏎ r3390c6|ib|7.817 ⏎ r3390c7|in|5.508 ⏎ r3390c8|in|47.571 ⏎ r3390|*|47571| ⏎ 
+r3388c4|dr|NEO LEVELAP ⏎ 
+r3389c4|dr|ESCUELADEKART.COM ⏎ r3386c4|dr|KARTING NOW ⏎ r3387c4|dr|MV RACING TEAM ⏎ r3390c4|dr|ASR MOTORSPORT GREY ⏎ r3385c4|dr|KARTÁSTROFE RACING TEAM ⏎ r3383c4|dr|KARTÁSTROFE ⏎ r3384c4|dr|DERRAPANDO ANDO ⏎ r3407c4|dr|RHG PERFORMANCE ⏎ 
+r3385c1|sr| ⏎ r3385c5|tn|50.750 ⏎ r3385c6|ib|19.383 ⏎ r3385c7|in|11.566 ⏎ r3385|*|48828| ⏎ 
+r3384c1|sr| ⏎ r3384c5|tn|57.035 ⏎ r3384c7|in|49.196 ⏎ r3384|*|56465| ⏎ 
+r3383c1|sr| ⏎ r3383c5|tn|49.551 ⏎ r3383c6|ib|23.789 ⏎ r3383c7|in|4.406 ⏎ r3383|*|49257| ⏎ 
+r3388c9|in|0:06 ⏎ 
+r3389c9|in|0:06 ⏎ r3386c9|in|0:06 ⏎ r3387c9|in|0:06 ⏎ r3390c9|in|0:06 ⏎ r3385c9|in|0:06 ⏎ r3383c9|in|0:06 ⏎ r3384c9|in|0:06 ⏎ r3407c9|in|0:06 ⏎ 
+dyn1|countdown|6839610 ⏎ 
+r3388c4|drteam|JON DEL VALLE [0:06] ⏎ r3389c4|drteam|IKER RAMOS [0:06] ⏎ r3386c4|drteam|MATÍAS GARCÍA [0:06] ⏎ r3387c4|drteam|DARÍO FERRERAS [0:06] ⏎ r3390c4|drteam|STEPHEN MULHERN LÓPEZ-OLIVA [0:06] ⏎ r3385c4|drteam|RAÚL IGLESIAS [0:06] ⏎ r3383c4|drteam|MIGUEL ÁNGEL RUEDA DE LA CASA [0:06] ⏎ r3384c4|drteam|DANIEL GÓMEZ JEREZ [0:06] ⏎ r3407c4|drteam|HÉCTOR SOLA BALAÑA [0:06] ⏎ 
+r3388c4|dr|NEO LEVELAP ⏎ 
+r3389c4|dr|ESCUELADEKART.COM ⏎ r3386c4|dr|KARTING NOW ⏎ r3387c4|dr|MV RACING TEAM ⏎ r3390c4|dr|ASR MOTORSPORT GREY ⏎ r3385c4|dr|KARTÁSTROFE RACING TEAM ⏎ r3383c4|dr|KARTÁSTROFE ⏎ r3384c4|dr|DERRAPANDO ANDO ⏎ r3407c4|dr|RHG PERFORMANCE ⏎ 
+r3388c5|tb|46.383 ⏎ 
+r3388c6|in|Vuelta 8 ⏎ r3388c8|tb|46.383 ⏎ r3389c1|in| ⏎ r3389c5|ti|46.644 ⏎ r3389c8|in|46.644 ⏎ r3386c1|in| ⏎ r3387c1|in| ⏎ r3390c1|in| ⏎ r3385c1|in| ⏎ r3383c1|in| ⏎ r3384c1|in| ⏎ r3407c6|ib|2 Vueltas ⏎ r3388|*|46383| ⏎ msg||Mejor vuelta : NEO LEVELAP - 46.383 (54.33 Km/h) ⏎ 
+r3389c1|sr| ⏎ r3389c5|tn|46.750 ⏎ r3389c6|ib|0.996 ⏎ r3389c7|in|0.996 ⏎ r3389|*|46644| ⏎ 
+r3387c1|su| ⏎ r3387c2||3 ⏎ r3387c5|ti|46.863 ⏎ r3387c6|ib|2.789 ⏎ r3387c7|in|1.793 ⏎ r3387c8|in|46.863 ⏎ r3386c1|sd| ⏎ r3386c2||4 ⏎ r3386c7|in| ⏎ r3390c7|in|5.750 ⏎ r3386|#|4 ⏎ r3387|*|46863| ⏎ r3387|#|3 ⏎ 
+r3386c5|tn|47.437 ⏎ 
+r3386c6|ib|3.121 ⏎ r3386c7|in|0.332 ⏎ r3386|*|47133| ⏎ 
+r3407c1|sr| ⏎ 
+r3407c5|tn|57.918 ⏎ r3407c7|in|30.508 ⏎ r3407|*|55973| ⏎ 
+r3390c1|sr| ⏎ 
+r3390c5|ti|47.445 ⏎ r3390c6|ib|8.879 ⏎ r3390c7|in|5.758 ⏎ r3390c8|in|47.445 ⏎ r3390|*|47445| ⏎ 
+dyn1|countdown|6809584 ⏎ 
+r3388c4|drteam|JON DEL VALLE [0:06] ⏎ 
+r3389c4|drteam|IKER RAMOS [0:06] ⏎ r3387c4|drteam|DARÍO FERRERAS [0:06] ⏎ r3386c4|drteam|MATÍAS GARCÍA [0:06] ⏎ r3390c4|drteam|STEPHEN MULHERN LÓPEZ-OLIVA [0:06] ⏎ r3385c4|drteam|RAÚL IGLESIAS [0:06] ⏎ r3383c4|drteam|MIGUEL ÁNGEL RUEDA DE LA CASA [0:06] ⏎ r3384c4|drteam|DANIEL GÓMEZ JEREZ [0:06] ⏎ r3407c4|drteam|HÉCTOR SOLA BALAÑA [0:06] ⏎ 
+r3385c1|sr| ⏎ r3385c5|tn|49.227 ⏎ r3385c6|ib|22.227 ⏎ r3385c7|in|13.348 ⏎ r3385|*|49029| ⏎ 
+r3383c1|sr| ⏎ 
+r3383c5|ti|49.231 ⏎ r3383c6|ib|26.637 ⏎ r3383c7|in|4.410 ⏎ r3383c8|in|49.231 ⏎ r3384c7|in|1 Vuelta ⏎ r3383|*|49231| ⏎ 
+r3388c4|dr|NEO LEVELAP ⏎ 
+r3389c4|dr|ESCUELADEKART.COM ⏎ r3387c4|dr|MV RACING TEAM ⏎ r3386c4|dr|KARTING NOW ⏎ r3390c4|dr|ASR MOTORSPORT GREY ⏎ r3385c4|dr|KARTÁSTROFE RACING TEAM ⏎ r3383c4|dr|KARTÁSTROFE ⏎ r3384c4|dr|DERRAPANDO ANDO ⏎ r3407c4|dr|RHG PERFORMANCE ⏎ 
+r3384c1|sr| ⏎ 
+r3384c5|tn|55.328 ⏎ r3384|*|55295| ⏎ 
+r3387c1|sr| ⏎ r3386c1|sr| ⏎ 
+r3388c9|in|0:07 ⏎ r3389c9|in|0:07 ⏎ r3387c9|in|0:07 ⏎ r3386c9|in|0:07 ⏎ r3390c9|in|0:07 ⏎ r3385c9|in|0:07 ⏎ r3383c9|in|0:07 ⏎ r3384c9|in|0:07 ⏎ r3407c9|in|0:07 ⏎ 
+dyn1|countdown|6779566 ⏎ 
+r3388c5|tn|46.508 ⏎ r3388c6|in|Vuelta 9 ⏎ r3389c1|in| ⏎ r3387c1|in| ⏎ r3386c1|in| ⏎ r3390c1|in| ⏎ r3385c1|in| ⏎ r3383c1|in| ⏎ r3384c1|in| ⏎ r3407c1|in| ⏎ r3388|*|46383| ⏎ 
+r3388c4|drteam|JON DEL VALLE [0:07] ⏎ r3389c4|drteam|IKER RAMOS [0:07] ⏎ r3387c4|drteam|DARÍO FERRERAS [0:07] ⏎ r3386c4|drteam|MATÍAS GARCÍA [0:07] ⏎ r3390c4|drteam|STEPHEN MULHERN LÓPEZ-OLIVA [0:07] ⏎ r3385c4|drteam|RAÚL IGLESIAS [0:07] ⏎ r3383c4|drteam|MIGUEL ÁNGEL RUEDA DE LA CASA [0:07] ⏎ r3384c4|drteam|DANIEL GÓMEZ JEREZ [0:07] ⏎ r3407c4|drteam|HÉCTOR SOLA BALAÑA [0:07] ⏎ 
+r3389c1|sr| ⏎ r3389c5|ti|46.461 ⏎ r3389c6|ib|0.949 ⏎ r3389c7|in|0.949 ⏎ r3389c8|in|46.461 ⏎ r3389|*|46461| ⏎ 
+r3387c1|sr| ⏎ r3387c5|tn|46.906 ⏎ r3387c6|ib|3.187 ⏎ r3387c7|in|2.238 ⏎ r3387|*|46863| ⏎ 
+r3386c1|sr| ⏎ r3386c5|tn|47.027 ⏎ r3386c6|ib|3.640 ⏎ r3386c7|in|0.453 ⏎ r3386|*|47027| ⏎ 
+r3390c1|sr| ⏎ r3390c5|ti|47.211 ⏎ r3390c6|ib|9.582 ⏎ r3390c7|in|5.942 ⏎ r3390c8|in|47.211 ⏎ r3390|*|47211| ⏎ 
+r3388c4|dr|NEO LEVELAP ⏎ r3389c4|dr|ESCUELADEKART.COM ⏎ r3387c4|dr|MV RACING TEAM ⏎ r3386c4|dr|KARTING NOW ⏎ r3390c4|dr|ASR MOTORSPORT GREY ⏎ r3385c4|dr|KARTÁSTROFE RACING TEAM ⏎ r3383c4|dr|KARTÁSTROFE ⏎ r3384c4|dr|DERRAPANDO ANDO ⏎ r3407c4|dr|RHG PERFORMANCE ⏎ 
+r3407c1|sr| ⏎ r3407c5|tn|56.488 ⏎ r3407c7|in|31.668 ⏎ r3407|*|56232| ⏎ 

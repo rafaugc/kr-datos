@@ -3,38 +3,40 @@
   "nombre": "Ariza Racing Circuit",
   "conectado": true,
   "conexiones": 1,
-  "mensajes": 349,
-  "sesiones": 0,
+  "mensajes": 1111,
+  "sesiones": 5,
   "errores_lectura": 0,
-  "ultima_ejecucion": "2026-12-19 09:08 UTC",
-  "sesiones_total": 34,
-  "ultima_conexion_ok": "2026-12-19 09:08 UTC",
-  "ultima_sesion": "2026-12-11 20:12 R3"
+  "titulo": "HEAT 3",
+  "ultima_sesion": "2026-12-19 11:41 HEAT 3",
+  "ultima_ejecucion": "2026-12-19 11:17 UTC",
+  "sesiones_total": 39,
+  "ultima_conexion_ok": "2026-12-19 11:17 UTC"
  },
  "kartodromo-lucas-guerrero": {
   "nombre": "Kartódromo Lucas Guerrero",
   "conectado": true,
   "conexiones": 1,
-  "mensajes": 741,
-  "sesiones": 1,
+  "mensajes": 10603,
+  "sesiones": 2,
   "errores_lectura": 0,
-  "titulo": "TROFEO NAVIDAD 6H - Clasificación",
-  "ultima_sesion": "2026-12-19 09:39 TROFEO NAVIDAD 6H - Clasificación",
-  "ultima_ejecucion": "2026-12-19 09:08 UTC",
-  "sesiones_total": 175,
-  "ultima_conexion_ok": "2026-12-19 09:08 UTC"
+  "titulo": "TROFEO NAVIDAD 6H - Final",
+  "ultima_sesion": "2026-12-19 10:11 TROFEO NAVIDAD 6H - Final",
+  "ultima_ejecucion": "2026-12-19 11:17 UTC",
+  "sesiones_total": 177,
+  "ultima_conexion_ok": "2026-12-19 11:17 UTC"
  },
  "kartodromodeviana": {
   "nombre": "Kartódromo de Viana do Castelo",
   "conectado": true,
   "conexiones": 1,
-  "mensajes": 349,
-  "sesiones": 0,
+  "mensajes": 886,
+  "sesiones": 2,
   "errores_lectura": 0,
-  "ultima_ejecucion": "2026-12-19 09:08 UTC",
-  "sesiones_total": 147,
-  "ultima_conexion_ok": "2026-12-19 09:08 UTC",
-  "ultima_sesion": "2026-12-12 17:36 Sessão 2"
+  "titulo": "TSUNAMI HEAT 2 - Qualificação",
+  "ultima_sesion": "2026-12-19 10:54 TSUNAMI HEAT 1 - Final",
+  "ultima_ejecucion": "2026-12-19 11:17 UTC",
+  "sesiones_total": 149,
+  "ultima_conexion_ok": "2026-12-19 11:17 UTC"
  },
  "karting-vendrell": {
   "nombre": "Karting Vendrell",
@@ -43,9 +45,9 @@
   "mensajes": 349,
   "sesiones": 0,
   "errores_lectura": 0,
-  "ultima_ejecucion": "2026-12-19 09:08 UTC",
+  "ultima_ejecucion": "2026-12-19 11:17 UTC",
   "sesiones_total": 28,
-  "ultima_conexion_ok": "2026-12-19 09:08 UTC",
+  "ultima_conexion_ok": "2026-12-19 11:17 UTC",
   "ultima_sesion": "2026-11-28 17:00 CARRERA 1 4T ZUERA"
  },
  "karting-sevilla": {
@@ -55,9 +57,9 @@
   "mensajes": 349,
   "sesiones": 0,
   "errores_lectura": 0,
-  "ultima_ejecucion": "2026-12-19 09:08 UTC",
+  "ultima_ejecucion": "2026-12-19 11:17 UTC",
   "sesiones_total": 4,
-  "ultima_conexion_ok": "2026-12-19 09:08 UTC",
+  "ultima_conexion_ok": "2026-12-19 11:17 UTC",
   "ultima_sesion": "2026-12-07 23:51 CLAUDE TEST PULSERAS - TEST PULSERAS SIM"
  },
  "karting-rivas": {
@@ -67,9 +69,9 @@
   "mensajes": 349,
   "sesiones": 0,
   "errores_lectura": 0,
-  "ultima_ejecucion": "2026-12-19 09:08 UTC",
+  "ultima_ejecucion": "2026-12-19 11:17 UTC",
   "sesiones_total": 144,
-  "ultima_conexion_ok": "2026-12-19 09:08 UTC",
+  "ultima_conexion_ok": "2026-12-19 11:17 UTC",
   "ultima_sesion": "2026-12-15 22:11 Sesión 18"
  },
  "henakart": {
@@ -79,9 +81,9 @@
   "mensajes": 350,
   "sesiones": 0,
   "errores_lectura": 0,
-  "ultima_ejecucion": "2026-12-19 09:08 UTC",
+  "ultima_ejecucion": "2026-12-19 11:17 UTC",
   "sesiones_total": 25,
-  "ultima_conexion_ok": "2026-12-19 09:08 UTC",
+  "ultima_conexion_ok": "2026-12-19 11:17 UTC",
   "ultima_sesion": "2026-12-18 11:34 SPRINT CUP CLASH - HEAT 2 B"
  },
  "karting-campillos": {
@@ -91,9 +93,9 @@
   "mensajes": 349,
   "sesiones": 0,
   "errores_lectura": 0,
-  "ultima_ejecucion": "2026-12-19 09:08 UTC",
+  "ultima_ejecucion": "2026-12-19 11:17 UTC",
   "sesiones_total": 269,
-  "ultima_conexion_ok": "2026-12-19 09:08 UTC",
+  "ultima_conexion_ok": "2026-12-19 11:17 UTC",
   "ultima_sesion": "2026-12-06 18:26 Carrera 38"
  },
  "circuito-dr7": {
@@ -103,34 +105,34 @@
   "mensajes": 349,
   "sesiones": 0,
   "errores_lectura": 0,
-  "ultima_ejecucion": "2026-12-19 09:08 UTC",
+  "ultima_ejecucion": "2026-12-19 11:17 UTC",
   "sesiones_total": 77,
-  "ultima_conexion_ok": "2026-12-19 09:08 UTC",
+  "ultima_conexion_ok": "2026-12-19 11:17 UTC",
   "ultima_sesion": "2026-11-28 17:10 85B R2"
  },
  "karting-cabanillas": {
   "nombre": "Karting Cabanillas",
   "conectado": true,
   "conexiones": 1,
-  "mensajes": 350,
-  "sesiones": 0,
+  "mensajes": 1423,
+  "sesiones": 8,
   "errores_lectura": 0,
-  "titulo": "Sesión 42",
-  "ultima_ejecucion": "2026-12-19 09:08 UTC",
-  "sesiones_total": 136,
-  "ultima_conexion_ok": "2026-12-19 09:08 UTC",
-  "ultima_sesion": "2026-12-18 19:25 Sesión 42"
+  "titulo": "FEMENINA + SILVER - SPRINT",
+  "ultima_sesion": "2026-12-19 12:04 FEMENINA + SILVER - SPRINT",
+  "ultima_ejecucion": "2026-12-19 11:17 UTC",
+  "sesiones_total": 144,
+  "ultima_conexion_ok": "2026-12-19 11:17 UTC"
  },
  "karting-los-santos": {
   "nombre": "Karting Los Santos",
   "conectado": true,
   "conexiones": 1,
-  "mensajes": 350,
+  "mensajes": 349,
   "sesiones": 0,
   "errores_lectura": 0,
-  "ultima_ejecucion": "2026-12-19 09:08 UTC",
+  "ultima_ejecucion": "2026-12-19 11:17 UTC",
   "sesiones_total": 20,
-  "ultima_conexion_ok": "2026-12-19 09:08 UTC",
+  "ultima_conexion_ok": "2026-12-19 11:17 UTC",
   "ultima_sesion": "2026-11-29 18:01 Sesión 9"
  },
  "grancanaria-karting": {
@@ -140,9 +142,9 @@
   "mensajes": 349,
   "sesiones": 0,
   "errores_lectura": 0,
-  "ultima_ejecucion": "2026-12-19 09:08 UTC",
+  "ultima_ejecucion": "2026-12-19 11:17 UTC",
   "sesiones_total": 14,
-  "ultima_conexion_ok": "2026-12-19 09:08 UTC",
+  "ultima_conexion_ok": "2026-12-19 11:17 UTC",
   "ultima_sesion": "2026-12-06 09:42 25H de Gran Canaria - 25H de GRAN CANARIA"
  }
 }

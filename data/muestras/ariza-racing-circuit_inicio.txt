@@ -1413,3 +1413,106 @@ r3388c5|drteam|RUBEN ORTEGA [0:02] ⏎ r3386c5|drteam|JAVI LLAVE [0:02] ⏎ r339
 r3388c1|gf| ⏎ r3388c2|su| ⏎ r3388c3||1 ⏎ r3388c6|tb|52.301 ⏎ r3388c7|ib|52.301 ⏎ r3388c8|in| ⏎ r3388c9|in|3 ⏎ r3387c1|gm| ⏎ r3387c3||2 ⏎ r3387c6|ti|52.496 ⏎ r3387c8|in|0.195 ⏎ r3386c8|in|0.703 ⏎ r3390c8|in|2.488 ⏎ r3389c8|in|3.726 ⏎ r3385c8|in|5.816 ⏎ r3384c8|in|10.469 ⏎ r3383c8|in|10.867 ⏎ r3407c8|in|17.899 ⏎ r3387|#|2 ⏎ r3388|*|52301| ⏎ r3388|#|1 ⏎ 
 r3407c2|in| ⏎ 
 r3386c2|sr| ⏎ 
+r3386c6|ti|52.883 ⏎ r3386c7|ib|52.883 ⏎ r3386c8|in|0.582 ⏎ r3386c9|in|3 ⏎ r3386|*|52883| ⏎ 
+r3387c2|sr| ⏎ r3387c6|ti|52.446 ⏎ r3387c7|ib|52.446 ⏎ r3387c8|in|0.145 ⏎ r3387c9|in|3 ⏎ r3387|*|52446| ⏎ 
+r3390c2|sr| ⏎ 
+r3390c6|tn|54.801 ⏎ r3390c9|in|3 ⏎ r3390|*|54789| ⏎ 
+r3388c2|in| ⏎ 
+r3386c2|in| ⏎ 
+r3387c2|in| ⏎ 
+r3390c2|in| ⏎ 
+r3389c2|sr| ⏎ r3389c6|tn|56.418 ⏎ r3389c9|in|3 ⏎ r3389|*|56027| ⏎ 
+r3385c10|in|0:03 ⏎ 
+r3407c10|in|0:03 ⏎ 
+r3389c10|in|0:03 ⏎ 
+r3390c10|in|0:03 ⏎ 
+dyn1|countdown|719058 ⏎ 
+r3384c10|in|0:03 ⏎ 
+r3388c10|in|0:03 ⏎ 
+r3386c10|in|0:03 ⏎ 
+r3388c5|drteam|RUBEN ORTEGA [0:03] ⏎ 
+r3387c5|drteam|ALEJANDRO MARIAN [0:02] ⏎ r3386c5|drteam|JAVI LLAVE [0:03] ⏎ r3390c5|drteam|CARLOS MULHERN LÓPEZ-OLIVA [0:03] ⏎ r3389c5|drteam|IKER RAMOS [0:03] ⏎ r3384c5|drteam|JUAN ANTONIO SÁEZ TORRES [0:03] ⏎ r3383c5|drteam|LUIS MIGUEL GÓMEZ [0:02] ⏎ r3407c5|drteam|HÉCTOR SOLA BALAÑA [0:03] ⏎ r3387c5|drteam|ALEJANDRO MARIAN [0:03] ⏎ r3387c10|in|0:03 ⏎ 
+r3383c5|drteam|LUIS MIGUEL GÓMEZ [0:03] ⏎ 
+r3383c10|in|0:03 ⏎ 
+r3389c2|in| ⏎ 
+r3384c1|gs| ⏎ 
+r3384c2|sr| ⏎ r3384c6|ti|59.973 ⏎ r3384c7|ib|59.973 ⏎ r3384c8|in|7.672 ⏎ r3384c9|in|3 ⏎ r3383c1|gs| ⏎ r3384|*|59973| ⏎ 
+r3383c1|gf| ⏎ 
+r3383c2|su| ⏎ r3383c3||6 ⏎ r3383c6|ti|57.934 ⏎ r3383c7|ib|57.934 ⏎ r3383c8|in|5.633 ⏎ r3383c9|in|3 ⏎ r3385c1|gl| ⏎ r3385c3||7 ⏎ r3384c3||8 ⏎ r3383|*|57934| ⏎ r3383|#|6 ⏎ r3384|#|8 ⏎ r3385|#|7 ⏎ 
+r3388c5|dr|NEO LEVELAP ⏎ r3387c5|dr|MV RACING TEAM ⏎ r3386c5|dr|KARTING NOW ⏎ r3390c5|dr|ASR MOTORSPORT GREY ⏎ r3389c5|dr|ESCUELADEKART.COM ⏎ r3383c5|dr|KARTÁSTROFE ⏎ r3384c5|dr|DERRAPANDO ANDO ⏎ r3407c5|dr|RHG PERFORMANCE ⏎ 
+r3385c2|sr| ⏎ 
+r3385c6|tn|1:07.156 ⏎ r3385c9|in|3 ⏎ r3385|*|58117| ⏎ 
+r3384c2|in| ⏎ 
+r3383c2|in| ⏎ 
+r3385c2|in| ⏎ 
+dyn1|countdown|688976 ⏎ 
+r3388c2|sr| ⏎ 
+r3388c6|tn|52.574 ⏎ r3388c9|in|4 ⏎ r3388|*|52301| ⏎ r3388c5|drteam|RUBEN ORTEGA [0:03] ⏎ 
+r3387c5|drteam|ALEJANDRO MARIAN [0:03] ⏎ r3386c5|drteam|JAVI LLAVE [0:03] ⏎ r3390c5|drteam|CARLOS MULHERN LÓPEZ-OLIVA [0:03] ⏎ r3389c5|drteam|IKER RAMOS [0:03] ⏎ r3383c5|drteam|LUIS MIGUEL GÓMEZ [0:03] ⏎ r3384c5|drteam|JUAN ANTONIO SÁEZ TORRES [0:03] ⏎ r3407c5|drteam|HÉCTOR SOLA BALAÑA [0:03] ⏎ 
+r3387c1|gf| ⏎ r3387c2|su| ⏎ r3387c3||1 ⏎ r3387c6|tb|51.875 ⏎ r3387c7|ib|51.875 ⏎ r3387c8|in| ⏎ r3387c9|in|4 ⏎ r3388c1|gl| ⏎ r3388c3||2 ⏎ r3388c8|in|0.426 ⏎ r3386c1|gs| ⏎ r3386c8|in|1.008 ⏎ r3390c8|in|2.914 ⏎ r3389c8|in|4.152 ⏎ r3383c8|in|6.059 ⏎ r3385c8|in|6.242 ⏎ r3384c8|in|8.098 ⏎ r3407c8|in|18.325 ⏎ r3387|*|51875| ⏎ r3387|#|1 ⏎ r3388|#|2 ⏎ 
+r3390c1|gf| ⏎ r3390c2|su| ⏎ r3390c3||3 ⏎ r3390c6|ti|52.879 ⏎ r3390c7|ib|52.879 ⏎ r3390c8|in|1.004 ⏎ r3390c9|in|4 ⏎ r3386c1|gl| ⏎ r3386c3||4 ⏎ r3386|#|4 ⏎ r3390|*|52879| ⏎ r3390|#|3 ⏎ 
+r3388c2|in| ⏎ 
+r3387c5|dr|MV RACING TEAM ⏎ 
+r3388c5|dr|NEO LEVELAP ⏎ r3390c5|dr|ASR MOTORSPORT GREY ⏎ r3386c5|dr|KARTING NOW ⏎ r3389c5|dr|ESCUELADEKART.COM ⏎ r3383c5|dr|KARTÁSTROFE ⏎ r3384c5|dr|DERRAPANDO ANDO ⏎ r3407c5|dr|RHG PERFORMANCE ⏎ 
+r3387c2|in| ⏎ 
+r3390c2|in| ⏎ 
+r3386c1|gm| ⏎ 
+r3389c1|gl| ⏎ r3389c2|sr| ⏎ r3389c6|ti|53.578 ⏎ r3389c7|ib|53.578 ⏎ r3389c8|in|1.703 ⏎ r3389c9|in|4 ⏎ r3389|*|53578| ⏎ 
+r3407c2|sr| ⏎ r3407c6|tn|1:23.969 ⏎ r3407c9|in|3 ⏎ r3407|*|72337| ⏎ 
+r3385c10|in|0:04 ⏎ 
+r3407c10|in|0:04 ⏎ 
+r3389c10|in|0:04 ⏎ 
+r3390c10|in|0:04 ⏎ 
+dyn1|countdown|658970 ⏎ 
+r3384c10|in|0:04 ⏎ r3389c2|in| ⏎ 
+r3388c10|in|0:04 ⏎ 
+r3386c10|in|0:04 ⏎ 
+r3387c10|in|0:04 ⏎ 
+r3387c5|drteam|ALEJANDRO MARIAN [0:04] ⏎ r3388c5|drteam|RUBEN ORTEGA [0:04] ⏎ r3390c5|drteam|CARLOS MULHERN LÓPEZ-OLIVA [0:04] ⏎ r3386c5|drteam|JAVI LLAVE [0:04] ⏎ r3389c5|drteam|IKER RAMOS [0:04] ⏎ r3383c5|drteam|LUIS MIGUEL GÓMEZ [0:03] ⏎ r3384c5|drteam|JUAN ANTONIO SÁEZ TORRES [0:04] ⏎ r3407c5|drteam|HÉCTOR SOLA BALAÑA [0:04] ⏎ 
+r3383c5|drteam|LUIS MIGUEL GÓMEZ [0:04] ⏎ 
+r3383c10|in|0:04 ⏎ 
+r3407c2|in| ⏎ 
+r3386c2|ss| ⏎ 
+r3383c1|gs| ⏎ 
+r3383c2|sr| ⏎ r3383c6|ti|56.593 ⏎ r3383c7|ib|56.593 ⏎ r3383c8|in|4.718 ⏎ r3383c9|in|4 ⏎ r3385c1|gs| ⏎ r3383|*|56593| ⏎ 
+r3385c2|su| ⏎ 
+r3385c3||6 ⏎ r3385c6|ti|55.699 ⏎ r3385c7|ib|55.699 ⏎ r3385c8|in|3.824 ⏎ r3385c9|in|4 ⏎ r3383c3||7 ⏎ r3383|#|7 ⏎ r3385|*|55699| ⏎ r3385|#|6 ⏎ 
+r3387c5|dr|MV RACING TEAM ⏎ 
+r3388c5|dr|NEO LEVELAP ⏎ r3390c5|dr|ASR MOTORSPORT GREY ⏎ r3386c5|dr|KARTING NOW ⏎ r3389c5|dr|ESCUELADEKART.COM ⏎ r3383c5|dr|KARTÁSTROFE ⏎ r3384c5|dr|DERRAPANDO ANDO ⏎ r3407c5|dr|RHG PERFORMANCE ⏎ 
+r3384c2|sr| ⏎ 
+r3384c6|tn|1:04.879 ⏎ r3384c9|in|4 ⏎ r3384|*|59973| ⏎ 
+r3383c2|in| ⏎ 
+r3385c2|in| ⏎ 
+r3390c2|si| ⏎ r3390c10|to|00. ⏎ r3390c11|in|1 ⏎ r3390|*in|0 ⏎ 
+r3390c10|to|01. ⏎ 
+r3390c10|to|02. ⏎ 
+r3390c10|to|03. ⏎ 
+r3384c2|in| ⏎ 
+r3390c10|to|04. ⏎ 
+r3388c2|sr| ⏎ 
+r3388c6|tn|52.422 ⏎ r3388c9|in|5 ⏎ r3388|*|52361| ⏎ r3390c10|to|05. ⏎ 
+r3390c10|to|06. ⏎ 
+r3390c10|to|07. ⏎ 
+r3387c2|sr| ⏎ r3387c6|tn|51.949 ⏎ r3387c9|in|5 ⏎ r3387|*|51875| ⏎ 
+r3390c10|to|08. ⏎ 
+r3390c10|to|09. ⏎ 
+dyn1|countdown|628833 ⏎ 
+r3390c10|to|10. ⏎ 
+r3390c10|to|11. ⏎ 
+r3390c10|to|12. ⏎ 
+r3386c2|sr| ⏎ 
+r3386c6|tn|1:49.680 ⏎ r3386c9|in|4 ⏎ r3386|*|52883| ⏎ r3387c5|drteam|ALEJANDRO MARIAN [0:04] ⏎ 
+r3388c5|drteam|RUBEN ORTEGA [0:04] ⏎ r3390c5|drteam|CARLOS MULHERN LÓPEZ-OLIVA [0:04] ⏎ r3386c5|drteam|JAVI LLAVE [0:04] ⏎ r3389c5|drteam|IKER RAMOS [0:04] ⏎ r3383c5|drteam|LUIS MIGUEL GÓMEZ [0:04] ⏎ r3384c5|drteam|JUAN ANTONIO SÁEZ TORRES [0:04] ⏎ r3407c5|drteam|HÉCTOR SOLA BALAÑA [0:04] ⏎ r3390c10|to|13. ⏎ 
+r3390c10|to|14. ⏎ 
+r3388c2|in| ⏎ 
+r3390c10|to|15. ⏎ 
+r3390c10|to|16. ⏎ 
+r3390c10|to|17. ⏎ 
+r3387c2|in| ⏎ 
+r3390c10|to|18. ⏎ 
+r3390c10|to|19. ⏎ 
+r3390c10|to|20. ⏎ 
+r3390c10|to|21. ⏎ 
+r3390c10|to|22. ⏎ 
+r3386c2|in| ⏎ 
+r3387c5|dr|MV RACING TEAM ⏎ 

@@ -485,3 +485,18 @@ r6440c1|gm| ⏎ r6440c2|su| ⏎ r6440c3||16 ⏎ r6440c6|ti|1:01.748 ⏎ r6440c7|
 r6439c2|in| ⏎ 
 r6439c2|so| ⏎ 
 r6439|*out|0 ⏎ 
+r6440c2|so| ⏎ r6440|*out|0 ⏎ 
+r6446c2|ss| ⏎ 
+r6433c2|ss| ⏎ 
+r6429c2|ss| ⏎ 
+dyn1|countdown|479153 ⏎ 
+r6435c2|ss| ⏎ 
+r6427c2|ss| ⏎ 
+light|lf| ⏎ com||<p><b>21:39</b><span data-flag="chequered"></span>Llegada</p><p><b>21:28</b><span data-flag="green"></span>Start</p> ⏎ r6442c2|sf| ⏎ r6433c2|sf| ⏎ r6438c2|sf| ⏎ r6435c2|sf| ⏎ r6445c2|sf| ⏎ r6432c2|sf| ⏎ r6464c2|sf| ⏎ r6427c2|sf| ⏎ r6426c2|sf| ⏎ r6429c2|sf| ⏎ r6466c2|sf| ⏎ r6446c2|sf| ⏎ r6444c2|sf| ⏎ r6434c2|sf| ⏎ r6447c2|sf| ⏎ 
+dyn1|text| ⏎ 
+r6431c2|sf| ⏎ 
+r6449c2|sf| ⏎ 
+r6430c2|sf| ⏎ 
+r6437c2|sf| ⏎ 
+r6465c2|sf| ⏎ 
+ ⏎ 

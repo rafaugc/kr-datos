@@ -722,3 +722,15 @@ r72c2|in| ⏎
 dyn1|countdown|390566 ⏎ 
 dyn1|countdown|360552 ⏎ 
 r68c2|sr| ⏎ r68c6|tn|1:13.101 ⏎ r68c9|in|4 ⏎ r68|*|63895| ⏎ 
+r68c2|in| ⏎ 
+r72c2|sr| ⏎ r72c6|tn|1:09.258 ⏎ r72c9|in|3 ⏎ r72|*|65406| ⏎ 
+dyn1|countdown|330564 ⏎ 
+r72c2|in| ⏎ 
+dyn1|countdown|300486 ⏎ 
+r68c2|sr| ⏎ r68c6|tb|1:03.600 ⏎ r68c7|ib|1:03.600 ⏎ r68c9|in|5 ⏎ r72c8|in|1.806 ⏎ r68|*|63600| ⏎ 
+r68c2|in| ⏎ 
+dyn1|countdown|270352 ⏎ 
+r72c2|sr| ⏎ 
+r72c6|tn|1:08.593 ⏎ r72c9|in|4 ⏎ r72|*|67012| ⏎ 
+r72c2|in| ⏎ 
+dyn1|countdown|240249 ⏎ 

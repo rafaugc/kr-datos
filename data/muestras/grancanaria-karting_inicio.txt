@@ -978,3 +978,18 @@ init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#0080FF !important; color
  ⏎ 
 dyn1|text|00:25:30 ⏎ 
 dyn1|text|00:30:30 ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+light|lg| ⏎ com||<p><b>23:51</b><span data-flag="green"></span>Start</p> ⏎ r6444c2|so| ⏎ r6444|*out|0 ⏎ dyn1|countdown|1830470 ⏎ 
+r6431c2|so| ⏎ 
+r6431|*out|0 ⏎ 
+r6435c2|so| ⏎ 
+r6435|*out|0 ⏎ 
+r6425c2|so| ⏎ r6425|*out|0 ⏎ 
+r6446c2|so| ⏎ 
+r6446|*out|0 ⏎ r6442c2|so| ⏎ r6442|*out|0 ⏎ 
+r6462c2|so| ⏎ r6462|*out|0 ⏎ 
+r6465c2|so| ⏎ 
+r6465|*out|0 ⏎ 
+r6445c2|so| ⏎ r6445|*out|0 ⏎ r6433c2|so| ⏎ r6433|*out|0 ⏎ 

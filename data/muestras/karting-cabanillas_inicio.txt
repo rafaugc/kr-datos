@@ -933,3 +933,53 @@ r2609c6|tn|1:07.031 ⏎ r2609c7|ib|47.987 ⏎ r2609|*|| ⏎
  ⏎ 
 init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#FF8000 !important; color:#FFFFFF !important; ⏎ css|no2|border-bottom-color:#0080FF !important; color:#FFFFFF !important; ⏎ css|no3|border-bottom-color:#80FFFF !important; color:#000000 !important; ⏎ css|no4|border-bottom-color:#000000 !important; color:#FFFFFF !important; ⏎ css|no5|border-bottom-color:#8000FF !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1||GOLD +95 ⏎ title2||SUPERPOLE ⏎ dyn1|text|00:02:00 ⏎ light|lr| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Pista Principal (850m) ⏎ com|| ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="31" data-min="16">Piloto</td><td data-id="c6" data-type="llp" data-pr="2" data-width="22" data-min="7">Última vuelta</td><td data-id="c7" data-type="blp" data-pr="1" data-width="22" data-min="7">Mejor vuelta</td><td data-id="c8" data-type="gap" data-pr="4" data-width="15" data-min="7">Gap</td><td data-id="c9" data-type="tlp" data-pr="5" data-width="8" data-min="4">Vueltas</td></tr><tr data-id="r2618" data-pos="1"><td data-id="r2618c1" class="in"></td><td data-id="r2618c2" class="in"></td><td class="rk"><div><p data-id="r2618c3" class=""></p></div></td><td class="no"><div data-id="r2618c4" class="no2">3</div></td><td data-id="r2618c5" class="dr">Álvaro [A.REY]</td><td data-id="r2618c6" class=""></td><td data-id="r2618c7" class="ib"></td><td data-id="r2618c8" class="in"></td><td data-id="r2618c9" class="in"></td></tr><tr data-id="r2619" data-pos="2"><td data-id="r2619c1" class="in"></td><td data-id="r2619c2" class="in"></td><td class="rk"><div><p data-id="r2619c3" class=""></p></div></td><td class="no"><div data-id="r2619c4" class="no2">6</div></td><td data-id="r2619c5" class="dr">Álex [ALEX MÁRQUEZ]</td><td data-id="r2619c6" class=""></td><td data-id="r2619c7" class="ib"></td><td data-id="r2619c8" class="in"></td><td data-id="r2619c9" class="in"></td></tr><tr data-id="r2620" data-pos="3"><td data-id="r2620c1" class="in"></td><td data-id="r2620c2" class="in"></td><td class="rk"><div><p data-id="r2620c3" class=""></p></div></td><td class="no"><div data-id="r2620c4" class="no2">1</div></td><td data-id="r2620c5" class="dr">Kino [KINO]</td><td data-id="r2620c6" class=""></td><td data-id="r2620c7" class="ib"></td><td data-id="r2620c8" class="in"></td><td data-id="r2620c9" class="in"></td></tr><tr data-id="r2621" data-pos="4"><td data-id="r2621c1" class="in"></td><td data-id="r2621c2" class="in"></td><td class="rk"><div><p data-id="r2621c3" class=""></p></div></td><td class="no"><div data-id="r2621c4" class="no2">4</div></td><td data-id="r2621c5" class="dr">Joan [GIGI]</td><td data-id="r2621c6" class=""></td><td data-id="r2621c7" class="ib"></td><td data-id="r2621c8" class="in"></td><td data-id="r2621c9" class="in"></td></tr><tr data-id="r2622" data-pos="5"><td data-id="r2622c1" class="in"></td><td data-id="r2622c2" class="in"></td><td class="rk"><div><p data-id="r2622c3" class=""></p></div></td><td class="no"><div data-id="r2622c4" class="no2">8</div></td><td data-id="r2622c5" class="dr">José [JOSH]</td><td data-id="r2622c6" class=""></td><td data-id="r2622c7" class="ib"></td><td data-id="r2622c8" class="in"></td><td data-id="r2622c9" class="in"></td></tr><tr data-id="r2623" data-pos="6"><td data-id="r2623c1" class="in"></td><td data-id="r2623c2" class="in"></td><td class="rk"><div><p data-id="r2623c3" class=""></p></div></td><td class="no"><div data-id="r2623c4" class="no2">19</div></td><td data-id="r2623c5" class="dr">Gabriel [BRASII]</td><td data-id="r2623c6" class=""></td><td data-id="r2623c7" class="ib"></td><td data-id="r2623c8" class="in"></td><td data-id="r2623c9" class="in"></td></tr><tr data-id="r2624" data-pos="7"><td data-id="r2624c1" class="in"></td><td data-id="r2624c2" class="in"></td><td class="rk"><div><p data-id="r2624c3" class=""></p></div></td><td class="no"><div data-id="r2624c4" class="no2">17</div></td><td data-id="r2624c5" class="dr">Jesús [MEDINA]</td><td data-id="r2624c6" class=""></td><td data-id="r2624c7" class="ib"></td><td data-id="r2624c8" class="in"></td><td data-id="r2624c9" class="in"></td></tr><tr data-id="r2625" data-pos="8"><td data-id="r2625c1" class="in"></td><td data-id="r2625c2" class="in"></td><td class="rk"><div><p data-id="r2625c3" class=""></p></div></td><td class="no"><div data-id="r2625c4" class="no2">15</div></td><td data-id="r2625c5" class="dr">María José [MJM]</td><td data-id="r2625c6" class=""></td><td data-id="r2625c7" class="ib"></td><td data-id="r2625c8" class="in"></td><td data-id="r2625c9" class="in"></td></tr><tr data-id="r2626" data-pos="9"><td data-id="r2626c1" class="in"></td><td data-id="r2626c2" class="in"></td><td class="rk"><div><p data-id="r2626c3" class=""></p></div></td><td class="no"><div data-id="r2626c4" class="no2">14</div></td><td data-id="r2626c5" class="dr">Óscar [ÓSCAR]</td><td data-id="r2626c6" class=""></td><td data-id="r2626c7" class="ib"></td><td data-id="r2626c8" class="in"></td><td data-id="r2626c9" class="in"></td></tr><tr data-id="r2627" data-pos="10"><td data-id="r2627c1" class="in"></td><td data-id="r2627c2" class="in"></td><td class="rk"><div><p data-id="r2627c3" class=""></p></div></td><td class="no"><div data-id="r2627c4" class="no2">5</div></td><td data-id="r2627c5" class="dr">Alfonso [ALFONS]</td><td data-id="r2627c6" class=""></td><td data-id="r2627c7" class="ib"></td><td data-id="r2627c8" class="in"></td><td data-id="r2627c9" class="in"></td></tr><tr data-id="r2628" data-pos="11"><td data-id="r2628c1" class="in"></td><td data-id="r2628c2" class="in"></td><td class="rk"><div><p data-id="r2628c3" class=""></p></div></td><td class="no"><div data-id="r2628c4" class="no2">9</div></td><td data-id="r2628c5" class="dr">Denis [DENIS]</td><td data-id="r2628c6" class=""></td><td data-id="r2628c7" class="ib"></td><td data-id="r2628c8" class="in"></td><td data-id="r2628c9" class="in"></td></tr><tr data-id="r2629" data-pos="12"><td data-id="r2629c1" class="in"></td><td data-id="r2629c2" class="in"></td><td class="rk"><div><p data-id="r2629c3" class=""></p></div></td><td class="no"><div data-id="r2629c4" class="no2">18</div></td><td data-id="r2629c5" class="dr">Óscar [O.MONTALVO]</td><td data-id="r2629c6" class=""></td><td data-id="r2629c7" class="ib"></td><td data-id="r2629c8" class="in"></td><td data-id="r2629c9" class="in"></td></tr></tbody> ⏎ msg|| ⏎ 
  ⏎ 
+ ⏎ 
+light|lg| ⏎ 
+com||<p><b>11:35</b><span data-flag="green"></span>Start</p> ⏎ dyn1|countdown|120289 ⏎ r2628c2|sr| ⏎ r2628|*|| ⏎ 
+r2627c2|sr| ⏎ 
+r2627|*|| ⏎ 
+r2622c2|sr| ⏎ 
+r2622|*|| ⏎ 
+r2618c2|sr| ⏎ 
+r2618|*|| ⏎ 
+r2628c2|in| ⏎ 
+r2623c2|sr| ⏎ r2623|*|| ⏎ 
+r2627c2|in| ⏎ 
+r2629c2|sr| ⏎ 
+r2629|*|| ⏎ 
+r2622c2|in| ⏎ 
+r2619c2|sr| ⏎ r2619|*|| ⏎ 
+r2618c2|in| ⏎ 
+r2623c2|in| ⏎ 
+r2625c2|sr| ⏎ 
+r2625|*|| ⏎ 
+r2624c2|sr| ⏎ r2624|*|| ⏎ r2629c2|in| ⏎ 
+r2619c2|in| ⏎ 
+r2620c2|sr| ⏎ r2620|*|| ⏎ 
+dyn1|countdown|90243 ⏎ 
+r2621c2|sr| ⏎ r2621|*|| ⏎ 
+r2625c2|in| ⏎ 
+r2624c2|in| ⏎ 
+r2620c2|in| ⏎ 
+r2626c2|sr| ⏎ 
+r2626|*|| ⏎ 
+r2621c2|in| ⏎ 
+r2626c2|in| ⏎ 
+dyn1|countdown|60172 ⏎ 
+r2628c1|gs| ⏎ 
+r2628c2|su| ⏎ r2628c3||1 ⏎ r2628c6|tb|1:06.481 ⏎ r2628c7|ib|1:06.481 ⏎ r2628c9|in|1 ⏎ r2618|#|2 ⏎ r2619|#|3 ⏎ r2620|#|4 ⏎ r2621|#|5 ⏎ r2622|#|6 ⏎ r2623|#|7 ⏎ r2624|#|8 ⏎ r2625|#|9 ⏎ r2626|#|10 ⏎ r2627|#|11 ⏎ r2628|*|66481| ⏎ r2628|#|1 ⏎ 
+r2627c1|gs| ⏎ r2627c2|su| ⏎ r2627c3||2 ⏎ r2627c6|ti|1:07.617 ⏎ r2627c7|ib|1:07.617 ⏎ r2627c8|in|1.136 ⏎ r2627c9|in|1 ⏎ r2618|#|3 ⏎ r2619|#|4 ⏎ r2620|#|5 ⏎ r2621|#|6 ⏎ r2622|#|7 ⏎ r2623|#|8 ⏎ r2624|#|9 ⏎ r2625|#|10 ⏎ r2626|#|11 ⏎ r2627|*|67617| ⏎ r2627|#|2 ⏎ 
+r2628c1|gf| ⏎ r2622c1|gl| ⏎ r2622c2|su| ⏎ r2622c3||2 ⏎ r2622c6|ti|1:06.883 ⏎ r2622c7|ib|1:06.883 ⏎ r2622c8|in|0.402 ⏎ r2622c9|in|1 ⏎ r2627c2|sr| ⏎ r2627c3||3 ⏎ r2618|#|4 ⏎ r2619|#|5 ⏎ r2620|#|6 ⏎ r2621|#|7 ⏎ r2622|*|66883| ⏎ r2622|#|2 ⏎ r2627|#|3 ⏎ 
+r2627c1|gf| ⏎ r2618c1|gl| ⏎ r2618c2|su| ⏎ r2618c3||4 ⏎ r2618c6|ti|1:07.793 ⏎ r2618c7|ib|1:07.793 ⏎ r2618c8|in|1.312 ⏎ r2618c9|in|1 ⏎ r2618|*|67793| ⏎ 
+r2628c2|in| ⏎ 
+r2623c1|gf| ⏎ 
+r2623c2|su| ⏎ r2623c3||3 ⏎ r2623c6|ti|1:07.513 ⏎ r2623c7|ib|1:07.513 ⏎ r2623c8|in|1.032 ⏎ r2623c9|in|1 ⏎ r2627c1|gm| ⏎ r2627c3||4 ⏎ r2618c2|sr| ⏎ r2618c3||5 ⏎ r2618|#|5 ⏎ r2619|#|6 ⏎ r2620|#|7 ⏎ r2621|#|8 ⏎ r2623|*|67513| ⏎ r2623|#|3 ⏎ r2627|#|4 ⏎ 
+r2627c2|in| ⏎ 
+r2622c2|in| ⏎ 
+r2618c2|in| ⏎ 
+r2629c1|gs| ⏎ 
+r2629c2|su| ⏎ r2629c3||6 ⏎ r2629c6|ti|1:12.433 ⏎ r2629c7|ib|1:12.433 ⏎ r2629c8|in|5.952 ⏎ r2629c9|in|1 ⏎ r2619|#|7 ⏎ r2620|#|8 ⏎ r2621|#|9 ⏎ r2624|#|10 ⏎ r2625|#|11 ⏎ r2626|#|12 ⏎ r2629|*|72433| ⏎ r2629|#|6 ⏎ 
+r2623c2|in| ⏎ 
+r2619c1|gf| ⏎ r2619c2|su| ⏎ r2619c3||6 ⏎ r2619c6|ti|1:12.355 ⏎ r2619c7|ib|1:12.355 ⏎ r2619c8|in|5.874 ⏎ r2619c9|in|1 ⏎ r2629c1|gl| ⏎ r2629c2|sr| ⏎ r2629c3||7 ⏎ r2619|*|72355| ⏎ r2619|#|6 ⏎ r2629|#|7 ⏎ 
+r2625c1|gm| ⏎ r2625c2|su| ⏎ r2625c3||5 ⏎ r2625c6|ti|1:07.787 ⏎ r2625c7|ib|1:07.787 ⏎ r2625c8|in|1.306 ⏎ r2625c9|in|1 ⏎ r2618c3||6 ⏎ r2619c2|sr| ⏎ r2619c3||7 ⏎ r2629c3||8 ⏎ r2618|#|6 ⏎ r2619|#|7 ⏎ r2620|#|9 ⏎ r2621|#|10 ⏎ r2624|#|11 ⏎ r2625|*|67787| ⏎ r2625|#|5 ⏎ r2629|#|8 ⏎ 
+dyn1|countdown|30225 ⏎ 

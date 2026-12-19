@@ -1283,3 +1283,7 @@ r42c2|in| ⏎
 dyn1|countdown|566388 ⏎ 
 r42c2|si| ⏎ r42|*in|0 ⏎ 
 dyn1|countdown|536324 ⏎ 
+dyn1|countdown|506151 ⏎ 
+dyn1|countdown|476131 ⏎ 
+dyn1|countdown|445998 ⏎ 
+dyn1|countdown|415955 ⏎ 

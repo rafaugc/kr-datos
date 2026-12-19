@@ -1384,3 +1384,21 @@ dyn1|countdown|59063 ⏎
 r2653c2|sr| ⏎ r2653c6|tn|1:20.660 ⏎ r2653|*|66315| ⏎ 
 r2632c2|sr| ⏎ 
 r2652c2|sr| ⏎ 
+r2633c6|tb|1:01.132 ⏎ r2633c7|in|Vuelta 9 ⏎ r2633c8|tb|1:01.132 ⏎ r2631c2|in| ⏎ r2634c2|in| ⏎ r2632c2|in| ⏎ r2652c2|in| ⏎ r2653c2|in| ⏎ r2633|*|61132| ⏎ msg||Mejor vuelta : Rafa [LOZANO] - 1:01.132 (50.06 Km/h) ⏎ 
+dyn1|countdown|29058 ⏎ 
+r2631c2|sr| ⏎ r2631c6|ti|1:01.556 ⏎ r2631c7|ib|10.360 ⏎ r2631c8|in|1:01.556 ⏎ r2631|*|61556| ⏎ 
+r2634c2|sr| ⏎ r2634c6|tn|1:03.322 ⏎ r2634c7|ib|19.269 ⏎ r2634|*|62957| ⏎ 
+r2632c2|sr| ⏎ r2632c6|ti|1:02.923 ⏎ r2632c7|ib|29.560 ⏎ r2632c8|in|1:02.923 ⏎ r2632|*|62923| ⏎ 
+r2632c1|gf| ⏎ 
+r2652c1|gl| ⏎ r2652c2|sr| ⏎ r2652c6|ti|1:02.003 ⏎ r2652c7|ib|30.505 ⏎ r2652c8|in|1:02.003 ⏎ r2652|*|62003| ⏎ 
+dyn1|countdown| ⏎ 
+r2653c2|sr| ⏎ 
+r2653c6|tn|1:10.318 ⏎ r2653|*|68332| ⏎ 
+light|lf| ⏎ 
+com||<p><b>12:14</b><span data-flag="chequered"></span>Llegada</p><p><b>12:03</b><span data-flag="green"></span>Start</p> ⏎ dyn1|text| ⏎ r2633c2|sf| ⏎ r2633c6|tb|59.943 ⏎ r2633c7|in|Vuelta 10 ⏎ r2633c8|tb|59.943 ⏎ r2631c2|in| ⏎ r2634c2|in| ⏎ r2632c2|in| ⏎ r2652c2|in| ⏎ r2653c2|in| ⏎ r2633|*|| ⏎ msg||Mejor vuelta : Rafa [LOZANO] - 59.943 (51.05 Km/h) ⏎ 
+r2631c2|sf| ⏎ 
+r2631c6|tn|1:01.889 ⏎ r2631c7|ib|12.306 ⏎ r2631|*|| ⏎ 
+r2634c2|sf| ⏎ r2634c6|ti|1:01.857 ⏎ r2634c7|ib|21.183 ⏎ r2634c8|in|1:01.857 ⏎ r2634|*|| ⏎ 
+r2632c2|sf| ⏎ 
+r2632c6|ti|1:02.849 ⏎ r2632c7|ib|32.466 ⏎ r2632c8|in|1:02.849 ⏎ r2632|*|| ⏎ 
+r2652c2|sf| ⏎ r2652c6|tn|1:02.137 ⏎ r2652c7|ib|32.699 ⏎ r2652|*|| ⏎ 

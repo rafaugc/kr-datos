@@ -929,3 +929,8 @@ r74c2|in| ⏎
 dyn1|countdown|53902 ⏎ 
 r76c2|ss| ⏎ 
 dyn1|countdown|23933 ⏎ 
+light|lf| ⏎ com||<p><b>20:54</b><span data-flag="chequered"></span>Llegada</p><p><b>20:43</b><span data-flag="green"></span>Start</p> ⏎ r76c2|sf| ⏎ dyn1|text| ⏎ 
+r74c2|sf| ⏎ 
+r76c6|tn|1:48.498 ⏎ r76c9|in|9 ⏎ r76|*|| ⏎ 
+r74c6|tn|1:52.056 ⏎ r74c9|in|8 ⏎ r74|*|| ⏎ 
+ ⏎ 

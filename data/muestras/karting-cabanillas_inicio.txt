@@ -693,3 +693,11 @@ r71c6|tn|1:01.523 ⏎ r71c9|in|11 ⏎ r71|*|| ⏎
  ⏎ 
  ⏎ 
  ⏎ 
+ ⏎ 
+light|lg| ⏎ 
+com||<p><b>19:44</b><span data-flag="green"></span>Start</p> ⏎ dyn1|countdown|600889 ⏎ 
+light|lr| ⏎ 
+light|lg| ⏎ com||<p><b>19:45</b><span data-flag="green"></span>Start</p><p><b>19:44</b><span data-flag="green"></span>Start</p> ⏎ r68c2|sr| ⏎ r68|*|| ⏎ 
+dyn1|countdown|630494 ⏎ 
+r68c2|in| ⏎ 
+dyn1|countdown|600371 ⏎ 

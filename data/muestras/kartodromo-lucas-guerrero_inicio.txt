@@ -139,3 +139,7 @@ r3587c10|in|7:55 ⏎ r3588c10|in|7:55 ⏎
 r3583c9|tb|1:14.093 ⏎ r3590c9|in|1:15.375 ⏎ msg||Mejor vuelta : LSK MOTORSPORT - 1:14.093 (69.38 Km/h) ⏎ 
 r3586c10|in|7:56 ⏎ 
 r3587c10|in|7:56 ⏎ r3588c10|in|7:56 ⏎ 
+r3586c10|in|7:57 ⏎ 
+r3587c10|in|7:57 ⏎ r3588c10|in|7:57 ⏎ 
+init|n| ⏎ best|hide| ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ track|| ⏎ 
+ ⏎ 

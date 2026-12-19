@@ -892,3 +892,14 @@ r76c2|sr| ⏎ r76c6|tn|1:10.771 ⏎ r76c9|in|3 ⏎ r76|*|66273| ⏎
 r76c2|in| ⏎ 
 dyn1|countdown|384812 ⏎ 
 r74c2|sr| ⏎ r74c6|ti|1:09.119 ⏎ r74c7|ib|1:09.119 ⏎ r74c8|in|7.416 ⏎ r74c9|in|3 ⏎ r74|*|69119| ⏎ 
+r74c2|in| ⏎ 
+dyn1|countdown|354820 ⏎ 
+r76c2|si| ⏎ r76|*in|0 ⏎ 
+r76c2|so| ⏎ 
+r76c6|tn|3.444 ⏎ r76c9|in|4 ⏎ r76|*out|0 ⏎ 
+dyn1|countdown|324667 ⏎ 
+r74c2|sr| ⏎ 
+r74c6|ti|1:07.759 ⏎ r74c7|ib|1:07.759 ⏎ r74c8|in|6.056 ⏎ r74c9|in|4 ⏎ r74|*|67759| ⏎ 
+r74c2|in| ⏎ 
+dyn1|countdown|294607 ⏎ 
+dyn1|countdown|264479 ⏎ 

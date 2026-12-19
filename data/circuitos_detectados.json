@@ -1,11 +1,11 @@
 {
- "fecha": "2026-12-12 12:27 UTC",
+ "fecha": "2026-12-19 11:50 UTC",
  "circuitos": [
   {
    "port": 6883,
    "vivo": true,
-   "track": "APEX - 1.000 km",
    "filas": 0,
+   "track": "APEX - 1.000 km",
    "visto": "2026-12-12",
    "pais": ""
   },
@@ -18,10 +18,10 @@
   {
    "port": 6913,
    "vivo": true,
-   "title2": "Corsa 17",
+   "title2": "Corsa 4",
    "track": "Circuito di Viterbo (1294m)",
    "filas": 0,
-   "visto": "2026-12-12",
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -55,7 +55,12 @@
   {
    "port": 6963,
    "vivo": true,
-   "filas": 0,
+   "title1": "PADDOCKGTCLUB",
+   "title2": "TRACK DAY",
+   "track": "ANDALUCIA CIRCUIT - 5.200 km",
+   "com": "08:50   SALIDA",
+   "filas": 270,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -69,11 +74,12 @@
   {
    "port": 6993,
    "vivo": true,
-   "filas": 0,
-   "track": "RAK TRACK (JAIS) - 0.928 km",
    "title1": "SENIOR 170",
-   "title2": "FINAL - R5",
-   "visto": "2026-12-05",
+   "title2": "FINAL - R7",
+   "track": "Al Forsan (International) - 1.200 km",
+   "com": "15:43   START",
+   "filas": 143,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -103,11 +109,10 @@
   {
    "port": 7043,
    "vivo": true,
+   "filas": 0,
+   "track": "Kartodromo do Faial - 1.040 km",
    "title1": "Junior",
    "title2": "Treinos Livres 3",
-   "track": "Kartodromo do Faial - 1.040 km",
-   "com": "12:15   PARTIDA",
-   "filas": 126,
    "visto": "2026-12-12",
    "pais": ""
   },
@@ -268,10 +273,10 @@
   {
    "port": 7293,
    "vivo": true,
+   "filas": 0,
+   "track": "CIRCUITO DE CARTAGENA - 3.506 km",
    "title1": "TRACK DAY CARTAGENA",
    "title2": "MAÑANA 1 / 9.00-12.00",
-   "track": "CIRCUITO DE CARTAGENA - 3.506 km",
-   "filas": 0,
    "visto": "2026-12-12",
    "pais": ""
   },
@@ -302,12 +307,12 @@
   {
    "port": 7343,
    "vivo": true,
-   "title1": "KZN",
-   "title2": "Prove libere 3",
-   "track": "CIRCUITO INTERNAZIONALE NAPOLI - 1.670 km",
-   "com": "13:23   START",
-   "filas": 576,
-   "visto": "2026-12-12",
+   "title1": "Assominicar",
+   "title2": "Prove Ufficiali - Light + Gr.2",
+   "track": "CIRCUITO INTERNAZIONALE NAPOLI - 2.020 km",
+   "com": "12:32   PARTENZA",
+   "filas": 84,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -319,11 +324,10 @@
   {
    "port": 7363,
    "vivo": true,
+   "filas": 0,
+   "track": "Grand Prix du 14 juillet - 1.200 km",
    "title1": "SPORT Samedi",
    "title2": "COURSE",
-   "track": "Grand Prix du 14 juillet - 1.200 km",
-   "com": "13:16   14 - VIBREUR   13:00   19 - VIBREUR   12:52   26 - VIBREUR   12:47   5 - VIBREUR   12:45   6 - CONTACT   12:44  ",
-   "filas": 378,
    "visto": "2026-12-12",
    "pais": ""
   },
@@ -386,11 +390,10 @@
   {
    "port": 7453,
    "vivo": true,
+   "filas": 0,
+   "track": "CIRCUITO DE ALBAIDA - 0.800 km",
    "title1": "MINI",
    "title2": "LIBRES 3",
-   "track": "CIRCUITO DE ALBAIDA - 0.800 km",
-   "com": "13:25   FINISH   13:15   START",
-   "filas": 84,
    "visto": "2026-12-12",
    "pais": ""
   },
@@ -415,11 +418,10 @@
   {
    "port": 7493,
    "vivo": true,
+   "filas": 0,
+   "track": "AAR - F1 CIRCUIT CONFIGURATION - 1.370 km",
    "title1": "SENIOR MAX",
    "title2": "HEAT 3",
-   "track": "AAR - F1 CIRCUIT CONFIGURATION - 1.370 km",
-   "com": "16:21   FINISH   16:15   START",
-   "filas": 480,
    "visto": "2026-12-12",
    "pais": ""
   },
@@ -484,10 +486,10 @@
   {
    "port": 7603,
    "vivo": true,
-   "filas": 0,
+   "title2": "Session 1",
    "track": "Karting Track (1240m)",
-   "title2": "Session 5",
-   "visto": "2026-11-21",
+   "filas": 0,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -547,11 +549,12 @@
   {
    "port": 7703,
    "vivo": true,
-   "filas": 0,
-   "track": "Lenovo South Milano Circuit (1380m)",
-   "title1": "IRK RONE",
-   "title2": "Endurance Race",
-   "visto": "2026-12-05",
+   "title1": "24H LA CONCA",
+   "title2": "Qualifying Practice",
+   "track": "World Circuit La Conca (1250m)",
+   "com": "12:25   Partenza",
+   "filas": 306,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -573,10 +576,10 @@
   {
    "port": 7733,
    "vivo": true,
-   "title2": "Session 8",
+   "title2": "Session 12",
    "track": "Piste P1 (830m)",
    "filas": 0,
-   "visto": "2026-12-12",
+   "visto": "2026-12-19",
    "title1": "10+15+15",
    "pais": ""
   },
@@ -623,8 +626,8 @@
   {
    "port": 7833,
    "vivo": true,
-   "track": "Apex Track - 1.000 km",
    "filas": 0,
+   "track": "Apex Track - 1.000 km",
    "visto": "2026-12-12",
    "pais": ""
   },
@@ -665,22 +668,23 @@
   {
    "port": 7913,
    "vivo": true,
-   "title1": "GRAND PRIX PERE NOEL",
-   "title2": "ESSAIS CHRONOS",
+   "title1": "THE LAST CHANCE - SWS",
+   "title2": "COURSE",
    "track": "Piste 1200m",
-   "filas": 0,
-   "visto": "2026-12-12",
+   "com": "12:46    3 Pénalité - 5 SECONDES : LIGNE DE COURSE -    12:25    6 Avertissement - LIGNE DE COURSE   12:12    8 Avertiss",
+   "filas": 150,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 7923,
    "vivo": true,
-   "title1": "GP SAFE HARBOR",
+   "title1": "GP YOCCO",
    "title2": "Finale",
    "track": "Karting Paul Ricard (964m)",
-   "com": "18:48   Arrivée",
+   "com": "19:47   Arrivée",
    "filas": 176,
-   "visto": "2026-12-12",
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -694,9 +698,9 @@
    "vivo": true,
    "title2": "20H/COURSE",
    "track": "KARTING  (1075m)",
-   "com": "20:16   Arrivée   20:01   Départ",
-   "filas": 96,
-   "visto": "2026-12-12",
+   "com": "20:21   Arrivée   20:05   Départ",
+   "filas": 168,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -708,11 +712,10 @@
   {
    "port": 7963,
    "vivo": true,
+   "filas": 0,
+   "track": "Piste CIK",
    "title1": "4H OPEN KART",
    "title2": "Course",
-   "track": "Piste CIK",
-   "com": "13:12    76 Avertissement - CONDUITE DANGEREUSE   12:45    59 Avertissement - CONDUITE DANGEREUSE   12:34    59 Avertiss",
-   "filas": 375,
    "visto": "2026-12-12",
    "pais": ""
   },
@@ -729,23 +732,21 @@
   {
    "port": 7983,
    "vivo": true,
+   "filas": 0,
+   "track": "Piste 1200m Horaire (1220m)",
    "title1": "7H00 WINTER CHALLENGE",
    "title2": "Finale",
-   "track": "Piste 1200m Horaire (1220m)",
-   "com": "10:53    28  PROCHAIN PIT 3:00 - Temps de relai de 1:00:06 (Tour 55)    10:25    12 Pénalité - Passage au stand en 02:01",
-   "filas": 120,
    "visto": "2026-12-12",
    "pais": ""
   },
   {
    "port": 7993,
    "vivo": true,
-   "title1": "JKA 9CV 2nd GP",
-   "title2": "Session 3",
+   "title2": "Session 1",
    "track": "Piste Karting (800m)",
-   "com": "12:51   Arrivée",
-   "filas": 190,
-   "visto": "2026-12-12",
+   "filas": 0,
+   "visto": "2026-12-19",
+   "title1": "JKA 9CV 2nd GP",
    "pais": ""
   },
   {
@@ -757,18 +758,22 @@
   {
    "port": 8013,
    "vivo": true,
-   "title2": "Session 30",
+   "title1": "HILTI",
+   "title2": "FINALE",
    "track": "Piste Alain Prost B (980m)",
-   "com": "15:14   Arrivée",
-   "filas": 11,
-   "visto": "2026-12-12",
-   "title1": "3H OPEN KART",
+   "com": "16:50   Arrivée",
+   "filas": 132,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 8023,
    "vivo": true,
-   "filas": 0,
+   "title2": "SPRINT 4TPS PRACTICE 5",
+   "track": "Piste Loisirs (1180m)",
+   "com": "11:47   Départ",
+   "filas": 72,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -830,22 +835,21 @@
   {
    "port": 8113,
    "vivo": true,
-   "title1": "Parent + Kid Race",
-   "title2": "Finale",
+   "title2": "Sessie 22",
    "track": "KART TRACK",
-   "com": "12:55   Start",
-   "filas": 180,
-   "visto": "2026-12-12",
+   "filas": 50,
+   "visto": "2026-12-19",
+   "title1": "Parent + Kid Race",
    "pais": ""
   },
   {
    "port": 8123,
    "vivo": true,
-   "filas": 0,
+   "title2": "Session 2",
    "track": "Circuit Beausoleil 1220M",
+   "filas": 0,
+   "visto": "2026-12-19",
    "title1": "6 H Circuit Laval Beausoleil",
-   "title2": "Session 1",
-   "visto": "2026-12-05",
    "pais": ""
   },
   {
@@ -857,38 +861,41 @@
   {
    "port": 8143,
    "vivo": true,
-   "filas": 0,
+   "title1": "SWS Sprintcup 2026 FINAL RACE",
+   "title2": "SWS - Sprint 4",
+   "track": "Worldkarts Kortrijk (850m)",
+   "com": "21:48   Start",
+   "filas": 378,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 8153,
    "vivo": true,
-   "title2": "Corsa 9",
+   "filas": 0,
    "track": "Pista Indoor (650m)",
-   "com": "22:57   Arrivo",
-   "filas": 45,
+   "title2": "Corsa 9",
    "visto": "2026-12-12",
    "pais": ""
   },
   {
    "port": 8163,
    "vivo": true,
-   "title2": "Session 1",
+   "title2": "Session 2",
    "track": "Piste Karting (1100m)",
-   "com": "11:15   Arrivée   11:14   Départ",
    "filas": 0,
-   "visto": "2026-12-12",
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 8183,
    "vivo": true,
-   "title1": "SPRINT CUP HEAVY",
+   "title1": "4H ENDURANCE",
    "title2": "Finale",
    "track": "Lignano (1187m)",
-   "com": "11:20   Arrivo   11:10   Partenza",
-   "filas": 144,
-   "visto": "2026-12-12",
+   "com": "12:42    17 Avviso - +5s. gomme entrata box ore 12:41:10   12:34    5 Penalità - Tempo in pit 01:30 (Giro 72) - 2 Giri  ",
+   "filas": 270,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -900,22 +907,22 @@
    "titulo_web": "Kartodromo Cabo do Mundo - Karting center live timing | By Apex Timing",
    "host": "live-data.apex-timing.com",
    "vivo": true,
+   "filas": 0,
+   "track": "KCM B (800m)",
    "title1": "SENIOR 3",
    "title2": "Final",
-   "track": "KCM B (800m)",
-   "com": "12:10   Partida",
-   "filas": 143,
    "visto": "2026-12-12",
    "pais": "PT"
   },
   {
    "port": 8203,
    "vivo": true,
-   "title2": "Session 10",
+   "title1": "2T WINTER SERIES - M4",
+   "title2": "15' course longue",
    "track": "Piste Karting sens normal (1200m)",
-   "com": "17:55   Arrivée",
-   "filas": 10,
-   "visto": "2026-12-12",
+   "com": "10:24   Arrivée   10:09   Départ",
+   "filas": 171,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -927,11 +934,11 @@
   {
    "port": 8223,
    "vivo": true,
-   "title2": "Session 14 Course",
+   "title2": "Session 13 Qualif",
    "track": "Piste Indoor (900m)",
-   "com": "13:20   Arrivée",
-   "filas": 121,
-   "visto": "2026-12-12",
+   "com": "12:41   Arrivée",
+   "filas": 110,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -966,20 +973,20 @@
   {
    "port": 8283,
    "vivo": true,
-   "filas": 0,
+   "title1": "9 GP ROTAX 3",
+   "title2": "Qualifiche",
    "track": "Pista Orario Full (1400m)",
-   "title2": "Corsa 2",
-   "visto": "2026-12-05",
+   "filas": 120,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 8293,
    "vivo": true,
+   "filas": 0,
+   "track": "PISTA KART (1213m)",
    "title1": "Winter Series 27 (Gara 2/5)",
    "title2": "Finale",
-   "track": "PISTA KART (1213m)",
-   "com": "13:21    15 Avviso - Penalita 10\" - Comportamento Scorretto in circuito   13:01    53 Avviso - Penalita 10\" - Doppia Rig",
-   "filas": 544,
    "visto": "2026-12-12",
    "pais": ""
   },
@@ -1026,10 +1033,10 @@
   {
    "port": 8353,
    "vivo": true,
-   "title2": "Corsa 13",
+   "title2": "Corsa 12",
    "track": "Pista Karting (440m)",
    "filas": 0,
-   "visto": "2026-12-12",
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1051,12 +1058,11 @@
   {
    "port": 8383,
    "vivo": true,
-   "title1": "NKH Senior",
-   "title2": "Heat 8 Race",
+   "title2": "Sessie 6",
    "track": "Kartcentrum Lelystad (735m)",
-   "com": "12:56   Finish   12:46   Start",
-   "filas": 150,
-   "visto": "2026-12-12",
+   "filas": 81,
+   "visto": "2026-12-19",
+   "title1": "NKH Senior",
    "pais": ""
   },
   {
@@ -1074,11 +1080,11 @@
   {
    "port": 8413,
    "vivo": true,
-   "filas": 0,
-   "track": "CIRCUIT 2 - 1019 M",
-   "title1": "Endurance 2H - Circuit 2",
    "title2": "Session 1",
-   "visto": "2026-12-05",
+   "track": "CIRCUIT 2 - 1019 M",
+   "filas": 0,
+   "visto": "2026-12-19",
+   "title1": "Endurance 2H - Circuit 2",
    "pais": ""
   },
   {
@@ -1102,7 +1108,12 @@
   {
    "port": 8453,
    "vivo": true,
-   "filas": 0,
+   "title1": "SPRINT 19/12",
+   "title2": "Course 3 G2",
+   "track": "Karting Sarron (1057m)",
+   "com": "12:22   Arrivée   12:13    8 Pénalité - false start - 5.000   12:11   Départ",
+   "filas": 90,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1114,21 +1125,22 @@
   {
    "port": 8473,
    "vivo": true,
-   "filas": 0,
-   "track": "KART TRACK (311m)",
    "title2": "Heat 79",
-   "visto": "2026-11-28",
+   "track": "KART TRACK (311m)",
+   "com": "22:23   Finish",
+   "filas": 91,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 8483,
    "vivo": true,
-   "title2": "Corsa 5 15 MINUTI",
-   "track": "26.1 Monza rev. (1000m)",
-   "com": "23:01   Arrivo   22:46   Partenza",
-   "filas": 26,
-   "visto": "2026-12-12",
    "title1": "Evento",
+   "title2": "Finale",
+   "track": "25.1 Montecarlo Rev (600m)",
+   "com": "22:25   Arrivo   22:11   Partenza   22:10   Partenza",
+   "filas": 48,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1143,11 +1155,10 @@
   {
    "port": 8503,
    "vivo": true,
-   "title2": "GP 1H FINALE",
+   "title2": "Session 1",
    "track": "Piste Adulte (850m)",
-   "com": "16:42    11 Avertissement - CONTACT   16:31   Départ",
-   "filas": 11,
-   "visto": "2026-12-12",
+   "filas": 0,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1159,11 +1170,11 @@
   {
    "port": 8523,
    "vivo": true,
-   "title2": "GP RACE 20 - 13:20",
+   "title2": "FAMILY 18 - 12:40",
    "track": "Circuit 1100m (1000m)",
-   "com": "13:18   Start",
-   "filas": 126,
-   "visto": "2026-12-12",
+   "com": "12:42   Start",
+   "filas": 75,
+   "visto": "2026-12-19",
    "title1": "offre 1657 - lukas niedwadzil",
    "pais": ""
   },
@@ -1176,12 +1187,12 @@
   {
    "port": 8543,
    "vivo": true,
-   "title1": "DENTEGO",
+   "title1": "SPRINT ROTAX MANCHE N°6",
    "title2": "FINALE",
    "track": "Piste 1200m (1100m)",
-   "com": "19:32   Arrivée   19:15   Départ",
+   "com": "20:47   Arrivée   20:34   Départ",
    "filas": 169,
-   "visto": "2026-12-12",
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1212,10 +1223,9 @@
   {
    "port": 8583,
    "vivo": true,
-   "title2": "Superfinale A",
+   "filas": 0,
    "track": "Piste Karting (700m)",
-   "com": "00:00   Arrivée",
-   "filas": 171,
+   "title2": "Superfinale A",
    "visto": "2026-12-12",
    "pais": ""
   },
@@ -1228,11 +1238,12 @@
   {
    "port": 8603,
    "vivo": true,
-   "title2": "Session 5",
+   "title1": "Trophée Junior - ADO",
+   "title2": "Manche 3",
    "track": "BRIGNOLES KARTING LOISIR (987m)",
-   "filas": 0,
-   "visto": "2026-12-12",
-   "title1": "Grand Prix Journée",
+   "com": "12:23    50 Avertissement   12:23    39 Avertissement   12:23    58 Avertissement   12:23    54 Avertissement   12:23   ",
+   "filas": 198,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1256,11 +1267,11 @@
   {
    "port": 8643,
    "vivo": true,
-   "title2": "Heat 56",
+   "title2": "Heat 76",
    "track": "KART TRACK (325m)",
-   "com": "18:20   Finish",
-   "filas": 70,
-   "visto": "2026-12-12",
+   "com": "21:48   Finish",
+   "filas": 40,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1290,10 +1301,11 @@
   {
    "port": 8693,
    "vivo": true,
-   "filas": 0,
+   "title2": "Heat 98",
    "track": "KARTING (400m)",
-   "title2": "Heat 103",
-   "visto": "2026-12-05",
+   "com": "23:08   Finish",
+   "filas": 60,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1317,10 +1329,12 @@
   {
    "port": 8733,
    "vivo": true,
-   "filas": 0,
+   "title1": "WINTER KIDS",
+   "title2": "FINALE B",
    "track": "Piste Karting (1200m)",
-   "title2": "Session 5",
-   "visto": "2026-11-28",
+   "com": "12:44   Arrivée",
+   "filas": 120,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1332,10 +1346,9 @@
   {
    "port": 8753,
    "vivo": true,
-   "title2": "Session 4",
+   "filas": 0,
    "track": "350 mètres (300m)",
-   "com": "12:51   Arrivée",
-   "filas": 70,
+   "title2": "Session 4",
    "visto": "2026-12-12",
    "pais": ""
   },
@@ -1352,9 +1365,9 @@
   {
    "port": 8783,
    "vivo": true,
-   "title2": "Session 1",
-   "track": "Piste Karting (1105m)",
    "filas": 0,
+   "track": "Piste Karting (1105m)",
+   "title2": "Session 1",
    "visto": "2026-12-12",
    "pais": ""
   },
@@ -1407,11 +1420,11 @@
   {
    "port": 8863,
    "vivo": true,
-   "title2": "Session 28",
-   "track": "Track (620m)",
-   "filas": 168,
-   "visto": "2026-12-12",
    "title1": "2. Grand Prix",
+   "title2": "Final",
+   "track": "Reverse Track (620m)",
+   "filas": 144,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1429,11 +1442,10 @@
   {
    "port": 8893,
    "vivo": true,
-   "title2": "Заезд 39",
+   "title2": "Заезд 35",
    "track": "Electro Karting Kazan",
-   "com": "15:23   Закончить   15:20   Старт",
    "filas": 78,
-   "visto": "2026-12-12",
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1454,21 +1466,21 @@
   {
    "port": 8923,
    "vivo": true,
+   "filas": 0,
+   "track": "Piste Karting (728m)",
    "title1": "sprint fun plus",
    "title2": "Chronos 1",
-   "track": "Piste Karting (728m)",
-   "filas": 132,
    "visto": "2026-12-12",
    "pais": ""
   },
   {
    "port": 8933,
    "vivo": true,
-   "title2": "Corsa 8",
-   "track": "Circuito Vincenza Ispica (1000m)",
    "filas": 0,
-   "visto": "2026-12-12",
+   "track": "Circuito Vincenza Ispica (1000m)",
    "title1": "IRONMAN",
+   "title2": "Corsa 8",
+   "visto": "2026-12-12",
    "pais": ""
   },
   {
@@ -1484,17 +1496,23 @@
   {
    "port": 8953,
    "vivo": true,
-   "filas": 0,
+   "title1": "ACTION EMPLOI",
+   "title2": "Finale",
    "track": "Piste loisirs (930m)",
-   "title1": "AXS RACING CUP N°7",
-   "title2": "COURSE 4",
-   "visto": "2026-12-05",
+   "com": "16:59   Arrivée   16:48   Départ",
+   "filas": 132,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 8963,
    "vivo": true,
-   "filas": 0,
+   "title1": "SWS sprint",
+   "title2": "R2",
+   "track": "Motokáry Modřice  (450m)",
+   "com": "20:05   Cíl",
+   "filas": 140,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1506,11 +1524,12 @@
    "titulo_web": "Live Timing",
    "host": "live-data.apex-timing.com",
    "vivo": true,
-   "filas": 0,
+   "title2": "SEMIFINAL INVERSO",
    "track": "Pista Principal (700m)",
+   "com": "12:34   Llegada   12:30    53 Penalización - 3.000   12:29    53 Advertencia   12:29    49 Penalización - 3.000   12:29 ",
+   "filas": 126,
+   "visto": "2026-12-19",
    "title1": "4 HORAS POR EQUIPOS",
-   "title2": "Final",
-   "visto": "2026-11-21",
    "pais": "ES"
   },
   {
@@ -1522,12 +1541,11 @@
    "titulo_web": "Live Timing",
    "host": "live-data.apex-timing.com",
    "vivo": true,
-   "title1": "FINAL A - TKV CUP",
-   "title2": "Final",
+   "title1": "TSUNAMI FINAL",
+   "title2": "Qualificação",
    "track": "Racing Track (A) (1117m)",
-   "com": "12:22   Partida",
-   "filas": 221,
-   "visto": "2026-12-12",
+   "filas": 0,
+   "visto": "2026-12-19",
    "pais": "PT"
   },
   {
@@ -1561,68 +1579,65 @@
   {
    "port": 9033,
    "vivo": true,
-   "title2": "Session 27",
+   "title2": "Session 24",
    "track": "Selest'Kart'In (336m)",
-   "com": "13:22   Arrivée",
-   "filas": 78,
-   "visto": "2026-12-12",
+   "filas": 52,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 9043,
    "vivo": true,
-   "title2": "Session 20",
-   "track": "Piste Kart Origins 500m",
-   "com": "13:23   Arrivée   13:13   Départ",
    "filas": 0,
+   "track": "Piste Kart Origins 500m",
+   "title2": "Session 20",
    "visto": "2026-12-12",
    "pais": ""
   },
   {
    "port": 9053,
    "vivo": true,
-   "title2": "Session 23",
+   "title2": "Session 26",
    "track": "Piste Karting (1500m)",
    "filas": 0,
-   "visto": "2026-12-12",
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 9063,
    "vivo": true,
-   "title2": "Session 1",
+   "title2": "Session 4",
    "track": "Piste Karting (815m)",
-   "filas": 11,
-   "visto": "2026-12-12",
+   "com": "11:54   Arrivée",
+   "filas": 22,
+   "visto": "2026-12-19",
    "title1": "E 2H",
    "pais": ""
   },
   {
    "port": 9083,
    "vivo": true,
-   "title2": "Session 21",
+   "title2": "Session 13",
    "track": "Karting (1200m)",
    "filas": 0,
-   "visto": "2026-12-12",
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 9093,
    "vivo": true,
-   "title2": "2+4. Heat",
+   "title2": "Kval Heat",
    "track": "Roskilde Racing Center  (1250m)",
-   "com": "12:15   Finish",
-   "filas": 84,
-   "visto": "2026-12-12",
+   "filas": 120,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 9103,
    "vivo": true,
-   "title2": "Session 3",
+   "filas": 0,
    "track": "Piste Karting (1154m)",
-   "com": "12:11   Arrivée",
-   "filas": 30,
+   "title2": "Session 3",
    "visto": "2026-12-12",
    "pais": ""
   },
@@ -1635,11 +1650,11 @@
   {
    "port": 9133,
    "vivo": true,
-   "title2": "Corsa 2",
+   "title2": "Corsa 1",
    "track": "Riccione Circuit (500m)",
-   "com": "17:58   Arrivo",
+   "com": "18:39   Arrivo   18:29   Partenza",
    "filas": 10,
-   "visto": "2026-12-12",
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1692,10 +1707,10 @@
   {
    "port": 9213,
    "vivo": true,
-   "filas": 0,
+   "title2": "Heat 32",
    "track": "New Track",
-   "title2": "Heat 20",
-   "visto": "2026-12-05",
+   "filas": 40,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1707,11 +1722,10 @@
   {
    "port": 9233,
    "vivo": true,
+   "filas": 0,
+   "track": "Pista Macao (450m)",
    "title1": "ENDURANCE DI NATALE 2026",
    "title2": "Finale",
-   "track": "Pista Macao (450m)",
-   "com": "11:48    5 Penalità Hot Wheels - 34 secondi per uscita pit in 1:06:450   11:31    14 Penalità SRD - 10 secondi per uscit",
-   "filas": 182,
    "visto": "2026-12-12",
    "pais": ""
   },
@@ -1728,21 +1742,19 @@
   {
    "port": 9253,
    "vivo": true,
-   "title2": "Moto",
+   "filas": 0,
    "track": "Piste Location (1280m)",
-   "com": "09:45   Départ",
-   "filas": 12,
+   "title2": "Moto",
    "visto": "2026-12-12",
    "pais": ""
   },
   {
    "port": 9263,
    "vivo": true,
-   "title2": "Session 22",
+   "title2": "Session 20",
    "track": "Piste 1000m",
-   "com": "13:15   Départ",
-   "filas": 36,
-   "visto": "2026-12-12",
+   "filas": 0,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1754,21 +1766,21 @@
   {
    "port": 9283,
    "vivo": true,
-   "title2": "セッション 31",
+   "title2": "セッション 54",
    "track": "HarborCircuit (410m)",
-   "com": "20:26   FINISH",
    "filas": 24,
-   "visto": "2026-12-12",
+   "visto": "2026-12-19",
    "title1": "丸山様/コース貸切",
    "pais": ""
   },
   {
    "port": 9293,
    "vivo": true,
-   "title2": "Session 11",
+   "title2": "Rennen 6",
    "track": "1000m - In (900m)",
-   "filas": 0,
-   "visto": "2026-12-12",
+   "com": "12:29   Start",
+   "filas": 198,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1780,21 +1792,21 @@
   {
    "port": 9313,
    "vivo": true,
-   "title2": "Session 18",
+   "title2": "Session 16",
    "track": "Kartbahn (290m)",
-   "com": "13:18   Start",
-   "filas": 24,
-   "visto": "2026-12-12",
+   "filas": 64,
+   "visto": "2026-12-19",
    "title1": "Imola 30",
    "pais": ""
   },
   {
    "port": 9323,
    "vivo": true,
-   "filas": 0,
+   "title2": "Session 2",
    "track": "Piste Outdoor (750m)",
-   "title2": "Session 1",
-   "visto": "2026-12-05",
+   "com": "11:40   Arrivée",
+   "filas": 26,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1815,19 +1827,20 @@
   {
    "port": 9353,
    "vivo": true,
-   "title2": "Session 21",
-   "track": "Kartbahn Lüneburg 2026 RT10 (810m)",
    "filas": 0,
+   "track": "Kartbahn Lüneburg 2026 RT10 (810m)",
+   "title2": "Session 21",
    "visto": "2026-12-12",
    "pais": ""
   },
   {
    "port": 9363,
    "vivo": true,
-   "filas": 0,
+   "title2": "Heat 84",
    "track": "Gokarts (210m)",
-   "title2": "Heat 62",
-   "visto": "2026-12-05",
+   "com": "22:49   Finish   22:42   Start",
+   "filas": 39,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1845,11 +1858,10 @@
   {
    "port": 9383,
    "vivo": true,
-   "title2": "セッション 67",
+   "title2": "メガNIGHT18min",
    "track": "HarborCircuit Kisarazu (430m)",
-   "com": "21:12   FINISH",
-   "filas": 22,
-   "visto": "2026-12-12",
+   "filas": 33,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -1861,40 +1873,40 @@
   {
    "port": 9403,
    "vivo": true,
-   "title2": "Session 83",
+   "title2": "Session 79",
    "track": "Piste Karting (435m)",
-   "com": "00:40   Arrivée",
-   "filas": 22,
-   "visto": "2026-12-12",
+   "com": "23:44   Arrivée",
+   "filas": 55,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 9413,
    "vivo": true,
-   "title2": "セッション 15",
+   "filas": 0,
    "track": "Ocean Kart Land (600m)",
-   "com": "18:30   FINISH",
-   "filas": 20,
+   "title2": "セッション 15",
    "visto": "2026-12-12",
    "pais": ""
   },
   {
    "port": 9423,
    "vivo": true,
-   "title2": "Heat 38",
+   "title2": "Heat 35",
    "track": "Gokart (400m)",
-   "filas": 130,
-   "visto": "2026-12-12",
+   "filas": 65,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 9433,
    "vivo": true,
-   "filas": 0,
+   "title2": "Heat 33",
    "track": "Gokart inomhus (420m)",
+   "com": "12:39   Mål",
+   "filas": 60,
+   "visto": "2026-12-19",
    "title1": "ERKC 2026 Overall",
-   "title2": "Overall Final",
-   "visto": "2026-12-05",
    "pais": ""
   },
   {
@@ -1925,11 +1937,10 @@
   {
    "port": 9473,
    "vivo": true,
-   "title2": "Sesja 26",
+   "title2": "Sesja 24",
    "track": "Konfiguracja v10.0 (567m)",
-   "com": "13:24   Meta",
-   "filas": 36,
-   "visto": "2026-12-12",
+   "filas": 48,
+   "visto": "2026-12-19",
    "title1": "GP GOLD",
    "pais": ""
   },
@@ -1951,43 +1962,40 @@
   {
    "port": 9503,
    "vivo": true,
-   "title2": "セッション 73",
+   "title2": "セッション 59",
    "track": "Nonhoi Circuit (400m)",
-   "com": "20:23   FINISH",
-   "filas": 18,
-   "visto": "2026-12-12",
+   "com": "19:32   FINISH",
+   "filas": 9,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 9513,
    "vivo": true,
-   "title2": "Sessie 19",
+   "title2": "Sessie 15",
    "track": "Kartbaan (700m)",
-   "com": "13:24   Start",
-   "filas": 60,
-   "visto": "2026-12-12",
+   "filas": 20,
+   "visto": "2026-12-19",
    "title1": "KBO Cup 2025 G3-Rookies",
    "pais": ""
   },
   {
    "port": 9523,
    "vivo": true,
-   "title2": "Session 54",
+   "filas": 0,
    "track": "Karting (520m)",
-   "com": "21:23   Arrivée   21:08   Départ",
-   "filas": 12,
-   "visto": "2026-12-12",
    "title1": "12H BY LIEGE KARTING",
+   "title2": "Session 54",
+   "visto": "2026-12-12",
    "pais": ""
   },
   {
    "port": 9533,
    "vivo": true,
-   "title2": "Session 10",
+   "title2": "Session 9",
    "track": "Grand Prix (1200m)",
-   "com": "13:16   Start",
-   "filas": 20,
-   "visto": "2026-12-12",
+   "filas": 50,
+   "visto": "2026-12-19",
    "title1": "GRKS - Team-Endurance 9h",
    "pais": ""
   },
@@ -2000,11 +2008,12 @@
   {
    "port": 9553,
    "vivo": true,
-   "title2": "Corsa 1",
+   "title1": "GP Summer 1",
+   "title2": "Finale",
    "track": "Pista Karting (1170m)",
-   "filas": 0,
-   "visto": "2026-12-12",
-   "title1": "GP Murabito 18°",
+   "com": "12:46   Partenza",
+   "filas": 135,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -2016,10 +2025,10 @@
   {
    "port": 9573,
    "vivo": true,
-   "filas": 0,
+   "title2": "Sessie 1",
    "track": "Indoor V1 (350m)",
-   "title2": "Sessie 30",
-   "visto": "2026-12-05",
+   "filas": 0,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -2074,8 +2083,8 @@
    "title1": "Individual (15/30)",
    "title2": "Final",
    "track": "Kartevora (908m)",
-   "filas": 176,
-   "visto": "2026-12-12",
+   "filas": 80,
+   "visto": "2026-12-19",
    "pais": "PT"
   },
   {
@@ -2096,32 +2105,31 @@
   {
    "port": 9683,
    "vivo": true,
-   "title2": "Slotmiete Race",
+   "title2": "KGD VALENTIN FINALE",
    "track": "Indoor Strecke (320m)",
-   "com": "13:24   Start",
-   "filas": 130,
-   "visto": "2026-12-12",
+   "com": "12:45   Start",
+   "filas": 91,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 9693,
    "vivo": true,
-   "title2": "Session 84",
+   "title2": "Session 29",
    "track": "Indoor Strecke (420m)",
-   "com": "22:08   Finish",
-   "filas": 26,
-   "visto": "2026-12-12",
+   "filas": 117,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 9703,
    "vivo": true,
-   "title1": "Akcia Jaroslav Brna",
-   "title2": "Jazda 1",
+   "title1": "CERKL",
+   "title2": "Heat 4B  Normal",
    "track": "Indoor (420m)",
-   "com": "13:19   Štart",
-   "filas": 104,
-   "visto": "2026-12-12",
+   "com": "12:47   Štart",
+   "filas": 120,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -2145,20 +2153,20 @@
   {
    "port": 9733,
    "vivo": true,
-   "filas": 0,
-   "track": "EXTERIEUR T1 (720m)",
-   "title2": "Session 33",
-   "visto": "2026-12-05",
+   "title1": "SWS",
+   "title2": "Manche 3 Groupe A",
+   "track": "LONG TRACK (1600m)",
+   "filas": 198,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 9743,
    "vivo": true,
+   "filas": 0,
+   "track": "Pista Regular com chicane (702m)",
    "title1": "7H NATALÍCIAS",
    "title2": "Final",
-   "track": "Pista Regular com chicane (702m)",
-   "com": "12:01   Partida",
-   "filas": 143,
    "visto": "2026-12-12",
    "pais": ""
   },
@@ -2171,30 +2179,28 @@
   {
    "port": 9763,
    "vivo": true,
-   "title2": "Session 17",
+   "title2": "Session 9",
    "track": "Kart PFi (1382m)",
-   "com": "12:20   Start",
    "filas": 0,
-   "visto": "2026-12-12",
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 9773,
    "vivo": true,
-   "title2": "Session 1",
-   "track": "Piste (1150m)",
    "filas": 0,
+   "track": "Piste (1150m)",
+   "title2": "Session 1",
    "visto": "2026-12-12",
    "pais": ""
   },
   {
    "port": 9793,
    "vivo": true,
+   "filas": 0,
+   "track": "Piste Plein Gaz Karting 44 (1174m)",
    "title1": "TEAM BULDING -PGK ENDURANCE 1H",
    "title2": "Course 2",
-   "track": "Piste Plein Gaz Karting 44 (1174m)",
-   "com": "17:04   Arrivée   16:58    1 Pénalité - 2 ARRETS VIRTUELS - 36.000   16:58    15 Pénalité - 2 ARRETS VIRTUELS - 36.000",
-   "filas": 143,
    "visto": "2026-12-12",
    "pais": ""
   },
@@ -2207,11 +2213,11 @@
    "titulo_web": "Baltar - Live Timing",
    "host": "live-data.apex-timing.com",
    "vivo": true,
-   "title2": "Sessão 1",
+   "title1": "Champions CUP",
+   "title2": "B - CRONOMETRADOS",
    "track": "Kartodromo Baltar (1023m)",
-   "filas": 0,
-   "visto": "2026-12-12",
-   "title1": "corrida zome gaia",
+   "filas": 160,
+   "visto": "2026-12-19",
    "pais": "PT"
   },
   {
@@ -2223,39 +2229,39 @@
   {
    "port": 9823,
    "vivo": true,
-   "title2": "Famille 14",
-   "track": "Piste 1'100 m (1100m)",
-   "com": "13:17   Départ",
-   "filas": 18,
-   "visto": "2026-12-12",
+   "title2": "Bon appétit",
+   "track": "Piste Indoor (450m)",
+   "com": "12:25   Départ",
+   "filas": 0,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 9833,
    "vivo": true,
-   "title2": "Session 17",
+   "title2": "Session 10",
    "track": "Grande Piste (1150m)",
-   "filas": 26,
-   "visto": "2026-12-12",
+   "filas": 0,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 9843,
    "vivo": true,
-   "filas": 0,
+   "title2": "Session 37",
    "track": "BRETAGNE KARTING (600m)",
-   "title2": "Session 1",
-   "visto": "2026-11-28",
+   "com": "18:17   Arrivée",
+   "filas": 50,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 9853,
    "vivo": true,
-   "title2": "Session 23",
+   "title2": "Session 20",
    "track": "Kartbahn (400m)",
-   "com": "13:22   Start",
-   "filas": 60,
-   "visto": "2026-12-12",
+   "filas": 50,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -2273,10 +2279,11 @@
   {
    "port": 9873,
    "vivo": true,
-   "title2": "Session 67",
+   "title2": "Session 18",
    "track": "INDOOR (392m)",
-   "filas": 0,
-   "visto": "2026-12-12",
+   "com": "11:54   Arrivée   11:46   Départ",
+   "filas": 104,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -2297,11 +2304,11 @@
   {
    "port": 9903,
    "vivo": true,
-   "title2": "Heat 190",
-   "track": "Track 1 (271m)",
-   "com": "22:40   Finish   22:40   Start   22:33   Start",
-   "filas": 0,
-   "visto": "2026-12-12",
+   "title2": "Heat 282",
+   "track": "Track 2 (332m)",
+   "com": "21:54   Finish   21:52   Start   21:51   Start   21:49   Start   21:48   Start   21:46   Start   21:45   Start",
+   "filas": 55,
+   "visto": "2026-12-19",
    "title1": "League Practice",
    "pais": ""
   },
@@ -2328,9 +2335,9 @@
    "vivo": true,
    "title2": "Sesja 38",
    "track": "NORMAL",
-   "com": "13:12   Meta   13:06   Start",
-   "filas": 20,
-   "visto": "2026-12-12",
+   "com": "12:49   Start",
+   "filas": 60,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -2342,20 +2349,22 @@
    "titulo_web": "Kartodromo Lucas Guerrero",
    "host": "live-data.apex-timing.com",
    "vivo": true,
-   "title2": "Sesión 6",
+   "title1": "TROFEO NAVIDAD 6H",
+   "title2": "Final",
    "track": "Pista Principal (1428m)",
-   "filas": 242,
-   "visto": "2026-12-12",
+   "com": "12:34    18 +30SEG STINT SUPERIOR A 45MIN   12:34    15 +30SEG STINT SUPERIOR A 45MIN   12:24    11 +10SEG TOCAR NEUMATI",
+   "filas": 234,
+   "visto": "2026-12-19",
    "pais": "ES"
   },
   {
    "port": 9963,
    "vivo": true,
-   "title2": "Session 21",
+   "title2": "Rennen 48",
    "track": "Indoor Strecke (440m)",
-   "com": "13:24   Finish",
-   "filas": 140,
-   "visto": "2026-12-12",
+   "com": "19:58   Finish",
+   "filas": 81,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -2388,12 +2397,12 @@
   {
    "port": 10003,
    "vivo": true,
-   "title1": "Grand Prix 10-16",
-   "title2": "A-Final",
+   "title2": "Session 23",
    "track": "Gokartcity Malmö (320m)",
-   "com": "13:24   Finish",
-   "filas": 90,
-   "visto": "2026-12-12",
+   "com": "12:48   Finish",
+   "filas": 10,
+   "visto": "2026-12-19",
+   "title1": "Grand Prix 10-16",
    "pais": ""
   },
   {
@@ -2424,21 +2433,22 @@
   {
    "port": 10043,
    "vivo": true,
-   "title2": "セッション 29",
+   "title2": "セッション 55",
    "track": "F.Dream Hiratsuka (470m)",
-   "filas": 20,
-   "visto": "2026-12-12",
+   "filas": 60,
+   "visto": "2026-12-19",
    "title1": "GP Standard-9",
    "pais": "ES"
   },
   {
    "port": 10053,
    "vivo": true,
-   "filas": 0,
+   "title1": "sprint noel",
+   "title2": "FINALE 4A",
    "track": "Piste (717m)",
-   "title1": "kids 12",
-   "title2": "MANCHE 2",
-   "visto": "2026-11-21",
+   "com": "12:10   Arrivée   12:07    56 Avertissement - contact   12:04    63 Avertissement - contact   12:00    64 Avertissement ",
+   "filas": 135,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -2469,26 +2479,30 @@
   {
    "port": 10083,
    "vivo": true,
-   "filas": 0,
-   "track": "FM KART  (1000m)",
-   "title1": "Megashowbiz",
-   "title2": "Corrida 8",
-   "visto": "2026-11-28",
+   "title1": "Supermoto",
+   "title2": "Teste novo pc",
+   "track": "Abrantes - 0.850 km",
+   "filas": 150,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 10093,
    "vivo": true,
-   "title2": "Corsa 29",
-   "track": "Rain Track",
    "filas": 0,
+   "track": "Rain Track",
+   "title2": "Corsa 29",
    "visto": "2026-12-12",
    "pais": ""
   },
   {
    "port": 10103,
    "vivo": true,
-   "filas": 0,
+   "title1": "Evénement",
+   "title2": "Finale",
+   "track": "MegaKart (760m)",
+   "filas": 99,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -2496,27 +2510,28 @@
    "vivo": true,
    "title2": "Session 17",
    "track": "KIP (1270m)",
-   "filas": 78,
-   "visto": "2026-12-12",
+   "filas": 26,
+   "visto": "2026-12-19",
    "title1": "Ardkart",
    "pais": ""
   },
   {
    "port": 10123,
    "vivo": true,
-   "title2": "Session 23",
+   "filas": 0,
    "track": "Piste Découverte",
-   "filas": 20,
+   "title2": "Session 23",
    "visto": "2026-12-12",
    "pais": ""
   },
   {
    "port": 10133,
    "vivo": true,
-   "filas": 0,
-   "track": "OUTDOOR (700m)",
-   "title2": "Session 48",
-   "visto": "2026-12-05",
+   "title2": "Session 43",
+   "track": "INDOOR (392m)",
+   "com": "16:20   Départ",
+   "filas": 96,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -2528,85 +2543,90 @@
   {
    "port": 10163,
    "vivo": true,
-   "title2": "Session 1",
-   "track": "Petite Piste (900m)",
    "filas": 0,
+   "track": "Petite Piste (900m)",
+   "title2": "Session 1",
    "visto": "2026-12-12",
    "pais": ""
   },
   {
    "port": 10173,
    "vivo": true,
-   "title2": "Session 1",
+   "title1": "4H DE NOEL - SAMEDI",
+   "title2": "Finale",
    "track": "Piste Karting (1000m)",
-   "filas": 140,
-   "visto": "2026-12-12",
+   "com": "12:29   Départ",
+   "filas": 204,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 10183,
    "vivo": true,
-   "title2": "Corsa 1",
-   "track": "PRIVATI (480m)",
-   "filas": 40,
-   "visto": "2026-12-12",
+   "title2": "Corsa 4",
+   "track": "Pista Karting (480m)",
+   "com": "19:32   Arrivo",
+   "filas": 30,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 10203,
    "vivo": true,
-   "title2": "Session 4",
+   "title1": "Grand Prix Le Mans - Circuit 1",
+   "title2": "Course 4",
    "track": "CIRCUIT 1 - 726 M",
-   "filas": 30,
-   "visto": "2026-12-12",
+   "com": "12:39   Départ",
+   "filas": 162,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 10213,
    "vivo": true,
-   "title2": "Session 26",
+   "title2": "24. START",
    "track": "E-Karting (1100m)",
-   "com": "13:18   Start",
-   "filas": 26,
-   "visto": "2026-12-12",
+   "com": "12:43   Start",
+   "filas": 78,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 10223,
    "vivo": true,
-   "filas": 0,
+   "title2": "Session 14",
    "track": "NORMAL DIRECTION (600m)",
-   "title2": "Session 1",
-   "visto": "2026-12-05",
+   "com": "22:00   Finish   21:50   Start",
+   "filas": 100,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 10233,
    "vivo": true,
-   "title2": "19.15 READY",
+   "title2": "18.30 READY",
    "track": "Karting Track (460m)",
-   "filas": 81,
-   "visto": "2026-12-12",
+   "filas": 135,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 10243,
    "vivo": true,
-   "title2": "Sessie 16",
+   "filas": 0,
    "track": "Karting Track 2026 (550m)",
-   "com": "22:25   Finish   22:13   Start",
-   "filas": 12,
+   "title2": "Sessie 16",
    "visto": "2026-12-12",
    "pais": ""
   },
   {
    "port": 10253,
    "vivo": true,
-   "title2": "Session 26",
+   "title2": "Session 22",
    "track": "Piste Oct 2026 - Janvier 2027 (448m)",
-   "com": "13:26   Arrivée   13:13   Départ",
-   "filas": 80,
-   "visto": "2026-12-12",
+   "com": "12:46   Départ",
+   "filas": 20,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -2624,10 +2644,10 @@
   {
    "port": 10283,
    "vivo": true,
-   "title2": "Session 11",
+   "title2": "Session 12",
    "track": "PISTE KARTING (800m)",
    "filas": 0,
-   "visto": "2026-12-12",
+   "visto": "2026-12-19",
    "title1": "Course 1h30",
    "pais": ""
   },
@@ -2643,45 +2663,44 @@
   {
    "port": 10313,
    "vivo": true,
-   "title2": "Sessão 1",
-   "track": "TRACK B (820m)",
-   "com": "11:33   Final",
    "filas": 0,
-   "visto": "2026-12-12",
+   "track": "TRACK B (820m)",
    "title1": "Evento",
+   "title2": "Sessão 1",
+   "visto": "2026-12-12",
    "pais": "PT"
   },
   {
    "port": 10323,
    "vivo": true,
-   "title1": "GP MICROÁGUA",
-   "title2": "QUALIFICAÇÃO",
+   "title2": "Sessão 7",
    "track": "Kartódromo de Almeirim (920m)",
-   "com": "12:26   Partida",
-   "filas": 140,
-   "visto": "2026-12-12",
+   "com": "11:49   Partida",
+   "filas": 210,
+   "visto": "2026-12-19",
+   "title1": "GP MICROÁGUA",
    "pais": "PT"
   },
   {
    "port": 10333,
    "vivo": true,
-   "title2": "Sessão 3",
+   "title1": "P10'+20' 270ccDeleison Dias",
+   "title2": "Corrida",
    "track": "Circuito 1B (1107m)",
-   "com": "12:25   Final   11:46   Partida",
-   "filas": 99,
-   "visto": "2026-12-12",
-   "title1": "P 3x(5'+15') 270cc Borralho",
-   "pais": "PT"
+   "com": "11:32   Partida",
+   "filas": 132,
+   "visto": "2026-12-19",
+   "pais": ""
   },
   {
    "port": 10343,
    "vivo": true,
-   "title1": "2h ENDURANCE RACE",
-   "title2": "Race - 20:10",
+   "title2": "Session 31",
    "track": "FULL TRACK CLOCKWISE (1267m)",
-   "com": "14:23   Finish   14:03   Start",
-   "filas": 130,
-   "visto": "2026-12-12",
+   "com": "17:43   Finish   17:23   Start",
+   "filas": 13,
+   "visto": "2026-12-19",
+   "title1": "2h ENDURANCE RACE",
    "pais": ""
   },
   {
@@ -2709,20 +2728,20 @@
   {
    "port": 10383,
    "vivo": true,
-   "title2": "Session 2",
+   "filas": 0,
    "track": "Karting Le Creusot (650m)",
-   "com": "11:53   Arrivée",
-   "filas": 30,
+   "title2": "Session 2",
    "visto": "2026-12-12",
    "pais": ""
   },
   {
    "port": 10393,
    "vivo": true,
-   "title2": "Adult Open Laps",
+   "title2": "Adult Beginner Open Laps",
    "track": "International (932m)",
-   "filas": 308,
-   "visto": "2026-12-12",
+   "com": "11:49   Finish   11:35   Start",
+   "filas": 154,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -2737,57 +2756,59 @@
    "title1": "EDP Groupe 2",
    "title2": "Session 1",
    "track": "JOVIKART (900m)",
-   "com": "12:19   Arrivée",
-   "filas": 144,
-   "visto": "2026-12-12",
+   "com": "12:25   Arrivée",
+   "filas": 135,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 10423,
    "vivo": true,
-   "title2": "Corsa 1",
+   "title2": "Corsa 12",
    "track": "LA PISTA V2 (720m)",
-   "filas": 0,
-   "visto": "2026-12-12",
+   "com": "12:33   Arrivo   12:22   Partenza",
+   "filas": 72,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 10433,
    "vivo": true,
-   "title1": "SPRINT 4",
-   "title2": "Carrera",
+   "title1": "GOLD +75",
+   "title2": "LONG RACE",
    "track": "Pista Principal (850m)",
-   "com": "12:30   Llegada   12:19   Start",
-   "filas": 144,
-   "visto": "2026-12-12",
-   "pais": "ES"
+   "com": "12:22   Start",
+   "filas": 90,
+   "visto": "2026-12-19",
+   "pais": ""
   },
   {
    "port": 10443,
    "vivo": true,
-   "title2": "Heat 76",
+   "title2": "Heat 74",
    "track": "ELEC-INDOOR-NORM",
-   "com": "21:44   Finish",
-   "filas": 182,
-   "visto": "2026-12-12",
+   "filas": 0,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 10453,
    "vivo": true,
-   "title2": "Corsa 1",
+   "title2": "Gara 68",
    "track": "Rain Track",
-   "filas": 0,
-   "visto": "2026-12-12",
+   "com": "01:41   Arrivo",
+   "filas": 63,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 10463,
    "vivo": true,
-   "title2": "Sessie 23",
+   "title2": "Sessie 17",
    "track": "Outdoor Track (1084m)",
-   "filas": 20,
-   "visto": "2026-12-12",
+   "com": "12:09   Finish   11:59   Start",
+   "filas": 40,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -2820,10 +2841,12 @@
   {
    "port": 10533,
    "vivo": true,
-   "filas": 0,
+   "title1": "GP TOP RACING",
+   "title2": "Finale",
    "track": "EXTERIEUR T2 (600m)",
-   "title2": "Session 27",
-   "visto": "2026-11-28",
+   "com": "11:28   Arrivée   11:20    52 Pénalité - contact - 5.000   11:07   Départ",
+   "filas": 117,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -2835,11 +2858,10 @@
   {
    "port": 10553,
    "vivo": true,
-   "title2": "Session 2",
+   "title2": "Session 1",
    "track": "Piste Karting (587m)",
-   "com": "11:22   Arrivée",
-   "filas": 90,
-   "visto": "2026-12-12",
+   "filas": 0,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -2851,9 +2873,9 @@
   {
    "port": 10573,
    "vivo": true,
-   "title2": "Session 1",
-   "track": "Kart Sensation Auvergne  (650m)",
    "filas": 0,
+   "track": "Kart Sensation Auvergne  (650m)",
+   "title2": "Session 1",
    "visto": "2026-12-12",
    "pais": ""
   },
@@ -2896,17 +2918,22 @@
   {
    "port": 10633,
    "vivo": true,
-   "title2": "Sesja 27",
+   "title2": "Sesja 22",
    "track": "NORMAL",
-   "com": "13:20   Start",
-   "filas": 130,
-   "visto": "2026-12-12",
+   "com": "12:42   Meta   12:34   Start",
+   "filas": 13,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 10643,
    "vivo": true,
-   "filas": 0,
+   "title1": "TABASALU GP",
+   "title2": "Final A",
+   "track": "Tabasalu kardirada (963m)",
+   "com": "12:52   Finish",
+   "filas": 117,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -2918,21 +2945,21 @@
   {
    "port": 10663,
    "vivo": true,
-   "filas": 0,
-   "track": "Karting (700m)",
-   "title1": "Kart after work",
+   "title1": "ABEG",
    "title2": "Finale",
-   "visto": "2026-12-05",
+   "track": "Karting (700m)",
+   "com": "19:42   Arrivée",
+   "filas": 108,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
    "port": 10673,
    "vivo": true,
-   "title2": "Sesja 27",
+   "title2": "Sesja 25",
    "track": "NORMAL",
-   "com": "13:24   Meta",
-   "filas": 30,
-   "visto": "2026-12-12",
+   "filas": 10,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -2959,20 +2986,20 @@
   {
    "port": 10723,
    "vivo": true,
-   "title2": "Session 38",
+   "filas": 0,
    "track": "BAHN 2 (630m)",
-   "com": "22:48   Finish   22:37   Start",
-   "filas": 40,
+   "title2": "Session 38",
    "visto": "2026-12-12",
    "pais": ""
   },
   {
    "port": 10733,
    "vivo": true,
-   "filas": 0,
-   "track": "S8 V2",
-   "title2": "Sesja 33",
-   "visto": "2026-11-21",
+   "title2": "🏆GP - Wyścig",
+   "track": "S8 V3",
+   "com": "12:47   Meta",
+   "filas": 100,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {
@@ -2984,11 +3011,10 @@
   {
    "port": 10753,
    "vivo": true,
-   "title2": "Race 26",
+   "title2": "Race 23",
    "track": "Epic Karting (450m)",
-   "com": "14:25   Finish",
-   "filas": 121,
-   "visto": "2026-12-12",
+   "filas": 55,
+   "visto": "2026-12-19",
    "pais": ""
   },
   {

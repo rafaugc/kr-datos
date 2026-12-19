@@ -1287,3 +1287,7 @@ dyn1|countdown|506151 ⏎
 dyn1|countdown|476131 ⏎ 
 dyn1|countdown|445998 ⏎ 
 dyn1|countdown|415955 ⏎ 
+dyn1|countdown|385942 ⏎ 
+light|lf| ⏎ com||<p><b>15:42</b><span data-flag="chequered"></span>Llegada</p><p><b>15:37</b><span data-flag="green"></span>Start</p> ⏎ 
+dyn1|text| ⏎ 
+ ⏎ 

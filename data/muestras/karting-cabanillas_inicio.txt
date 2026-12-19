@@ -918,3 +918,14 @@ r76c2|sr| ⏎ r76c6|tb|23.061 ⏎ r76c7|ib|23.061 ⏎ r76c9|in|7 ⏎ r74c8|in|44
 r74c2|in| ⏎ 
 dyn1|countdown|144168 ⏎ 
 r76c2|in| ⏎ 
+dyn1|countdown|114133 ⏎ 
+r76c2|ss| ⏎ 
+r76c2|sr| ⏎ r76c6|tn|1:02.991 ⏎ r76c9|in|8 ⏎ r76|*|23061| ⏎ 
+r74c2|sr| ⏎ 
+r74c6|tn|1:14.143 ⏎ r74c9|in|7 ⏎ r74|*|72287| ⏎ 
+dyn1|countdown|84012 ⏎ 
+r76c2|in| ⏎ 
+r74c2|in| ⏎ 
+dyn1|countdown|53902 ⏎ 
+r76c2|ss| ⏎ 
+dyn1|countdown|23933 ⏎ 

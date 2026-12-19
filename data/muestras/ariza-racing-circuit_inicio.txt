@@ -1069,3 +1069,58 @@ r28c2|su| ⏎
 r28c3||7 ⏎ r28c6|tn|56.231 ⏎ r28c7|ib|29.239 ⏎ r37c1|gl| ⏎ r37c2|sd| ⏎ r37c3||8 ⏎ r31c1|gs| ⏎ r28|*|56214| ⏎ r28|#|7 ⏎ r37|#|8 ⏎ 
 r28c1|gs| ⏎ r31c1|gf| ⏎ r31c2|su| ⏎ r31c3||8 ⏎ r31c6|tn|56.898 ⏎ r31c7|ib|30.289 ⏎ r37c3||9 ⏎ r31|*|56735| ⏎ r31|#|8 ⏎ r37|#|9 ⏎ 
 r31c1|gs| ⏎ r37c1|gs| ⏎ r37c6|tn|1:01.734 ⏎ r37c7|ib|33.340 ⏎ r37|*|56963| ⏎ 
+r35c1|gs| ⏎ r32c1|gs| ⏎ r32c7|ib|26.516 ⏎ 
+r35c2|sr| ⏎ 
+r32c2|sr| ⏎ 
+r29c2|sr| ⏎ 
+r29c6|tn|57.523 ⏎ r29c7|ib|41.344 ⏎ r29|*|57434| ⏎ r36c2|sr| ⏎ r36c6|ti|57.074 ⏎ r36c7|ib|41.567 ⏎ r36c8|in|57.074 ⏎ r36|*|57074| ⏎ 
+com||<p><b>12:29</b><span data-flag="penalty"></span><span class="com_no no2">53</span>Penalización - 3.000</p><p><b>12:20</b><span data-flag="green"></span>Start</p> ⏎ 
+r28c2|sr| ⏎ 
+r31c2|sr| ⏎ r37c2|sr| ⏎ 
+r38c2|sr| ⏎ 
+r38c6|tn|59.110 ⏎ r38c7|ib|49.653 ⏎ r38|*|58485| ⏎ 
+r31c1|gf| ⏎ 
+r31c7|ib|33.289 ⏎ r37c1|gl| ⏎ 
+dyn1|text|Vuelta 10/16 ⏎ r39c6|tb|53.750 ⏎ r39c7|in|Vuelta 10 ⏎ r39c8|tb|53.750 ⏎ r33c2|in| ⏎ r41c2|in| ⏎ r27c2|in| ⏎ r35c2|in| ⏎ r32c2|in| ⏎ r28c2|in| ⏎ r31c2|in| ⏎ r37c2|in| ⏎ r29c2|in| ⏎ r36c2|in| ⏎ r38c2|in| ⏎ r39|*|53750| ⏎ msg||Mejor vuelta : DARIO FERRERAS LÓPEZ - 53.750 (46.88 Km/h) ⏎ 
+com||<p><b>12:29</b><span data-flag="penalty"></span><span class="com_no no2">49</span>Penalización - 3.000</p><p><b>12:29</b><span data-flag="penalty"></span><span class="com_no no2">53</span>Penalización - 3.000</p><p><b>12:20</b><span data-flag="green"></span>Start</p> ⏎ msg|msgp|Nº.49 ALVARO FERNANDEZ RAMOS : Penalización - 3.000 ⏎ 
+r33c2|sr| ⏎ 
+r33c6|tn|54.617 ⏎ r33c7|ib|6.141 ⏎ r33|*|54617| ⏎ r41c2|sr| ⏎ r41c6|ti|54.359 ⏎ r41c7|ib|6.250 ⏎ r41c8|in|54.359 ⏎ r41|*|54359| ⏎ 
+com||<p><b>12:29</b><span data-flag="warning"></span><span class="com_no no2">53</span>Advertencia</p><p><b>12:29</b><span data-flag="penalty"></span><span class="com_no no2">49</span>Penalización - 3.000</p><p><b>12:29</b><span data-flag="penalty"></span><span class="com_no no2">53</span>Penalización - 3.000</p><p><b>12:20</b><span data-flag="green"></span>Start</p> ⏎ 
+r27c2|sr| ⏎ 
+r27c6|tn|55.930 ⏎ r27c7|ib|22.188 ⏎ r27|*|55734| ⏎ 
+r35c2|sr| ⏎ 
+r35c6|ti|55.148 ⏎ r35c7|ib|24.164 ⏎ r35c8|in|55.148 ⏎ r35|*|55148| ⏎ 
+r32c2|sr| ⏎ 
+r32c6|tn|56.160 ⏎ r32c7|ib|28.926 ⏎ r32|*|56160| ⏎ 
+r32c7|ib|25.926 ⏎ 
+r28c2|sr| ⏎ r28c6|ti|55.773 ⏎ r28c7|ib|31.262 ⏎ r28c8|in|55.773 ⏎ r28|*|55773| ⏎ 
+r31c2|sr| ⏎ r31c6|tn|56.661 ⏎ r31c7|ib|36.200 ⏎ r31|*|56632| ⏎ 
+r37c1|gf| ⏎ 
+r37c2|su| ⏎ r37c3||8 ⏎ r37c6|tn|56.414 ⏎ r37c7|ib|36.004 ⏎ r31c1|gl| ⏎ r31c2|sd| ⏎ r31c3||9 ⏎ r31|#|9 ⏎ r37|*|56348| ⏎ r37|#|8 ⏎ 
+r32c7|ib|28.926 ⏎ 
+msg|msgw|Nº.53 JAVIER VELASCO : Advertencia ⏎ 
+com||<p><b>12:30</b><span data-flag="penalty"></span><span class="com_no no2">53</span>Penalización - 3.000</p><p><b>12:29</b><span data-flag="warning"></span><span class="com_no no2">53</span>Advertencia</p><p><b>12:29</b><span data-flag="penalty"></span><span class="com_no no2">49</span>Penalización - 3.000</p><p><b>12:29</b><span data-flag="penalty"></span><span class="com_no no2">53</span>Penalización - 3.000</p><p><b>12:20</b><span data-flag="green"></span>Start</p> ⏎ 
+r36c1|gf| ⏎ r36c2|su| ⏎ r36c3||10 ⏎ r36c6|ti|56.719 ⏎ r36c7|ib|44.536 ⏎ r36c8|in|56.719 ⏎ r29c1|gl| ⏎ r29c2|sd| ⏎ r29c3||11 ⏎ r29|#|11 ⏎ r36|*|56719| ⏎ r36|#|10 ⏎ 
+r36c1|gs| ⏎ r29c1|gs| ⏎ r29c6|tn|57.942 ⏎ r29c7|ib|45.536 ⏎ r29|*|57478| ⏎ 
+r37c2|sr| ⏎ r31c2|sr| ⏎ 
+dyn1|text|Vuelta 11/16 ⏎ r39c6|tn|54.118 ⏎ r39c7|in|Vuelta 11 ⏎ r33c2|in| ⏎ r41c2|in| ⏎ r27c2|in| ⏎ r35c2|in| ⏎ r32c2|in| ⏎ r28c2|in| ⏎ r37c2|in| ⏎ r31c2|in| ⏎ r38c7|ib|1 Vuelta ⏎ r39|*|53750| ⏎ 
+msg|msgp|Nº.53 JAVIER VELASCO : Penalización - 3.000 ⏎ 
+r38c2|sr| ⏎ 
+r38c6|tn|1:01.363 ⏎ r38|*|58775| ⏎ 
+r36c2|in| ⏎ r29c2|in| ⏎ 
+r41c1|gf| ⏎ 
+r41c2|su| ⏎ r41c3||2 ⏎ r41c6|tn|54.391 ⏎ r41c7|ib|6.523 ⏎ r33c1|gl| ⏎ r33c2|sd| ⏎ r33c3||3 ⏎ r33|#|3 ⏎ r41|*|54359| ⏎ r41|#|2 ⏎ 
+r33c6|tn|55.266 ⏎ 
+r33c7|ib|7.289 ⏎ r33|*|54617| ⏎ 
+r41c2|sr| ⏎ 
+r33c2|sr| ⏎ 
+r27c2|sr| ⏎ 
+r27c6|ti|55.625 ⏎ r27c7|ib|23.695 ⏎ r27c8|in|55.625 ⏎ r27|*|55625| ⏎ 
+r35c2|sr| ⏎ r35c6|tn|55.289 ⏎ r35c7|ib|25.335 ⏎ r35|*|55148| ⏎ 
+r32c2|sr| ⏎ r32c6|ti|55.891 ⏎ r32c7|ib|30.699 ⏎ r32c8|in|55.891 ⏎ r32|*|55891| ⏎ 
+msg||Mejor vuelta : DARIO FERRERAS LÓPEZ - 53.750 (46.88 Km/h) ⏎ 
+r28c2|sr| ⏎ 
+r28c6|ti|55.656 ⏎ r28c7|ib|32.800 ⏎ r28c8|in|55.656 ⏎ r28|*|55656| ⏎ 
+r31c1|gf| ⏎ 
+r31c2|su| ⏎ r31c3||8 ⏎ r31c6|ti|55.929 ⏎ r31c7|ib|38.011 ⏎ r31c8|in|55.929 ⏎ r37c1|gl| ⏎ r37c2|sd| ⏎ r37c3||9 ⏎ r31|*|55929| ⏎ r31|#|8 ⏎ r37|#|9 ⏎ 
+r37c1|gf| ⏎ r37c2|su| ⏎ r37c3||8 ⏎ r37c6|ti|55.867 ⏎ r37c7|ib|37.753 ⏎ r37c8|in|55.867 ⏎ r31c1|gl| ⏎ r31c2|sd| ⏎ r31c3||9 ⏎ r31|#|9 ⏎ r37|*|55867| ⏎ r37|#|8 ⏎ 

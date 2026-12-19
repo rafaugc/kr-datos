@@ -479,3 +479,10 @@ r66c2|sf| ⏎ r66c6|tn|1:36.925 ⏎ r66c9|in|8 ⏎ r66|*|| ⏎
  ⏎ 
 dyn1|text|00:10:30 ⏎ 
  ⏎ 
+ ⏎ 
+ ⏎ 
+light|lg| ⏎ 
+com||<p><b>19:08</b><span data-flag="green"></span>Start</p> ⏎ r57c2|sr| ⏎ r57|*|| ⏎ dyn1|countdown|630534 ⏎ 
+r58c2|sr| ⏎ 
+r58|*|| ⏎ 
+r57c2|in| ⏎ 

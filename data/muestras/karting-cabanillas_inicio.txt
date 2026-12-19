@@ -855,3 +855,5 @@ r74c2|sr| ⏎ r74c6|tn|1:20.643 ⏎ r74c9|in|8 ⏎ r74|*|69432| ⏎
 light|lf| ⏎ com||<p><b>20:35</b><span data-flag="chequered"></span>Llegada</p><p><b>20:25</b><span data-flag="green"></span>Start</p> ⏎ r75c2|sf| ⏎ 
 dyn1|text| ⏎ r74c2|in| ⏎ 
 r75c6|tn|2:18.152 ⏎ r75c9|in|6 ⏎ r75|*|| ⏎ 
+r74c2|sf| ⏎ r74c6|tn|1:15.254 ⏎ r74c9|in|9 ⏎ r74|*|| ⏎ 
+ ⏎ 

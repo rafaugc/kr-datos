@@ -1,167 +1,4 @@
 init|n| ⏎ best|hide| ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ track|| ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
 init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#000000 !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1||TROFEO NAVIDAD +75 ⏎ title2||CRONOS ⏎ dyn1|text|00:10:00 ⏎ light|lr| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Pista Principal (590m) ⏎ com|| ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="" data-pr="6" data-width="6">Club</td><td data-id="c2" data-type="nat" data-pr="5" data-width="6">Nación</td><td data-id="c3" data-type="sta" data-pr="1"></td><td data-id="c4" data-type="rk" data-pr="1">Clasif.</td><td data-id="c5" data-type="no" data-pr="1">Kart</td><td data-id="c6" data-type="dr" data-pr="1" data-width="20" data-min="16">Equipo</td><td data-id="c7" data-type="" data-pr="6" data-width="8" data-min="7">Categoría</td><td data-id="c8" data-type="llp" data-pr="2" data-width="11" data-min="7">Última vuelta</td><td data-id="c9" data-type="" data-pr="6" data-width="6" data-min="6">Vueltas</td><td data-id="c10" data-type="blp" data-pr="1" data-width="11" data-min="7">Mejor vuelta</td><td data-id="c11" data-type="gap" data-pr="4" data-width="8" data-min="7">Gap</td><td data-id="c12" data-type="tlp" data-pr="5" data-width="4" data-min="4">Vueltas</td><td data-id="c13" data-type="otr" data-pr="2" data-width="8" data-min="4">Tiempo en PIT</td><td data-id="c14" data-type="pit" data-pr="2" data-width="5" data-min="7">Pits</td></tr></tbody> ⏎ msg|| ⏎ 
  ⏎ 
  ⏎ 
@@ -417,3 +254,68 @@ r16c7|tn|38.067 ⏎ r16c10|in|5 ⏎ r16|*|37360| ⏎
 r15c2|in| ⏎ 
 r16c2|in| ⏎ 
 r1c2|sr| ⏎ 
+r1c7|tn|37.333 ⏎ r1c10|in|6 ⏎ r1|*|37333| ⏎ 
+r4c2|sr| ⏎ r4c7|tn|36.906 ⏎ r4c10|in|6 ⏎ r4|*|36832| ⏎ 
+r3c2|sr| ⏎ 
+r3c7|tn|37.246 ⏎ r3c10|in|6 ⏎ r3|*|37125| ⏎ 
+r2c2|su| ⏎ r2c3||1 ⏎ r2c7|tb|36.743 ⏎ r2c8|ib|36.743 ⏎ r2c9|in| ⏎ r2c10|in|6 ⏎ r4c3||2 ⏎ r4c9|in|0.058 ⏎ r3c3||3 ⏎ r3c9|in|0.382 ⏎ r8c9|in|0.565 ⏎ r1c9|in|0.590 ⏎ r13c9|in|0.590 ⏎ r16c9|in|0.617 ⏎ r10c9|in|0.618 ⏎ r12c9|in|0.623 ⏎ r14c9|in|0.681 ⏎ r11c9|in|0.831 ⏎ r9c9|in|0.869 ⏎ r7c9|in|0.886 ⏎ r15c9|in|1.045 ⏎ r5c9|in|1.558 ⏎ r6c9|in|2.125 ⏎ r2|*|36743| ⏎ r2|#|1 ⏎ r3|#|3 ⏎ r4|#|2 ⏎ 
+r7c2|su| ⏎ 
+r7c3||11 ⏎ r7c7|ti|37.568 ⏎ r7c8|ib|37.568 ⏎ r7c9|in|0.825 ⏎ r7c10|in|6 ⏎ r11c3||12 ⏎ r9c3||13 ⏎ r7|*|37568| ⏎ r7|#|11 ⏎ r9|#|13 ⏎ r11|#|12 ⏎ 
+dyn1|countdown|360483 ⏎ 
+r8c2|sr| ⏎ r8c7|ti|37.187 ⏎ r8c8|ib|37.187 ⏎ r8c9|in|0.444 ⏎ r8c10|in|6 ⏎ r8|*|37187| ⏎ 
+r10c2|su| ⏎ r10c3||4 ⏎ r10c7|ti|37.162 ⏎ r10c8|ib|37.162 ⏎ r10c9|in|0.419 ⏎ r10c10|in|6 ⏎ r8c3||5 ⏎ r1c3||6 ⏎ r13c3||7 ⏎ r16c3||8 ⏎ r1|#|6 ⏎ r8|#|5 ⏎ r10|*|37162| ⏎ r10|#|4 ⏎ r13|#|7 ⏎ r16|#|8 ⏎ 
+r1c2|in| ⏎ 
+r4c2|in| ⏎ 
+r13c2|su| ⏎ r13c3||3 ⏎ r13c7|ti|36.912 ⏎ r13c8|ib|36.912 ⏎ r13c9|in|0.169 ⏎ r13c10|in|6 ⏎ r3c3||4 ⏎ r10c2|sr| ⏎ r10c3||5 ⏎ r8c3||6 ⏎ r1c3||7 ⏎ r1|#|7 ⏎ r3|#|4 ⏎ r8|#|6 ⏎ r10|#|5 ⏎ r13|*|36912| ⏎ r13|#|3 ⏎ 
+r9c2|sr| ⏎ r9c7|tn|37.778 ⏎ r9c10|in|6 ⏎ r9|*|37612| ⏎ 
+r3c2|in| ⏎ r11c2|su| ⏎ 
+r11c3||11 ⏎ r11c7|ti|37.458 ⏎ r11c8|ib|37.458 ⏎ r11c9|in|0.715 ⏎ r11c10|in|6 ⏎ r7c2|sr| ⏎ r7c3||12 ⏎ r7|#|12 ⏎ r11|*|37458| ⏎ r11|#|11 ⏎ 
+r2c2|in| ⏎ r12c2|su| ⏎ 
+r12c3||7 ⏎ r12c7|ti|37.190 ⏎ r12c8|ib|37.190 ⏎ r12c9|in|0.447 ⏎ r12c10|in|6 ⏎ r1c3||8 ⏎ r16c3||9 ⏎ r1|#|8 ⏎ r12|*|37190| ⏎ r12|#|7 ⏎ r16|#|9 ⏎ 
+r14c2|su| ⏎ 
+r14c3||8 ⏎ r14c7|ti|37.330 ⏎ r14c8|ib|37.330 ⏎ r14c9|in|0.587 ⏎ r14c10|in|6 ⏎ r1c3||9 ⏎ r16c3||10 ⏎ r1|#|9 ⏎ r14|*|37330| ⏎ r14|#|8 ⏎ r16|#|10 ⏎ 
+r1c12|in|0:04 ⏎ 
+r3c12|in|0:04 ⏎ 
+r4c12|in|0:04 ⏎ 
+r2c12|in|0:04 ⏎ 
+r7c2|in| ⏎ 
+r6c2|sr| ⏎ r6c7|tn|39.206 ⏎ r6c10|in|6 ⏎ r6|*|39038| ⏎ 
+r5c2|sr| ⏎ 
+r5c7|tn|40.011 ⏎ r5c10|in|6 ⏎ r5|*|38301| ⏎ 
+r6c12|in|0:04 ⏎ r8c2|in| ⏎ 
+r10c2|in| ⏎ 
+r7c12|in|0:04 ⏎ 
+r5c12|in|0:04 ⏎ 
+r8c12|in|0:04 ⏎ r9c12|in|0:04 ⏎ 
+r13c2|in| ⏎ r10c12|in|0:04 ⏎ 
+r15c2|su| ⏎ 
+r15c3||13 ⏎ r15c7|ti|37.575 ⏎ r15c8|ib|37.575 ⏎ r15c9|in|0.832 ⏎ r15c10|in|6 ⏎ r9c3||14 ⏎ r9|#|14 ⏎ r15|*|37575| ⏎ r15|#|13 ⏎ r11c12|in|0:04 ⏎ 
+r9c2|in| ⏎ 
+r12c12|in|0:04 ⏎ r11c2|in| ⏎ r13c12|in|0:04 ⏎ 
+r12c2|in| ⏎ 
+r14c2|in| ⏎ 
+r14c12|in|0:04 ⏎ 
+r16c2|su| ⏎ 
+r16c3||8 ⏎ r16c7|ti|37.243 ⏎ r16c8|ib|37.243 ⏎ r16c9|in|0.500 ⏎ r16c10|in|6 ⏎ r14c3||9 ⏎ r1c3||10 ⏎ r1|#|10 ⏎ r14|#|9 ⏎ r16|*|37243| ⏎ r16|#|8 ⏎ 
+r6c2|in| ⏎ 
+r5c2|in| ⏎ 
+r15c2|in| ⏎ 
+r15c12|in|0:04 ⏎ 
+r16c2|in| ⏎ 
+r4c2|sr| ⏎ 
+r4c7|tn|37.015 ⏎ r4c10|in|7 ⏎ r4|*|36867| ⏎ 
+r1c2|sr| ⏎ 
+r1c7|tn|37.777 ⏎ r1c10|in|7 ⏎ r1|*|37333| ⏎ 
+r16c12|in|0:04 ⏎ 
+dyn1|countdown|330329 ⏎ 
+r3c2|sr| ⏎ 
+r3c7|tn|37.514 ⏎ r3c10|in|7 ⏎ r3|*|37185| ⏎ r2c2|sr| ⏎ 
+r2c7|tn|36.979 ⏎ r2c10|in|7 ⏎ r2|*|36743| ⏎ 
+r7c2|su| ⏎ r7c3||11 ⏎ r7c7|ti|37.351 ⏎ r7c8|ib|37.351 ⏎ r7c9|in|0.608 ⏎ r7c10|in|7 ⏎ r11c3||12 ⏎ r7|*|37351| ⏎ r7|#|11 ⏎ r11|#|12 ⏎ 
+r8c2|sr| ⏎ r8c7|tn|37.305 ⏎ r8c10|in|7 ⏎ r8|*|37187| ⏎ 
+r10c2|sr| ⏎ r10c7|tn|37.283 ⏎ r10c10|in|7 ⏎ r10|*|37162| ⏎ 
+r4c2|in| ⏎ 
+r1c2|in| ⏎ 
+r13c2|sr| ⏎ 
+r13c7|tn|37.162 ⏎ r13c10|in|7 ⏎ r13|*|36912| ⏎ 
+r11c2|sr| ⏎ r11c7|ti|37.386 ⏎ r11c8|ib|37.386 ⏎ r11c9|in|0.643 ⏎ r11c10|in|7 ⏎ r11|*|37386| ⏎ 

@@ -595,3 +595,4 @@ r6434c2|in| ⏎ r6434|*|| ⏎
 r6430c2|in| ⏎ r6430|*|| ⏎ 
 dyn1|text|Vuelta 1/10 ⏎ 
 r6442c1|gs| ⏎ r6442c2|sr| ⏎ r6442c3||1 ⏎ r6442c6|tb|1:03.265 ⏎ r6442c7|in|Vuelta 1 ⏎ r6442c8|tb|1:03.265 ⏎ r6442|*|63265| ⏎ msg||Mejor vuelta : TORRES Oliver - 1:03.265 (54.06 Km/h) ⏎ 
+r6442c1|gf| ⏎ 

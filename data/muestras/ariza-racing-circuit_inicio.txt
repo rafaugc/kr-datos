@@ -2354,3 +2354,34 @@ r3386c9|to|25. ⏎
 r3386c9|to|26. ⏎ 
 r3386c9|to|27. ⏎ 
 r3386c9|to|28. ⏎ 
+r3386c9|to|29. ⏎ 
+r3386c9|to|30. ⏎ 
+r3386c9|to|31. ⏎ 
+dyn1|countdown|5907905 ⏎ r3386c9|to|32. ⏎ 
+r3386c9|to|33. ⏎ 
+r3386c9|to|34. ⏎ 
+r3386c9|to|35. ⏎ 
+r3386c9|to|36. ⏎ 
+r3386c9|to|37. ⏎ 
+r3388c5|tb|44.930 ⏎ r3388c6|in|Vuelta 28 ⏎ r3388c8|tb|44.930 ⏎ r3387c1|in| ⏎ r3389c1|in| ⏎ r3386c6|ib|1 Vuelta ⏎ r3383c1|in| ⏎ r3383c6|ib|54.453 ⏎ r3385c1|in| ⏎ r3385c6|ib|54.930 ⏎ r3384c1|in| ⏎ r3407c1|in| ⏎ r3388|*|44930| ⏎ msg||Mejor vuelta : NEO LEVELAP - 44.930 (56.09 Km/h) ⏎ 
+r3386c9|to|38. ⏎ 
+r3388c4|drteam|JON DEL VALLE [0:21] ⏎ r3387c4|drteam|DARÍO FERRERAS [0:21] ⏎ r3389c4|drteam|IKER RAMOS [0:21] ⏎ r3390c4|drteam|STEPHEN MULHERN LÓPEZ-OLIVA [0:21] ⏎ r3386c4|drteam|JAVI LLAVE [0:00] ⏎ r3383c4|drteam|MIGUEL ÁNGEL RUEDA DE LA CASA [0:21] ⏎ r3385c4|drteam|RAÚL IGLESIAS [0:21] ⏎ r3384c4|drteam|DANIEL GÓMEZ JEREZ [0:21] ⏎ r3407c4|drteam|HÉCTOR SOLA BALAÑA [0:21] ⏎ 
+r3386c9|to|39. ⏎ 
+r3386c9|to|40. ⏎ 
+r3386c9|to|41. ⏎ 
+r3386c9|to|42. ⏎ 
+r3386c9|to|43. ⏎ 
+r3387c1|sr| ⏎ r3387c5|tn|45.356 ⏎ r3387c6|ib|6.383 ⏎ r3387c7|in|6.383 ⏎ r3386c9|to|44. ⏎ r3387|*|45320| ⏎ 
+r3389c1|sr| ⏎ r3389c5|tn|45.465 ⏎ r3389c6|ib|6.719 ⏎ r3389c7|in|0.336 ⏎ r3389|*|45334| ⏎ 
+r3386c9|to|45. ⏎ 
+r3386c9|to|46. ⏎ 
+r3386c9|to|47. ⏎ 
+r3386c9|to|48. ⏎ 
+r3388c4|dr|NEO LEVELAP ⏎ r3387c4|dr|MV RACING TEAM ⏎ r3389c4|dr|ESCUELADEKART.COM ⏎ r3390c4|dr|ASR MOTORSPORT GREY ⏎ r3386c4|dr|KARTING NOW ⏎ r3383c4|dr|KARTÁSTROFE ⏎ r3385c4|dr|KARTÁSTROFE RACING TEAM ⏎ r3384c4|dr|DERRAPANDO ANDO ⏎ r3407c4|dr|RHG PERFORMANCE ⏎ 
+r3386c9|to|49. ⏎ 
+r3386c9|to|50. ⏎ 
+r3386c9|to|51. ⏎ 
+r3386c9|to|52. ⏎ 
+r3386c9|to|53. ⏎ 
+r3386c9|to|54. ⏎ 
+r3386c9|to|55. ⏎ 

@@ -666,3 +666,21 @@ dyn1|countdown|140299 ⏎ r71c2|sr| ⏎ r71c6|tn|1:01.925 ⏎ r71c9|in|8 ⏎ r71
 r70c2|in| ⏎ 
 r71c2|in| ⏎ 
 dyn1|countdown|110218 ⏎ 
+r68c2|sr| ⏎ r68c6|ti|1:04.605 ⏎ r68c7|ib|1:04.605 ⏎ r68c8|in|3.899 ⏎ r68c9|in|9 ⏎ r68|*|64605| ⏎ 
+r70c1|gf| ⏎ r70c2|su| ⏎ r70c3||1 ⏎ r70c6|tb|1:00.639 ⏎ r70c7|ib|1:00.639 ⏎ r70c8|in| ⏎ r70c9|in|9 ⏎ r71c1|gl| ⏎ r71c3||2 ⏎ r71c8|in|0.067 ⏎ r68c8|in|3.966 ⏎ r70|*|60639| ⏎ r70|#|1 ⏎ r71|#|2 ⏎ 
+r68c2|in| ⏎ 
+dyn1|countdown|80189 ⏎ 
+r71c2|sr| ⏎ r71c6|tn|1:01.880 ⏎ r71c9|in|9 ⏎ r71|*|61363| ⏎ 
+r70c2|in| ⏎ 
+r71c2|in| ⏎ 
+dyn1|countdown|50047 ⏎ 
+dyn1|countdown|20064 ⏎ 
+r68c2|sr| ⏎ r68c6|tn|1:10.708 ⏎ r68c9|in|10 ⏎ r68|*|64605| ⏎ 
+r71c2|sr| ⏎ 
+r71c6|tn|1:07.856 ⏎ r71c9|in|10 ⏎ r71|*|61606| ⏎ 
+r70c2|sr| ⏎ r70c6|tn|1:10.590 ⏎ r70c9|in|10 ⏎ r70|*|60639| ⏎ 
+r68c2|in| ⏎ 
+r71c2|in| ⏎ 
+r70c2|in| ⏎ 
+light|lf| ⏎ com||<p><b>19:37</b><span data-flag="chequered"></span>Llegada</p><p><b>19:25</b><span data-flag="green"></span>Start</p> ⏎ 
+dyn1|text| ⏎ 

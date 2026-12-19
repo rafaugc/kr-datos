@@ -143,7 +143,6 @@ init|p| ⏎ best|hide| ⏎ css|no2|border-bottom-color:#FF0000 !important; color
  ⏎ 
  ⏎ 
  ⏎ 
- ⏎ 
 light|lg| ⏎ 
 com||<p><b>10:47</b><span data-flag="green"></span>Partida</p> ⏎ r24350c2|sr| ⏎ r24350|*|| ⏎ dyn1|countdown|300486 ⏎ 
 r24373c2|sr| ⏎ 

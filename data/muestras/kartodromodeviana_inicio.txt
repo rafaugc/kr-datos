@@ -659,3 +659,63 @@ init|p| ⏎ best|hide| ⏎ css|no2|border-bottom-color:#FF0000 !important; color
  ⏎ 
 light|lg| ⏎ 
 com||<p><b>11:15</b><span data-flag="green"></span>Partida</p> ⏎ r24385c2|sr| ⏎ r24385|*|| ⏎ dyn1|countdown|299714 ⏎ 
+r24385c2|in| ⏎ 
+r24386|*|| ⏎ 
+dyn1|countdown|269649 ⏎ 
+light|lr| ⏎ 
+dyn1|text|00:05:00 ⏎ 
+light|lg| ⏎ com||<p><b>11:16</b><span data-flag="green"></span>Partida</p><p><b>11:15</b><span data-flag="green"></span>Partida</p> ⏎ r24391c2|sr| ⏎ r24391|*|| ⏎ 
+dyn1|countdown|300402 ⏎ 
+r24399c2|sr| ⏎ 
+r24399|*|| ⏎ 
+r24381c2|sr| ⏎ r24381|*|| ⏎ 
+r24380c2|sr| ⏎ 
+r24380|*|| ⏎ 
+r24388c2|sr| ⏎ r24388|*|| ⏎ 
+r24393c2|sr| ⏎ 
+r24393|*|| ⏎ 
+r24377c2|sr| ⏎ r24377|*|| ⏎ 
+r24401c2|sr| ⏎ r24401|*|| ⏎ 
+r24391c2|in| ⏎ 
+r24399c2|in| ⏎ 
+r24378c2|sr| ⏎ r24378|*|| ⏎ 
+r24381c2|in| ⏎ 
+r24380c2|in| ⏎ 
+r24388c2|in| ⏎ 
+r24393c2|in| ⏎ r24395c2|sr| ⏎ r24395|*|| ⏎ 
+r24389c2|sr| ⏎ 
+r24389|*|| ⏎ 
+r24377c2|in| ⏎ 
+r24401c2|in| ⏎ 
+r24397c2|sr| ⏎ r24397|*|| ⏎ 
+r24379c2|sr| ⏎ r24379|*|| ⏎ 
+r24400c2|sr| ⏎ 
+r24400|*|| ⏎ 
+r24378c2|in| ⏎ 
+r24387c2|sr| ⏎ r24387|*|| ⏎ 
+r24395c2|in| ⏎ 
+r24389c2|in| ⏎ 
+r24390c2|sr| ⏎ 
+r24397c2|in| ⏎ r24390|*|| ⏎ r24379c2|in| ⏎ 
+r24400c2|in| ⏎ 
+r24394c2|sr| ⏎ r24394|*|| ⏎ 
+dyn1|countdown|270380 ⏎ 
+r24385c2|sr| ⏎ 
+r24385|*|| ⏎ r24387c2|in| ⏎ 
+r24386c2|sr| ⏎ 
+r24386|*|| ⏎ 
+r24384c2|sr| ⏎ 
+r24384|*|| ⏎ 
+r24390c2|in| ⏎ 
+r24394c2|in| ⏎ 
+r24398c2|sr| ⏎ 
+r24398|*|| ⏎ 
+r24385c2|in| ⏎ 
+r24386c2|in| ⏎ 
+r24384c2|in| ⏎ 
+r24383c2|sr| ⏎ r24383|*|| ⏎ 
+r24376c2|sr| ⏎ r24376|*|| ⏎ 
+r24398c2|in| ⏎ 
+r24383c2|in| ⏎ 
+r24376c2|in| ⏎ 
+dyn1|countdown|240217 ⏎ 

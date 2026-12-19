@@ -766,3 +766,8 @@ r72c2|in| ⏎
 r73c2|in| ⏎ 
 light|lf| ⏎ 
 com||<p><b>19:55</b><span data-flag="chequered"></span>Llegada</p><p><b>19:45</b><span data-flag="green"></span>Start</p><p><b>19:44</b><span data-flag="green"></span>Start</p> ⏎ dyn1|text| ⏎ 
+r72c2|sf| ⏎ r72c6|tn|1:08.026 ⏎ r72c9|in|9 ⏎ r72|*|| ⏎ 
+r68c2|sf| ⏎ r68c6|tn|1:13.274 ⏎ r68c9|in|10 ⏎ r68|*|| ⏎ 
+r73c2|sf| ⏎ 
+r73c6|ti|1:16.755 ⏎ r73c7|ib|1:16.755 ⏎ r73c8|in|14.252 ⏎ r73c9|in|2 ⏎ r73|*|| ⏎ 
+ ⏎ 

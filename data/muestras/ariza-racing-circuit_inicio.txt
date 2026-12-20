@@ -1653,3 +1653,21 @@ r4c6|tn|50.957 ⏎ r4c7|ib|14.199 ⏎ r4|*|50836| ⏎
 r3c2|sr| ⏎ r3c6|tn|53.789 ⏎ r3c7|ib|27.418 ⏎ r3|*|52629| ⏎ 
 dyn1|text|Vuelta 9/10 ⏎ 
 r1c6|tn|51.304 ⏎ r1c7|in|Vuelta 9 ⏎ r35c2|in| ⏎ r2c2|in| ⏎ r50c2|in| ⏎ r4c2|in| ⏎ r3c2|in| ⏎ r1|*|51015| ⏎ 
+r35c2|sr| ⏎ 
+r35c6|tn|51.297 ⏎ r35c7|ib|4.840 ⏎ r35|*|50852| ⏎ 
+r2c2|sr| ⏎ r2c6|tn|51.891 ⏎ r2c7|ib|7.016 ⏎ r2|*|51176| ⏎ 
+r50c2|sr| ⏎ 
+r50c6|ti|51.051 ⏎ r50c7|ib|8.399 ⏎ r50c8|in|51.051 ⏎ r50|*|51051| ⏎ 
+r4c2|sr| ⏎ 
+r4c6|ti|50.586 ⏎ r4c7|ib|13.481 ⏎ r4c8|in|50.586 ⏎ r4|*|50586| ⏎ 
+r3c2|sr| ⏎ r3c6|tn|53.132 ⏎ r3c7|ib|29.246 ⏎ r3|*|52882| ⏎ 
+dyn1|text|Vuelta 10/10 ⏎ light|lf| ⏎ com||<p><b>13:46</b><span data-flag="chequered"></span>Llegada</p><p><b>13:38</b><span data-flag="green"></span>Start</p> ⏎ r1c2|sf| ⏎ r1c6|tn|51.133 ⏎ r1c7|in|Vuelta 10 ⏎ r35c2|in| ⏎ r2c2|in| ⏎ r50c2|in| ⏎ r4c2|in| ⏎ r3c2|in| ⏎ r1|*|| ⏎ 
+r35c2|sf| ⏎ 
+r35c6|tn|51.278 ⏎ r35c7|ib|4.985 ⏎ r35|*|| ⏎ 
+r2c2|sf| ⏎ 
+r2c6|tn|51.531 ⏎ r2c7|ib|7.414 ⏎ r2|*|| ⏎ 
+r50c2|sf| ⏎ 
+r50c6|tn|51.769 ⏎ r50c7|ib|9.035 ⏎ r50|*|| ⏎ 
+r4c2|sf| ⏎ 
+r4c6|tn|51.117 ⏎ r4c7|ib|13.465 ⏎ r4|*|| ⏎ 
+r3c2|sf| ⏎ r3c6|tn|52.750 ⏎ r3c7|ib|30.863 ⏎ r3|*|| ⏎ 

@@ -58,6 +58,11 @@ def set_name(row: dict, value: str, team_col: bool):
 
 
 
+def _tipo(titles) -> str:
+    up = ' - '.join(x for x in titles if x).upper()
+    return 'Cronos' if re.search(r'CRONO|QUALI|CLASIF|ENTREN|PRACT|LIBRE|ESSAI|CHRONO|PREVIA|POLE|TIME ?ATTACK|(?<![A-Z0-9])Q ?\d(?![A-Z0-9])', up) else 'Carrera'
+
+
 class _GridParser(HTMLParser):
     """Lee la tabla HTML de Apex: filas <tr data-id="r..."> con celdas <td data-type="...">."""
 
@@ -102,6 +107,12 @@ class ApexState:
         self.finished: list[dict] = []
         self.unknown: list[dict] = []  # vueltas de filas que Apex no ha anunciado todavía (sin kart ni piloto)
         self.unknown_title = ('', '')
+        # líneas de filas que aún no están en la tabla (Apex arranca a veces la sesión sin mandar la tabla nueva):
+        # se guardan tal cual y se vuelven a leer cuando llega la tabla, con sus columnas buenas (19/12/2026 Henakart)
+        self.orphan: list[tuple] = []
+        self.grid_ts = 0.0
+        self.grid_rows: set = set()  # filas anunciadas en la última tabla
+        self._replaying = False
         self._new_session()
 
     # ---------- sesiones ----------
@@ -165,8 +176,7 @@ class ApexState:
         dt = datetime.fromtimestamp(first, self.tz)
         t1, t2 = self.session_title if any(self.session_title) else (self.title1, self.title2)
         title = ' - '.join(x for x in (t1, t2) if x)
-        up = title.upper()
-        stype = 'Cronos' if re.search(r'CRONO|QUALI|CLASIF|ENTREN|PRACT|LIBRE|ESSAI|CHRONO|PREVIA|POLE|TIME ?ATTACK|(?<![A-Z0-9])Q ?\d(?![A-Z0-9])', up) else 'Carrera'
+        stype = _tipo((t1, t2))
         stints = []
         for key, ls in by_row.items():
             rid = key[0] if isinstance(key, tuple) else key
@@ -249,7 +259,7 @@ class ApexState:
         param = parts[1] if len(parts) > 1 else ''
         value = parts[2] if len(parts) > 2 else ''
         if cmd in ('init', 'grid') and ('<tr' in value or '<table' in value):
-            self._grid(value)
+            self._grid(value, ts)
         elif cmd == 'clear' and param == 'grid':
             self.close_session()
             self.rows.clear()
@@ -257,7 +267,11 @@ class ApexState:
             if getattr(self, cmd) != value:
                 setattr(self, cmd, value)
                 if self.laps and (self.title1, self.title2) != self.session_title:
-                    self.close_session()
+                    if 1 < ts - self.grid_ts < 120 and _tipo(self.session_title) == _tipo((self.title1, self.title2)):
+                        # retoque del título justo después de llegar la tabla (p. ej. «CARRERA» -> «GRUPO B»): misma sesión
+                        self.session_title = (self.title1, self.title2)
+                    else:
+                        self.close_session()
                 if not self.laps:
                     self.session_title = (self.title1, self.title2)
         elif cmd == 'track':
@@ -267,9 +281,14 @@ class ApexState:
         else:
             m = CELL_RE.match(cmd)
             if m:
-                self._cell('r' + m.group(1), int(m.group(2)), param, value, ts)
+                rid = 'r' + m.group(1)
+                if rid not in self.grid_rows and not self._replaying:
+                    self._keep_orphan(line, ts)
+                self._cell(rid, int(m.group(2)), param, value, ts)
                 return
             m = ROW_RE.match(cmd)
+            if m and cmd not in self.grid_rows and not self._replaying:
+                self._keep_orphan(line, ts)
             if m and param == '#':
                 self.rows.setdefault(cmd, {})['rk'] = value
                 for l in reversed(self.laps[-60:]):
@@ -278,7 +297,57 @@ class ApexState:
                             l['pos'] = value
                         break
 
-    def _grid(self, html: str):
+    def _keep_orphan(self, line: str, ts: float):
+        self.orphan.append((line, ts))
+        if len(self.orphan) > 40000 or ts - self.orphan[0][1] > 5400:
+            self.orphan = [o for o in self.orphan[-30000:] if ts - o[1] <= 3600]
+
+    def _replay_orphans(self, new_rows: dict):
+        """Llega la tabla: las filas que ya corrían sin anunciar se vuelven a leer desde el principio con las
+        columnas buenas (antes se leían con las columnas de la sesión anterior y se perdían sus vueltas)."""
+        hit = {rid for rid in new_rows if any(o[0].startswith(rid + 'c') or o[0].startswith(rid + '|') for o in self.orphan)}
+        if not hit:
+            return
+        lines = [o for o in self.orphan if re.match(r'^(r\d+)', o[0]).group(1) in hit]
+        self.orphan = [o for o in self.orphan if re.match(r'^(r\d+)', o[0]).group(1) not in hit]
+        # fuera lo que se leyó mal de esas filas
+        self.laps = [l for l in self.laps if l['row'] not in hit]
+        self.unknown = [l for l in self.unknown if l['row'] not in hit]
+        for rid in hit:
+            self.last_lap.pop(rid, None)
+        snap = {rid: dict(new_rows[rid]) for rid in hit}
+        self._replaying = True
+        try:
+            for line, lts in lines:
+                try:
+                    self._line(line, lts)
+                except Exception:
+                    pass
+        finally:
+            self._replaying = False
+        for rid, d in snap.items():  # lo que dice la tabla es lo más reciente
+            self.rows.setdefault(rid, {}).update(d)
+        for l in self.laps:  # vueltas leídas antes de saber nombre y kart
+            if l['row'] in snap and not (l['kart'] or l['driver']):
+                l['kart'] = snap[l['row']].get('no', '')
+                l['driver'] = snap[l['row']].get('driver') or snap[l['row']].get('dr', '')
+                l['team'] = snap[l['row']].get('team', '')
+        # la vuelta que se cerró justo al llegar la tabla solo viene en la tabla («Última vuelta»): se añade
+        for rid, d in snap.items():
+            t, tlp = parse_time(d.get('llp', '')), str(d.get('tlp', ''))
+            mine = [l for l in self.laps if l['row'] == rid]
+            if t is None or not tlp.isdigit() or not mine or len(mine) >= int(tlp) or abs(mine[-1]['t'] - t) < 0.0005:
+                continue
+            if self.grid_ts - mine[-1]['ts'] < t * 0.8:
+                continue
+            self.laps.append({'row': rid, 't': t, 'ts': self.grid_ts, 'kart': d.get('no', ''),
+                              'driver': d.get('driver') or d.get('dr', ''), 'team': d.get('team', ''),
+                              'gap': parse_gap(d.get('int', '')), 'pos': d.get('rk', ''), 'lider': d.get('gap', ''),
+                              'pits': d.get('pit', ''), 'n': tlp})
+            self.last_lap[rid] = (t, self.grid_ts)
+        self.laps.sort(key=lambda l: l['ts'])
+
+    def _grid(self, html: str, ts: float = 0.0):
         p = _GridParser()
         try:
             p.feed(html)
@@ -303,6 +372,18 @@ class ApexState:
                     if dt == 'dr':
                         set_name(d, txt, self.team_col())
             new_rows[rid] = d
+        # filas que ya corrían sin tabla: quitar lo leído con columnas viejas antes de decidir si es otra sesión
+        orphan_rows = {rid for rid in new_rows if rid not in self.grid_rows} & {re.match(r'^(r\d+)', o[0]).group(1) for o in self.orphan}
+        # solo si la tabla ya cuenta vueltas en esas filas (la sesión iba por la mitad); si llega a cero, lo que corrieron
+        # antes era otra sesión (p. ej. una clasificación sin anunciar) y se queda como estaba
+        con_vueltas = [rid for rid in orphan_rows if str(new_rows[rid].get('tlp', '')).isdigit() and int(new_rows[rid]['tlp']) > 0]
+        if len(con_vueltas) * 2 <= len(orphan_rows):
+            orphan_rows = set()
+        if orphan_rows:
+            self.laps = [l for l in self.laps if l['row'] not in orphan_rows]
+            self.unknown = [l for l in self.unknown if l['row'] not in orphan_rows]
+            for rid in orphan_rows:
+                self.last_lap.pop(rid, None)
         # si cambia el conjunto de filas por completo, es otra sesión
         if self.laps and new_rows and not (set(new_rows) & set(self.last_lap)):
             self.close_session()
@@ -313,6 +394,10 @@ class ApexState:
             self._stash(unk, own=not self.laps)
         self._resolve_unknown(new_rows)
         self.rows = new_rows
+        self.grid_ts = ts
+        self.grid_rows = set(new_rows)
+        if orphan_rows:
+            self._replay_orphans({rid: new_rows[rid] for rid in orphan_rows})
 
     def team_col(self):
         return any(t == 'dr' and re.search(r'equip|team|[ée]quipe', self.col_title.get(i, ''), re.I)

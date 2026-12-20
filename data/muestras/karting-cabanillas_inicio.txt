@@ -670,3 +670,22 @@ r21c2|sf| ⏎
  ⏎ 
  ⏎ 
  ⏎ 
+ ⏎ 
+light|lg| ⏎ com||<p><b>17:06</b><span data-flag="green"></span>Start</p> ⏎ r27c2|sr| ⏎ r27|*|| ⏎ dyn1|countdown|690355 ⏎ 
+r23c2|sr| ⏎ r23|*|| ⏎ 
+r27c2|in| ⏎ 
+r23c2|in| ⏎ 
+r22c2|sr| ⏎ 
+r22|*|| ⏎ 
+r24c2|sr| ⏎ 
+r24|*|| ⏎ 
+r26c2|sr| ⏎ r26|*|| ⏎ 
+r22c2|in| ⏎ 
+r25c2|sr| ⏎ r25|*|| ⏎ 
+r24c2|in| ⏎ 
+dyn1|countdown|660267 ⏎ 
+r26c2|in| ⏎ 
+r25c2|in| ⏎ 
+dyn1|countdown|630066 ⏎ 
+r23c1|gs| ⏎ 
+r23c2|su| ⏎ r23c3||1 ⏎ r23c6|tb|1:19.630 ⏎ r23c7|ib|1:19.630 ⏎ r23c9|in|1 ⏎ r22|#|2 ⏎ r23|*|79630| ⏎ r23|#|1 ⏎ 

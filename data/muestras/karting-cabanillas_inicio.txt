@@ -199,3 +199,13 @@ light|lf| ⏎ com||<p><b>17:43</b><span data-flag="chequered"></span>Llegada</p>
 dyn1|text| ⏎ 
 r33c1|gf| ⏎ r31c1|gl| ⏎ r31c2|sf| ⏎ r31c6|ti|53.766 ⏎ r31c7|ib|53.766 ⏎ r31c8|in|5.570 ⏎ r31c9|in|11 ⏎ r31|*|| ⏎ 
 r45c2|in| ⏎ 
+r34c2|sf| ⏎ r34c6|tn|52.934 ⏎ r34c9|in|12 ⏎ r34|*|| ⏎ 
+r49c2|sf| ⏎ 
+r49c6|tn|49.280 ⏎ r49c9|in|5 ⏎ r49|*|| ⏎ r30c2|sf| ⏎ r30c6|tn|53.410 ⏎ r30c9|in|12 ⏎ r30|*|| ⏎ 
+r29c2|sf| ⏎ r29c6|tn|53.411 ⏎ r29c9|in|12 ⏎ r29|*|| ⏎ 
+r28c2|sf| ⏎ r28c6|tn|49.489 ⏎ r28c9|in|13 ⏎ r28|*|| ⏎ 
+r34c1|gm| ⏎ 
+r33c1|gl| ⏎ r33c2|sf| ⏎ r33c6|ti|53.041 ⏎ r33c7|ib|53.041 ⏎ r33c8|in|4.845 ⏎ r33c9|in|12 ⏎ r31c1|gs| ⏎ r33|*|| ⏎ 
+r32c2|sf| ⏎ r32c6|ti|50.638 ⏎ r32c7|ib|50.638 ⏎ r32c8|in|2.442 ⏎ r32c9|in|13 ⏎ r32|*|| ⏎ 
+r45c2|sf| ⏎ r45c6|tn|48.315 ⏎ r45c9|in|11 ⏎ r45|*|| ⏎ 
+ ⏎ 

@@ -122,9 +122,8 @@ init|r| ⏎ best|hide| ⏎ css|no6|border-bottom-color:#000000 !important; color
  ⏎ 
  ⏎ 
  ⏎ 
- ⏎ 
- ⏎ 
 init|n| ⏎ best|hide| ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ track|| ⏎ 
+ ⏎ 
  ⏎ 
  ⏎ 
  ⏎ 

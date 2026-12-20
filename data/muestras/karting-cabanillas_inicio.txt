@@ -1789,6 +1789,17 @@ r74c6|tn|1:52.056 ⏎ r74c9|in|8 ⏎ r74|*|| ⏎
  ⏎ 
  ⏎ 
  ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
 dyn1|countdown|569690 ⏎ 
 dyn1|countdown|539604 ⏎ 
 dyn1|countdown|509529 ⏎ 
+dyn1|countdown|479474 ⏎ 
+dyn1|countdown|449383 ⏎ 
+r7c2|ss| ⏎ 
+dyn1|countdown|419311 ⏎ 
+dyn1|countdown|389342 ⏎ 

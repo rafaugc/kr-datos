@@ -1593,3 +1593,26 @@ r35c2|sr| ⏎
 r50c2|sr| ⏎ 
 r3c2|sr| ⏎ 
 r4c2|sr| ⏎ 
+dyn1|text|Vuelta 2/10 ⏎ 
+r1c6|tb|51.090 ⏎ r1c7|in|Vuelta 2 ⏎ r1c8|tb|51.090 ⏎ r2c2|in| ⏎ r35c2|in| ⏎ r50c2|in| ⏎ r3c2|in| ⏎ r4c2|in| ⏎ r1|*|51090| ⏎ msg||Mejor vuelta : VICTOR LAGARON - 51.090 (49.32 Km/h) ⏎ 
+r2c2|sr| ⏎ r2c6|ti|51.258 ⏎ r2c7|ib|2.297 ⏎ r2c8|in|51.258 ⏎ r2|*|51258| ⏎ 
+r35c2|sr| ⏎ r35c6|ti|51.250 ⏎ r35c7|ib|3.840 ⏎ r35c8|in|51.250 ⏎ r35|*|51250| ⏎ 
+r50c2|sr| ⏎ r50c6|ti|51.480 ⏎ r50c7|ib|5.070 ⏎ r50c8|in|51.480 ⏎ r50|*|51480| ⏎ 
+r4c1|gf| ⏎ r4c2|su| ⏎ r4c3||5 ⏎ r4c6|ti|55.105 ⏎ r4c7|ib|11.367 ⏎ r4c8|in|55.105 ⏎ r3c1|gl| ⏎ r3c2|sd| ⏎ r3c3||6 ⏎ r3|#|6 ⏎ r4|*|55105| ⏎ r4|#|5 ⏎ 
+r4c1|gs| ⏎ 
+r3c1|gs| ⏎ r3c6|ti|57.789 ⏎ r3c7|ib|13.691 ⏎ r3c8|in|57.789 ⏎ r3|*|57789| ⏎ 
+r4c2|sr| ⏎ r3c2|sr| ⏎ 
+dyn1|text|Vuelta 3/10 ⏎ 
+r1c6|tb|50.992 ⏎ r1c7|in|Vuelta 3 ⏎ r1c8|tb|50.992 ⏎ r2c2|in| ⏎ r35c2|in| ⏎ r50c2|in| ⏎ r4c2|in| ⏎ r3c2|in| ⏎ r1|*|50992| ⏎ msg||Mejor vuelta : VICTOR LAGARON - 50.992 (49.42 Km/h) ⏎ 
+r2c2|sr| ⏎ r2c6|tn|51.652 ⏎ r2c7|ib|2.957 ⏎ r2|*|51258| ⏎ 
+r1c6|ti|50.992 ⏎ 
+r1c8|in|50.992 ⏎ r2c1|gf| ⏎ r35c1|gl| ⏎ r35c2|sr| ⏎ r35c6|tb|50.933 ⏎ r35c7|ib|3.781 ⏎ r35c8|tb|50.933 ⏎ r35|*|50933| ⏎ msg||Mejor vuelta : LUCAS RODRIGUEZ - 50.933 (49.48 Km/h) ⏎ 
+r50c2|sr| ⏎ r50c6|ti|51.410 ⏎ r50c7|ib|5.488 ⏎ r50c8|in|51.410 ⏎ r50|*|51410| ⏎ 
+r35c6|ti|50.933 ⏎ r35c8|in|50.933 ⏎ r4c2|sr| ⏎ r4c6|tb|50.715 ⏎ r4c7|ib|11.090 ⏎ r4c8|tb|50.715 ⏎ r4|*|50715| ⏎ msg||Mejor vuelta : MARCO FERREIRA - 50.715 (49.69 Km/h) ⏎ 
+r3c2|sr| ⏎ 
+r3c6|ti|53.114 ⏎ r3c7|ib|15.813 ⏎ r3c8|in|53.114 ⏎ r3|*|53114| ⏎ 
+dyn1|text|Vuelta 4/10 ⏎ r1c6|tn|51.074 ⏎ r1c7|in|Vuelta 4 ⏎ r2c2|in| ⏎ r35c2|in| ⏎ r50c2|in| ⏎ r4c2|in| ⏎ r3c2|in| ⏎ r1|*|50992| ⏎ 
+r2c2|sr| ⏎ r2c6|tn|51.563 ⏎ r2c7|ib|3.446 ⏎ r2|*|51411| ⏎ 
+r35c2|sr| ⏎ r35c6|tn|50.957 ⏎ r35c7|ib|3.664 ⏎ r35|*|50933| ⏎ 
+r50c2|sr| ⏎ r50c6|tn|51.696 ⏎ r50c7|ib|6.110 ⏎ r50|*|51410| ⏎ 
+r4c2|sr| ⏎ r4c6|tn|50.723 ⏎ r4c7|ib|10.739 ⏎ r4|*|50715| ⏎ 

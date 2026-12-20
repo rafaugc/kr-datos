@@ -461,3 +461,16 @@ r32c6|tn|52.240 ⏎ r32c7|ib|7.598 ⏎ r32|*|51388| ⏎
 r29c2|sr| ⏎ 
 r29c6|tn|53.909 ⏎ r29c7|ib|5.853 ⏎ r29|*|53409| ⏎ 
 dyn1|countdown|18515 ⏎ 
+r30c2|sr| ⏎ 
+r30c6|tn|52.157 ⏎ r30c7|ib|34.563 ⏎ r30|*|52157| ⏎ 
+r33c2|sr| ⏎ r33c6|tn|53.237 ⏎ r33c7|ib|36.678 ⏎ r33|*|53140| ⏎ 
+dyn1|countdown| ⏎ 
+r31c2|sr| ⏎ r31c6|ti|53.055 ⏎ r31c7|ib|52.685 ⏎ r31c8|in|53.055 ⏎ r31|*|53055| ⏎ 
+light|lf| ⏎ com||<p><b>18:03</b><span data-flag="chequered"></span>Llegada</p><p><b>17:48</b><span data-flag="green"></span>Start</p> ⏎ r28c2|sf| ⏎ r28c6|tn|52.546 ⏎ r28c7|in|Vuelta 18 ⏎ r32c2|in| ⏎ r30c2|in| ⏎ r33c2|in| ⏎ r31c2|in| ⏎ r31c7|ib|1 Vuelta ⏎ r34c2|in| ⏎ r34c7|ib|2.706 ⏎ r29c2|in| ⏎ r29c7|ib|8.559 ⏎ r50c2|sf| ⏎ r50c7|ib|4 Vueltas ⏎ r28|*|| ⏎ dyn1|text| ⏎ 
+r34c2|sf| ⏎ 
+r34c6|ti|51.636 ⏎ r34c7|ib|1.287 ⏎ r34c8|in|51.636 ⏎ r34|*|| ⏎ 
+r32c2|sf| ⏎ r32c6|tn|51.412 ⏎ r32c7|ib|6.464 ⏎ r32|*|| ⏎ 
+r29c2|sf| ⏎ r29c6|tn|1:10.631 ⏎ r29c7|ib|26.135 ⏎ r29|*|| ⏎ 
+r30c2|sf| ⏎ r30c6|tn|52.138 ⏎ r30c7|ib|34.155 ⏎ r30|*|| ⏎ 
+r33c2|sf| ⏎ r33c6|tn|53.613 ⏎ r33c7|ib|37.745 ⏎ r33|*|| ⏎ 
+r31c2|sf| ⏎ r31c6|tn|53.616 ⏎ r31c7|ib|53.755 ⏎ r34c7|ib|1 Vuelta ⏎ r29c7|ib|24.848 ⏎ r31|*|| ⏎ 

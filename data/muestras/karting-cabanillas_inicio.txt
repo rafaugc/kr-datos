@@ -1789,12 +1789,6 @@ r74c6|tn|1:52.056 ⏎ r74c9|in|8 ⏎ r74|*|| ⏎
  ⏎ 
  ⏎ 
  ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
 dyn1|countdown|569690 ⏎ 
 dyn1|countdown|539604 ⏎ 
 dyn1|countdown|509529 ⏎ 
@@ -1957,3 +1951,4 @@ r5c2|sr| ⏎
 r5c6|tn|59.413 ⏎ r5c9|in|7 ⏎ r5|*|55690| ⏎ 
 dyn1|countdown|159080 ⏎ 
 r5c2|in| ⏎ 
+r3c2|sr| ⏎ r3c6|ti|58.668 ⏎ r3c7|ib|58.668 ⏎ r3c8|in|6.620 ⏎ r3c9|in|7 ⏎ r3|*|58668| ⏎ 

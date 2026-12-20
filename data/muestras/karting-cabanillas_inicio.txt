@@ -837,3 +837,12 @@ r23c6|tn|1:11.924 ⏎ r23c9|in|9 ⏎ r23|*|68590| ⏎
 r25c2|in| ⏎ 
 dyn1|countdown|25573 ⏎ 
 r23c2|in| ⏎ 
+light|lf| ⏎ com||<p><b>17:17</b><span data-flag="chequered"></span>Llegada</p><p><b>17:06</b><span data-flag="green"></span>Start</p> ⏎ r24c2|sf| ⏎ 
+dyn1|text| ⏎ 
+r35c2|in| ⏎ 
+r26c2|sf| ⏎ r26c6|tn|1:11.783 ⏎ r26c9|in|9 ⏎ r26|*|| ⏎ 
+r25c2|sf| ⏎ r25c6|tn|56.002 ⏎ r25c9|in|12 ⏎ r25|*|| ⏎ 
+r23c2|sf| ⏎ r23c6|tn|1:17.610 ⏎ r23c9|in|10 ⏎ r23|*|| ⏎ 
+r27c2|sf| ⏎ r27c6|tn|1:35.684 ⏎ r27c9|in|8 ⏎ r27|*|| ⏎ 
+r22c2|sf| ⏎ r22c6|tn|1:54.953 ⏎ r22c9|in|6 ⏎ r22|*|| ⏎ 
+r35c2|sf| ⏎ 

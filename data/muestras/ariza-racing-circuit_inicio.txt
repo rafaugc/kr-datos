@@ -1369,3 +1369,14 @@ r18c2|sr| ⏎
 r20c2|sr| ⏎ r20c6|tn|51.324 ⏎ r20c7|ib|20.215 ⏎ r20|*|45307| ⏎ 
 r21c2|sr| ⏎ 
 r21c6|tn|51.633 ⏎ r21c7|ib|20.625 ⏎ r21|*|45261| ⏎ 
+dyn1|text|Vuelta 15/15 ⏎ light|lf| ⏎ com||<p><b>12:50</b><span data-flag="chequered"></span>Llegada</p><p><b>12:39</b><span data-flag="green"></span>Start</p> ⏎ r16c2|sf| ⏎ r16c6|tn|45.391 ⏎ r16c7|in|Vuelta 15 ⏎ r14c2|in| ⏎ r15c2|in| ⏎ r18c2|in| ⏎ r19c2|in| ⏎ r20c2|in| ⏎ r21c2|in| ⏎ r16|*|| ⏎ 
+r15c2|sf| ⏎ r15c3||2 ⏎ r15c6|tn|45.387 ⏎ r15c7|ib|0.578 ⏎ r14c2|sd| ⏎ r14c3||3 ⏎ r14|#|3 ⏎ r15|*|| ⏎ r15|#|2 ⏎ 
+r18c1|gm| ⏎ 
+r18c2|sf| ⏎ r18c3||3 ⏎ r18c6|tn|45.817 ⏎ r18c7|ib|1.215 ⏎ r14c1|gl| ⏎ r14c3||4 ⏎ r14|#|4 ⏎ r18|*|| ⏎ r18|#|3 ⏎ 
+r14c2|sf| ⏎ r14c6|tn|46.458 ⏎ r14c7|ib|1.348 ⏎ r14|*|| ⏎ 
+r19c2|sf| ⏎ r19c6|tn|45.691 ⏎ r19c7|ib|8.437 ⏎ r19|*|| ⏎ 
+r21c1|gf| ⏎ 
+r21c2|sf| ⏎ r21c3||6 ⏎ r21c6|tn|45.301 ⏎ r21c7|ib|20.535 ⏎ r20c1|gl| ⏎ r20c2|sd| ⏎ r20c3||7 ⏎ r20|#|7 ⏎ r21|*|| ⏎ r21|#|6 ⏎ 
+r21c1|gs| ⏎ 
+r20c1|gs| ⏎ r20c2|sf| ⏎ r20c6|tn|46.965 ⏎ r20c7|ib|21.789 ⏎ r20|*|| ⏎ 
+ ⏎ 

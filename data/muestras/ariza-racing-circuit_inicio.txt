@@ -584,3 +584,15 @@ r62c6|tn|46.977 ⏎ r62c9|in|9 ⏎ r62|*|45878| ⏎
 r62c2|in| ⏎ 
 r63c2|sr| ⏎ 
 r63c6|tn|47.531 ⏎ r63c9|in|4 ⏎ r63|*|46366| ⏎ 
+r63c2|in| ⏎ 
+dyn1|countdown|275482 ⏎ 
+r62c2|sr| ⏎ 
+r62c6|tn|46.750 ⏎ r62c9|in|10 ⏎ r62|*|46317| ⏎ 
+dyn1|countdown|245494 ⏎ 
+r62c2|in| ⏎ 
+dyn1|countdown|215430 ⏎ 
+r63c2|ss| ⏎ 
+r62c2|sr| ⏎ 
+r62c6|tn|47.824 ⏎ r62c9|in|11 ⏎ r62|*|46506| ⏎ 
+r62c2|in| ⏎ 
+dyn1|countdown|185340 ⏎ 

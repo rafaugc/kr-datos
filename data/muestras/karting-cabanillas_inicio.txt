@@ -515,3 +515,13 @@ dyn1|countdown|299743 ⏎
 dyn1|countdown|269628 ⏎ 
 r52c2|sr| ⏎ 
 r52c6|tn|1:06.665 ⏎ r52c9|in|4 ⏎ r52|*|54983| ⏎ 
+dyn1|countdown|239561 ⏎ 
+r52c2|in| ⏎ 
+dyn1|countdown|209462 ⏎ 
+r52c2|sr| ⏎ 
+r52c6|tb|53.686 ⏎ r52c7|ib|53.686 ⏎ r52c9|in|5 ⏎ r52|*|53686| ⏎ 
+r52c2|in| ⏎ 
+dyn1|countdown|179405 ⏎ 
+dyn1|countdown|149290 ⏎ 
+r52c2|sr| ⏎ r52c6|tn|55.716 ⏎ r52c9|in|6 ⏎ r52|*|53686| ⏎ 
+r52c2|in| ⏎ 

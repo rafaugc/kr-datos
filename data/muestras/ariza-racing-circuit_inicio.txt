@@ -1383,3 +1383,7 @@ r20c1|gs| ⏎ r20c2|sf| ⏎ r20c6|tn|46.965 ⏎ r20c7|ib|21.789 ⏎ r20|*|| ⏎
  ⏎ 
  ⏎ 
 com||<p><b>12:53</b><span data-flag="penalty"></span><span class="com_no no2">32</span>Penalización - 5.000</p><p><b>12:50</b><span data-flag="chequered"></span>Llegada</p><p><b>12:39</b><span data-flag="green"></span>Start</p> ⏎ 
+com||<p><b>12:53</b><span data-flag="warning"></span><span class="com_no no2">34</span>Advertencia</p><p><b>12:53</b><span data-flag="penalty"></span><span class="com_no no2">32</span>Penalización - 5.000</p><p><b>12:50</b><span data-flag="chequered"></span>Llegada</p><p><b>12:39</b><span data-flag="green"></span>Start</p> ⏎ msg|msgw|Nº.34 LEO AGUD : Advertencia ⏎ 
+com||<p><b>12:54</b><span data-flag="warning"></span><span class="com_no no2">46</span>Advertencia</p><p><b>12:53</b><span data-flag="warning"></span><span class="com_no no2">34</span>Advertencia</p><p><b>12:53</b><span data-flag="penalty"></span><span class="com_no no2">32</span>Penalización - 5.000</p><p><b>12:50</b><span data-flag="chequered"></span>Llegada</p><p><b>12:39</b><span data-flag="green"></span>Start</p> ⏎ 
+msg|msgw|Nº.46 FÉLIX WIECKZOREK  : Advertencia ⏎ 
+msg||Mejor vuelta : ADRIÁN SÁNCHEZ  - 43.605 (57.79 Km/h) ⏎ 

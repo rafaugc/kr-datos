@@ -1016,3 +1016,21 @@ r40c1|gf| ⏎ r43c1|gl| ⏎ r43c2|sr| ⏎ r43c6|tn|45.719 ⏎ r43c7|ib|30.621 �
 r37c2|sr| ⏎ r36c2|sr| ⏎ 
 dyn1|text|Vuelta 13/14 ⏎ r38c6|tn|44.695 ⏎ r38c7|in|Vuelta 13 ⏎ r41c2|in| ⏎ r37c2|in| ⏎ r36c2|in| ⏎ r44c2|in| ⏎ r45c2|in| ⏎ r39c2|in| ⏎ r40c2|in| ⏎ r43c2|in| ⏎ r42c2|in| ⏎ r38|*|44659| ⏎ 
 r41c2|sr| ⏎ r41c6|tn|44.836 ⏎ r41c7|ib|1.570 ⏎ r41|*|44729| ⏎ 
+r37c2|sr| ⏎ r37c6|tn|45.454 ⏎ r37c7|ib|18.141 ⏎ r37|*|45334| ⏎ 
+r37c1|gs| ⏎ r36c1|gs| ⏎ r36c2|sr| ⏎ r36c6|ti|45.738 ⏎ r36c7|ib|19.371 ⏎ r36c8|in|45.738 ⏎ r36|*|45738| ⏎ 
+r42c2|sr| ⏎ r42c6|tn|55.867 ⏎ r42|*|54090| ⏎ r44c2|sr| ⏎ r44c6|ti|45.644 ⏎ r44c7|ib|20.480 ⏎ r44c8|in|45.644 ⏎ r44|*|45644| ⏎ 
+r45c2|sr| ⏎ r45c6|tn|45.558 ⏎ r45c7|ib|25.742 ⏎ r45|*|45501| ⏎ 
+r39c2|sr| ⏎ r39c6|tn|47.105 ⏎ r39c7|ib|30.199 ⏎ r39|*|46818| ⏎ 
+r43c1|gf| ⏎ r43c2|su| ⏎ r43c3||8 ⏎ r43c6|tn|48.215 ⏎ r43c7|ib|34.141 ⏎ r40c1|gl| ⏎ r40c2|sd| ⏎ r40c3||9 ⏎ r43|*|45719| ⏎ r43|#|8 ⏎ r40|#|9 ⏎ 
+r40c6|tn|48.828 ⏎ r40c7|ib|34.332 ⏎ r40|*|47407| ⏎ 
+dyn1|text|Vuelta 14/14 ⏎ light|lf| ⏎ com||<p><b>10:57</b><span data-flag="chequered"></span>Llegada</p><p><b>10:47</b><span data-flag="green"></span>Start</p> ⏎ r38c2|sf| ⏎ r38c6|tb|44.254 ⏎ r38c7|in|Vuelta 14 ⏎ r38c8|tb|44.254 ⏎ r41c2|in| ⏎ r41c8|in|44.457 ⏎ r37c2|in| ⏎ r36c2|in| ⏎ r44c2|in| ⏎ r45c2|in| ⏎ r39c2|in| ⏎ r42c2|in| ⏎ r38|*|| ⏎ msg||Mejor vuelta : CEREZOPLUS - 44.254 (56.94 Km/h) ⏎ 
+r41c2|sf| ⏎ r41c6|tn|44.813 ⏎ r41c7|ib|2.129 ⏎ r41|*|| ⏎ 
+r43c2|in| ⏎ r40c2|in| ⏎ 
+r37c2|sf| ⏎ r37c6|tn|45.113 ⏎ r37c7|ib|19.000 ⏎ r37|*|| ⏎ 
+r36c2|sf| ⏎ r36c6|ti|45.402 ⏎ r36c7|ib|20.519 ⏎ r36c8|in|45.402 ⏎ r36|*|| ⏎ 
+r44c2|sf| ⏎ r44c6|tn|46.176 ⏎ r44c7|ib|22.402 ⏎ r44|*|| ⏎ 
+r45c2|sf| ⏎ r45c6|tn|45.496 ⏎ r45c7|ib|26.984 ⏎ r45|*|| ⏎ 
+r42c2|sf| ⏎ r42c6|tn|55.086 ⏎ r42|*|| ⏎ 
+r39c2|sf| ⏎ r39c6|tn|46.871 ⏎ r39c7|ib|32.816 ⏎ r39|*|| ⏎ 
+r43c2|sf| ⏎ r43c6|ti|45.437 ⏎ r43c7|ib|35.324 ⏎ r43c8|in|45.437 ⏎ r43|*|| ⏎ 
+r43c1|gs| ⏎ r40c1|gs| ⏎ r40c2|sf| ⏎ r40c6|tn|47.578 ⏎ r40c7|ib|37.656 ⏎ r40|*|| ⏎ 

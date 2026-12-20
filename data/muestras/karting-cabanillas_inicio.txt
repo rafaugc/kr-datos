@@ -534,3 +534,8 @@ dyn1|countdown|59120 ⏎
 r52c2|sr| ⏎ r52c6|tb|53.347 ⏎ r52c7|ib|53.347 ⏎ r52c9|in|8 ⏎ r52|*|53347| ⏎ 
 dyn1|countdown|29112 ⏎ 
 r52c2|in| ⏎ 
+light|lf| ⏎ 
+com||<p><b>18:21</b><span data-flag="chequered"></span>Llegada</p> ⏎ dyn1|text| ⏎ 
+r52c2|sf| ⏎ r52c6|tn|53.365 ⏎ r52c9|in|9 ⏎ r52|*|| ⏎ 
+ ⏎ 
+r52|*in|0 ⏎ 

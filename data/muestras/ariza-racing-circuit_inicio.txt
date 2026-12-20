@@ -1705,3 +1705,29 @@ r2|*|| ⏎
 r4|*|| ⏎ r50|*|| ⏎ 
 r3|*|| ⏎ 
 dyn1|text|Vuelta 1/10 ⏎ r1c1|gs| ⏎ r1c2|sr| ⏎ r1c3||1 ⏎ r1c6|tb|55.902 ⏎ r1c7|in|Vuelta 1 ⏎ r1c8|tb|55.902 ⏎ r1|*|55902| ⏎ msg||Mejor vuelta : VICTOR LAGARON - 55.902 (45.08 Km/h) ⏎ 
+r1c1|gf| ⏎ r1c6|ti|55.902 ⏎ r1c8|in|55.902 ⏎ r2c1|gl| ⏎ r2c2|sr| ⏎ r2c3||2 ⏎ r2c6|tb|55.621 ⏎ r2c7|ib|0.555 ⏎ r2c8|tb|55.621 ⏎ r2|*|55621| ⏎ msg||Mejor vuelta : ULISES GARCÍA ROBINET - 55.621 (45.31 Km/h) ⏎ 
+r2c1|gm| ⏎ r35c1|gl| ⏎ r35c2|su| ⏎ r35c3||3 ⏎ r35c6|ti|55.914 ⏎ r35c7|ib|0.793 ⏎ r35c8|in|55.914 ⏎ r3|#|4 ⏎ r4|#|5 ⏎ r35|*|55914| ⏎ r35|#|3 ⏎ r2c6|ti|55.621 ⏎ r2c8|in|55.621 ⏎ r35c1|gm| ⏎ r4c1|gl| ⏎ r4c2|sr| ⏎ r4c3||4 ⏎ r4c6|tb|55.117 ⏎ r4c7|ib|0.914 ⏎ r4c8|tb|55.117 ⏎ r3|#|5 ⏎ r4|*|55117| ⏎ r4|#|4 ⏎ msg||Mejor vuelta : MARCO FERREIRA - 55.117 (45.72 Km/h) ⏎ 
+r4c1|gm| ⏎ 
+r50c1|gl| ⏎ r50c2|su| ⏎ r50c3||5 ⏎ r50c6|ti|55.434 ⏎ r50c7|ib|1.270 ⏎ r50c8|in|55.434 ⏎ r3|#|6 ⏎ r50|*|55434| ⏎ r50|#|5 ⏎ 
+r50c1|gm| ⏎ r3c1|gl| ⏎ r3c2|sd| ⏎ r3c3||6 ⏎ r3c6|ti|55.570 ⏎ r3c7|ib|1.664 ⏎ r3c8|in|55.570 ⏎ r3|*|55570| ⏎ 
+r35c2|sr| ⏎ 
+r50c2|sr| ⏎ 
+r3c2|sr| ⏎ 
+dyn1|text|Vuelta 2/10 ⏎ 
+r1c6|tb|53.391 ⏎ r1c7|in|Vuelta 2 ⏎ r1c8|tb|53.391 ⏎ r2c2|in| ⏎ r35c2|in| ⏎ r4c2|in| ⏎ r4c6|ti|55.117 ⏎ r4c8|in|55.117 ⏎ r50c2|in| ⏎ r3c2|in| ⏎ r1|*|53391| ⏎ msg||Mejor vuelta : VICTOR LAGARON - 53.391 (47.20 Km/h) ⏎ 
+r1c6|ti|53.391 ⏎ 
+r1c8|in|53.391 ⏎ r35c2|su| ⏎ r35c3||2 ⏎ r35c6|tb|53.168 ⏎ r35c7|ib|0.570 ⏎ r35c8|tb|53.168 ⏎ r2c2|sd| ⏎ r2c3||3 ⏎ r2|#|3 ⏎ r35|*|53168| ⏎ r35|#|2 ⏎ msg||Mejor vuelta : LUCAS RODRIGUEZ - 53.168 (47.40 Km/h) ⏎ 
+r35c1|gl| ⏎ r50c1|gf| ⏎ r50c2|su| ⏎ r50c3||3 ⏎ r50c6|ti|54.629 ⏎ r50c7|ib|2.508 ⏎ r50c8|in|54.629 ⏎ r2c3||4 ⏎ r4c2|sd| ⏎ r4c3||5 ⏎ r2|#|4 ⏎ r4|#|5 ⏎ r50|*|54629| ⏎ r50|#|3 ⏎ 
+r2c6|tn|55.976 ⏎ r2c7|ib|3.140 ⏎ r2|*|55621| ⏎ 
+r2c1|gl| ⏎ r4c1|gf| ⏎ r4c6|tn|56.864 ⏎ r4c7|ib|4.387 ⏎ r4|*|55117| ⏎ 
+r35c2|sr| ⏎ 
+r50c2|sr| ⏎ r2c2|sr| ⏎ r4c2|sr| ⏎ 
+r4c1|gs| ⏎ 
+r3c1|gs| ⏎ r3c2|sr| ⏎ r3c6|tn|1:19.949 ⏎ r3c7|ib|28.222 ⏎ r3|*|55570| ⏎ 
+dyn1|text|Vuelta 3/10 ⏎ 
+r1c6|tb|52.687 ⏎ r1c7|in|Vuelta 3 ⏎ r1c8|tb|52.687 ⏎ r35c2|in| ⏎ r35c6|ti|53.168 ⏎ r35c8|in|53.168 ⏎ r50c2|in| ⏎ r2c2|in| ⏎ r4c2|in| ⏎ r3c2|in| ⏎ r1|*|52687| ⏎ msg||Mejor vuelta : VICTOR LAGARON - 52.687 (47.83 Km/h) ⏎ r1c6|ti|52.687 ⏎ 
+r1c8|in|52.687 ⏎ r35c2|sr| ⏎ r35c6|tb|52.281 ⏎ r35c7|ib|0.164 ⏎ r35c8|tb|52.281 ⏎ r35|*|52281| ⏎ msg||Mejor vuelta : LUCAS RODRIGUEZ - 52.281 (48.20 Km/h) ⏎ 
+r35c1|gm| ⏎ 
+r35c6|ti|52.281 ⏎ r35c8|in|52.281 ⏎ r50c1|gm| ⏎ r50c2|sr| ⏎ r50c6|tb|51.324 ⏎ r50c7|ib|1.145 ⏎ r50c8|tb|51.324 ⏎ r50|*|51324| ⏎ msg||Mejor vuelta : LUCAS PEREZ - 51.324 (49.10 Km/h) ⏎ 
+r50c1|gl| ⏎ r2c1|gs| ⏎ r2c2|sr| ⏎ r2c6|ti|51.754 ⏎ r2c7|ib|2.207 ⏎ r2c8|in|51.754 ⏎ r2|*|51754| ⏎ 
+r50c6|ti|51.324 ⏎ r50c8|in|51.324 ⏎ r2c1|gf| ⏎ r4c1|gl| ⏎ r4c2|sr| ⏎ r4c6|tb|51.265 ⏎ r4c7|ib|2.965 ⏎ r4c8|tb|51.265 ⏎ r4|*|51265| ⏎ msg||Mejor vuelta : MARCO FERREIRA - 51.265 (49.16 Km/h) ⏎ 

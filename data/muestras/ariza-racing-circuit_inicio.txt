@@ -717,3 +717,21 @@ r82c1|gs| ⏎ r82c2|su| ⏎ r82c3||18 ⏎ r82c6|ti|49.382 ⏎ r82c7|ib|49.382 �
 dyn1|countdown|20297 ⏎ 
 r82c2|in| ⏎ 
 r85c1|gs| ⏎ r85c2|su| ⏎ r85c3||20 ⏎ r85c6|ti|1:01.222 ⏎ r85c7|ib|1:01.222 ⏎ r85c8|in|16.753 ⏎ r85c9|in|1 ⏎ r78|#|21 ⏎ r85|*|61222| ⏎ r85|#|20 ⏎ 
+light|lf| ⏎ 
+com||<p><b>18:09</b><span data-flag="chequered"></span>Llegada</p><p><b>18:07</b><span data-flag="green"></span>Start</p> ⏎ dyn1|text| ⏎ r85c2|in| ⏎ 
+r66c2|sf| ⏎ r69c2|sf| ⏎ 
+r71c2|sf| ⏎ 
+r70c2|sf| ⏎ 
+r72c2|sf| ⏎ r67c2|sf| ⏎ r68c2|sf| ⏎ r74c2|sf| ⏎ 
+r79c2|sf| ⏎ 
+r76c2|sf| ⏎ r73c2|sf| ⏎ 
+r80c2|sf| ⏎ 
+r75c2|sf| ⏎ 
+r81c2|sf| ⏎ 
+r83c2|sf| ⏎ 
+r86c2|sf| ⏎ 
+r84c2|sf| ⏎ 
+r77c2|sf| ⏎ 
+r82c2|sf| ⏎ 
+r78c1|gs| ⏎ r78c2|sf| ⏎ r78c3||21 ⏎ r78c6|ti|1:04.898 ⏎ r78c7|ib|1:04.898 ⏎ r78c8|in|20.429 ⏎ r78c9|in|1 ⏎ r78|*|| ⏎ 
+r85c2|sf| ⏎ 

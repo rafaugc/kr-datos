@@ -1244,3 +1244,33 @@ r16c1|gm| ⏎
 r18c1|gl| ⏎ r18c2|su| ⏎ r18c3||3 ⏎ r18c6|ti|46.957 ⏎ r18c7|ib|1.082 ⏎ r18c8|in|46.957 ⏎ r15|#|4 ⏎ r17|#|5 ⏎ r18|*|46957| ⏎ r18|#|3 ⏎ 
 r19c1|gs| ⏎ r19c2|su| ⏎ r19c3||4 ⏎ r19c6|ti|48.371 ⏎ r19c7|ib|2.449 ⏎ r19c8|in|48.371 ⏎ r15|#|5 ⏎ r17|#|6 ⏎ r19|*|48371| ⏎ r19|#|4 ⏎ 
 r20c1|gs| ⏎ 
+r20c2|su| ⏎ r20c3||5 ⏎ r20c6|ti|50.746 ⏎ r20c7|ib|5.609 ⏎ r20c8|in|50.746 ⏎ r15|#|6 ⏎ r17|#|7 ⏎ r20|*|50746| ⏎ r20|#|5 ⏎ 
+r20c1|gf| ⏎ r15c1|gl| ⏎ r15c2|sd| ⏎ r15c3||6 ⏎ r15c6|ti|52.391 ⏎ r15c7|ib|5.840 ⏎ r15c8|in|52.391 ⏎ r15|*|52391| ⏎ 
+r21c1|gs| ⏎ 
+r21c2|su| ⏎ r21c3||7 ⏎ r21c6|ti|53.719 ⏎ r21c7|ib|8.254 ⏎ r21c8|in|53.719 ⏎ r17|#|8 ⏎ r21|*|53719| ⏎ r21|#|7 ⏎ 
+r16c2|sr| ⏎ 
+r18c2|sr| ⏎ 
+r19c2|sr| ⏎ 
+r20c2|sr| ⏎ 
+r15c2|sr| ⏎ 
+r21c2|sr| ⏎ 
+dyn1|text|Vuelta 2/15 ⏎ 
+r16c1|gf| ⏎ r16c2|su| ⏎ r16c3||1 ⏎ r16c6|tb|44.629 ⏎ r16c7|in|Vuelta 2 ⏎ r16c8|tb|44.629 ⏎ r14c1|gl| ⏎ r14c2|sd| ⏎ r14c3||2 ⏎ r14c7|ib| ⏎ r18c1|gs| ⏎ r18c2|in| ⏎ r18c7|ib|0.789 ⏎ r19c2|in| ⏎ r19c7|ib|2.156 ⏎ r20c2|in| ⏎ r20c7|ib|5.316 ⏎ r15c2|in| ⏎ r15c7|ib|5.547 ⏎ r21c2|in| ⏎ r21c7|ib|7.961 ⏎ r14|#|2 ⏎ r16|*|44629| ⏎ r16|#|1 ⏎ msg||Mejor vuelta : HUGO GARCÍA - 44.629 (56.47 Km/h) ⏎ r14c6|ti|45.125 ⏎ r14c7|ib|0.203 ⏎ r14c8|in|45.125 ⏎ r14|*|45125| ⏎ 
+r16c6|ti|44.629 ⏎ 
+r16c8|in|44.629 ⏎ r14c1|gm| ⏎ r18c1|gl| ⏎ r18c2|sr| ⏎ r18c6|tb|44.351 ⏎ r18c7|ib|0.511 ⏎ r18c8|tb|44.351 ⏎ r18|*|44351| ⏎ msg||Mejor vuelta : CARLOS NÚÑEZ RAMOS - 44.351 (56.82 Km/h) ⏎ 
+r18c6|ti|44.351 ⏎ 
+r18c8|in|44.351 ⏎ r19c2|sr| ⏎ r19c6|tb|44.117 ⏎ r19c7|ib|1.644 ⏎ r19c8|tb|44.117 ⏎ r19|*|44117| ⏎ msg||Mejor vuelta : ANDRES GOMEZ - 44.117 (57.12 Km/h) ⏎ 
+r15c1|gf| ⏎ r15c2|su| ⏎ r15c3||5 ⏎ r15c6|ti|44.613 ⏎ r15c7|ib|5.531 ⏎ r15c8|in|44.613 ⏎ r20c1|gl| ⏎ r20c2|sd| ⏎ r20c3||6 ⏎ r15|*|44613| ⏎ r15|#|5 ⏎ r20|#|6 ⏎ 
+r20c6|ti|44.895 ⏎ r20c7|ib|5.582 ⏎ r20c8|in|44.895 ⏎ r20|*|44895| ⏎ 
+r21c2|sr| ⏎ r21c6|ti|44.832 ⏎ r21c7|ib|8.164 ⏎ r21c8|in|44.832 ⏎ r21|*|44832| ⏎ 
+r16c2|sr| ⏎ r14c2|sr| ⏎ 
+r15c2|sr| ⏎ r20c2|sr| ⏎ 
+dyn1|text|Vuelta 3/15 ⏎ r16c6|tb|43.742 ⏎ r16c7|in|Vuelta 3 ⏎ r16c8|tb|43.742 ⏎ r14c2|in| ⏎ r18c2|in| ⏎ r19c2|in| ⏎ r19c6|ti|44.117 ⏎ r19c8|in|44.117 ⏎ r15c2|in| ⏎ r20c2|in| ⏎ r21c2|in| ⏎ r16|*|43742| ⏎ msg||Mejor vuelta : HUGO GARCÍA - 43.742 (57.61 Km/h) ⏎ r16c6|ti|43.742 ⏎ r16c8|in|43.742 ⏎ r14c2|sr| ⏎ r14c6|tb|43.726 ⏎ r14c7|ib|0.187 ⏎ r14c8|tb|43.726 ⏎ r14|*|43726| ⏎ msg||Mejor vuelta : ADRIÁN SÁNCHEZ  - 43.726 (57.63 Km/h) ⏎ 
+r14c6|ti|43.726 ⏎ 
+r14c8|in|43.726 ⏎ r18c2|sr| ⏎ r18c6|tb|43.676 ⏎ r18c7|ib|0.445 ⏎ r18c8|tb|43.676 ⏎ r18|*|43676| ⏎ msg||Mejor vuelta : CARLOS NÚÑEZ RAMOS - 43.676 (57.70 Km/h) ⏎ 
+r19c2|sr| ⏎ 
+r19c6|ti|43.922 ⏎ r19c7|ib|1.824 ⏎ r19c8|in|43.922 ⏎ r19|*|43922| ⏎ 
+r15c2|sr| ⏎ r15c6|ti|44.555 ⏎ r15c7|ib|6.344 ⏎ r15c8|in|44.555 ⏎ r15|*|44555| ⏎ 
+r15c1|gs| ⏎ 
+r20c1|gs| ⏎ r20c2|sr| ⏎ r20c6|tn|45.547 ⏎ r20c7|ib|7.387 ⏎ r20|*|44895| ⏎ 
+r21c2|sr| ⏎ r21c6|ti|44.445 ⏎ r21c7|ib|8.867 ⏎ r21c8|in|44.445 ⏎ r21|*|44445| ⏎ 

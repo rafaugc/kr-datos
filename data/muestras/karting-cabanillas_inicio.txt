@@ -144,3 +144,58 @@ r49c2|in| ⏎
 r33c2|in| ⏎ 
 r28c2|in| ⏎ 
 r32c2|sr| ⏎ r32c6|ti|51.683 ⏎ r32c7|ib|51.683 ⏎ r32c8|in|3.298 ⏎ r32c9|in|10 ⏎ r32|*|51683| ⏎ 
+dyn1|countdown|104932 ⏎ 
+r31c2|sr| ⏎ r31c6|ti|54.921 ⏎ r31c7|ib|54.921 ⏎ r31c8|in|6.536 ⏎ r31c9|in|9 ⏎ r31|*|54921| ⏎ 
+r32c2|in| ⏎ 
+r45c2|sr| ⏎ r45c6|tn|48.387 ⏎ r45c9|in|8 ⏎ r45|*|48387| ⏎ 
+r31c2|in| ⏎ 
+r34c2|sr| ⏎ 
+r34c6|tn|53.048 ⏎ r34c9|in|10 ⏎ r34|*|52695| ⏎ 
+r30c2|sr| ⏎ r30c6|tn|52.621 ⏎ r30c9|in|10 ⏎ r30|*|52031| ⏎ 
+r45c2|in| ⏎ 
+r29c2|sr| ⏎ r29c6|tn|53.025 ⏎ r29c9|in|10 ⏎ r29|*|52644| ⏎ 
+r34c2|in| ⏎ 
+r30c2|in| ⏎ 
+r49c1|gf| ⏎ 
+r49c2|su| ⏎ r49c3||1 ⏎ r49c6|tb|48.280 ⏎ r49c7|ib|48.280 ⏎ r49c8|in| ⏎ r49c9|in|3 ⏎ r45c1|gl| ⏎ r45c3||2 ⏎ r45c8|in|0.105 ⏎ r28c3||3 ⏎ r28c8|in|1.183 ⏎ r32c8|in|3.403 ⏎ r30c8|in|3.751 ⏎ r29c8|in|4.364 ⏎ r34c8|in|4.415 ⏎ r33c8|in|5.186 ⏎ r31c8|in|6.641 ⏎ r45|#|2 ⏎ r28|#|3 ⏎ r49|*|48280| ⏎ r49|#|1 ⏎ 
+r29c2|in| ⏎ 
+r33c2|sr| ⏎ 
+r33c6|tn|53.603 ⏎ r33c9|in|10 ⏎ r33|*|53535| ⏎ 
+r28c2|sr| ⏎ r28c6|tn|49.473 ⏎ r28c9|in|11 ⏎ r28|*|49463| ⏎ 
+dyn1|countdown|74896 ⏎ 
+r49c2|in| ⏎ 
+r33c2|in| ⏎ 
+r28c2|in| ⏎ 
+r32c1|gs| ⏎ 
+r32c2|sr| ⏎ r32c6|ti|51.111 ⏎ r32c7|ib|51.111 ⏎ r32c8|in|2.831 ⏎ r32c9|in|11 ⏎ r30c1|gs| ⏎ r32|*|51111| ⏎ 
+r32c2|in| ⏎ 
+r45c2|sr| ⏎ 
+r45c6|tn|49.826 ⏎ r45c9|in|9 ⏎ r45|*|48387| ⏎ 
+r31c2|sr| ⏎ 
+r31c6|tn|55.032 ⏎ r31c9|in|10 ⏎ r31|*|54921| ⏎ 
+dyn1|countdown|44836 ⏎ 
+r45c2|in| ⏎ 
+r31c2|in| ⏎ 
+r34c2|sr| ⏎ 
+r34c6|tn|54.793 ⏎ r34c9|in|11 ⏎ r34|*|52872| ⏎ r30c2|sr| ⏎ 
+r30c6|tn|54.412 ⏎ r30c9|in|11 ⏎ r30|*|52328| ⏎ 
+r49c2|sr| ⏎ 
+r49c6|tb|48.196 ⏎ r49c7|ib|48.196 ⏎ r49c9|in|4 ⏎ r45c8|in|0.189 ⏎ r28c8|in|1.267 ⏎ r32c8|in|2.915 ⏎ r30c8|in|3.835 ⏎ r29c8|in|4.448 ⏎ r34c8|in|4.499 ⏎ r33c8|in|5.270 ⏎ r31c8|in|6.725 ⏎ r49|*|48196| ⏎ 
+r29c2|sr| ⏎ r29c6|tn|53.625 ⏎ r29c9|in|11 ⏎ r29|*|52836| ⏎ 
+r34c2|in| ⏎ 
+r30c2|in| ⏎ 
+r28c2|sr| ⏎ r28c6|tn|49.641 ⏎ r28c9|in|12 ⏎ r28|*|49468| ⏎ 
+r49c2|in| ⏎ 
+r29c2|in| ⏎ 
+r33c2|sr| ⏎ r33c6|ti|53.465 ⏎ r33c7|ib|53.465 ⏎ r33c8|in|5.269 ⏎ r33c9|in|11 ⏎ r33|*|53465| ⏎ 
+r28c2|in| ⏎ 
+dyn1|countdown|14789 ⏎ 
+r33c2|in| ⏎ 
+r32c2|sr| ⏎ r32c6|tn|51.156 ⏎ r32c9|in|12 ⏎ r32|*|51111| ⏎ 
+r45c2|sr| ⏎ 
+r45c6|ti|48.234 ⏎ r45c7|ib|48.234 ⏎ r45c8|in|0.038 ⏎ r45c9|in|10 ⏎ r45|*|48234| ⏎ 
+r32c2|in| ⏎ 
+light|lf| ⏎ com||<p><b>17:43</b><span data-flag="chequered"></span>Llegada</p><p><b>17:32</b><span data-flag="green"></span>Start</p> ⏎ 
+dyn1|text| ⏎ 
+r33c1|gf| ⏎ r31c1|gl| ⏎ r31c2|sf| ⏎ r31c6|ti|53.766 ⏎ r31c7|ib|53.766 ⏎ r31c8|in|5.570 ⏎ r31c9|in|11 ⏎ r31|*|| ⏎ 
+r45c2|in| ⏎ 

@@ -1731,3 +1731,11 @@ r35c1|gm| ⏎
 r35c6|ti|52.281 ⏎ r35c8|in|52.281 ⏎ r50c1|gm| ⏎ r50c2|sr| ⏎ r50c6|tb|51.324 ⏎ r50c7|ib|1.145 ⏎ r50c8|tb|51.324 ⏎ r50|*|51324| ⏎ msg||Mejor vuelta : LUCAS PEREZ - 51.324 (49.10 Km/h) ⏎ 
 r50c1|gl| ⏎ r2c1|gs| ⏎ r2c2|sr| ⏎ r2c6|ti|51.754 ⏎ r2c7|ib|2.207 ⏎ r2c8|in|51.754 ⏎ r2|*|51754| ⏎ 
 r50c6|ti|51.324 ⏎ r50c8|in|51.324 ⏎ r2c1|gf| ⏎ r4c1|gl| ⏎ r4c2|sr| ⏎ r4c6|tb|51.265 ⏎ r4c7|ib|2.965 ⏎ r4c8|tb|51.265 ⏎ r4|*|51265| ⏎ msg||Mejor vuelta : MARCO FERREIRA - 51.265 (49.16 Km/h) ⏎ 
+r3c2|sr| ⏎ r3c6|ti|51.540 ⏎ r3c7|ib|27.075 ⏎ r3c8|in|51.540 ⏎ r3|*|51540| ⏎ 
+dyn1|text|Vuelta 4/10 ⏎ 
+r1c6|ti|52.243 ⏎ r1c7|in|Vuelta 4 ⏎ r1c8|in|52.243 ⏎ r35c2|in| ⏎ r50c2|in| ⏎ r2c2|in| ⏎ r4c2|in| ⏎ r3c2|in| ⏎ r1|*|52243| ⏎ 
+r35c2|sr| ⏎ r35c6|tn|52.575 ⏎ r35c7|ib|0.496 ⏎ r35|*|52281| ⏎ 
+r50c2|sr| ⏎ r50c6|tn|51.715 ⏎ r50c7|ib|0.617 ⏎ r50|*|51324| ⏎ 
+r2c2|sr| ⏎ r2c6|tn|51.774 ⏎ r2c7|ib|1.738 ⏎ r2|*|51754| ⏎ 
+r4c2|sr| ⏎ r4c6|tb|51.242 ⏎ r4c7|ib|1.964 ⏎ r4c8|tb|51.242 ⏎ r4|*|51242| ⏎ msg||Mejor vuelta : MARCO FERREIRA - 51.242 (49.18 Km/h) ⏎ 
+r4c6|ti|51.242 ⏎ 

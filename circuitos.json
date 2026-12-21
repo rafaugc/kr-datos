@@ -9,6 +9,16 @@
   "lon": -4.1938
  },
  {
+  "slug": "ariza-racing-circuit-inverso",
+  "nombre": "Ariza Racing Circuit inverso",
+  "tz": "Europe/Madrid",
+  "grabar": false,
+  "url": "https://www.apex-timing.com/live-timing/ariza-racing-circuit/index.html",
+  "lat": 40.0661,
+  "lon": -4.1938,
+  "inverso_de": "ariza-racing-circuit"
+ },
+ {
   "slug": "circuito-dr7",
   "nombre": "DR7",
   "tz": "Europe/Madrid",
@@ -34,6 +44,16 @@
   "url": "https://www.apex-timing.com/live-timing/henakart/index.html",
   "lat": 40.4288,
   "lon": -3.4437
+ },
+ {
+  "slug": "henakart-inverso",
+  "nombre": "Henakart inverso",
+  "tz": "Europe/Madrid",
+  "grabar": false,
+  "url": "https://www.apex-timing.com/live-timing/henakart/index.html",
+  "lat": 40.4288,
+  "lon": -3.4437,
+  "inverso_de": "henakart"
  },
  {
   "slug": "karting-cabanillas",

@@ -11,11 +11,38 @@ Ejemplos:
 """
 from __future__ import annotations
 
+import json
 import re
 import time
 from datetime import datetime
+from pathlib import Path
 from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
+
+# sesiones en sentido inverso: si el circuito tiene su circuito «inverso» aparte en circuitos.json (campo «inverso_de»),
+# las tandas cuyo nombre lo dice (INVERSO, INV., INVERTIDO…) se guardan allí. El id no cambia (la foto de Apex lo usa).
+INV_RE = re.compile(r'\binv(?:\.|ers[oa]s?|ertid[oa]s?)?(?!\w)', re.I)
+_CIRC = {'mt': None, 'inv': {}}
+
+
+def inversos() -> dict:
+    p = Path(__file__).resolve().parent.parent / 'circuitos.json'
+    try:
+        mt = p.stat().st_mtime
+        if mt != _CIRC['mt']:
+            _CIRC['inv'] = {c['inverso_de']: c for c in json.loads(p.read_text()) if c.get('inverso_de')}
+            _CIRC['mt'] = mt
+    except Exception:
+        pass
+    return _CIRC['inv']
+
+
+def sentido(s: dict) -> dict:
+    inv = inversos().get(s.get('slug'))
+    if inv and INV_RE.search(f"{s.get('title') or ''} {s.get('group') or ''}"):
+        s['slug'], s['circuit'] = inv['slug'], inv['nombre']
+    return s
+
 
 TIME_RE = re.compile(r'^(?:(\d{1,2}):)?(\d{1,2}\.\d{1,3})$')
 CELL_RE = re.compile(r'^r(\d+)c(\d+)$')
@@ -231,14 +258,14 @@ class ApexState:
         for m in re.finditer(r'<p><b>([^<]*)</b>(.*?)</p>', self.comments or ''):
             txt = re.sub(r'<[^>]+>', ' ', m.group(2))
             coms.append({'hora': m.group(1), 'texto': re.sub(r'\s+', ' ', txt).strip()})
-        return {
+        return sentido({
             'columnas': [{'tipo': t, 'titulo': self.col_title.get(i, t)} for i, t in cols],
             'clasificacion': clas, 'comentarios': coms, 'pista': self.track,
             'id': f"{dt:%Y-%m-%d}_{dt:%H%M}_{self.slug}",
             'circuit': self.name, 'slug': self.slug, 'date': f"{dt:%Y-%m-%d}", 'time': f"{dt:%H:%M}",
             'group': t2 or '', 'type': stype, 'title': title, 'source': 'grabador',
             'partial': partial, 'stints': stints,
-        }
+        })
 
     # ---------- entrada ----------
     def feed(self, message: str, ts: float | None = None):

@@ -2,7 +2,7 @@ name: datos-ign
 on:
   push:
     branches: [ign-datos]
-    paths: ['.github/workflows/ign.yml', 'ign/pedir.txt']
+    paths: ['.github/workflows/ign.yml', 'ign/pedir.txt', 'ign/escena.py']
 permissions:
   contents: write
 jobs:
@@ -11,25 +11,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { ref: ign-datos }
-      - run: pip install pyproj
-      - name: Bajar datos abiertos alrededor del circuito
+      - run: pip install pyproj pillow
+      - name: Relieve (IGN) y edificios (Catastro) de cada circuito de ign/pedir.txt
         run: |
-          set +e
-          LAT=40.4278353; LON=-3.4440086; D=ign/henakart; mkdir -p $D
-          read X0 Y0 X1 Y1 < <(python3 -c "
-          from pyproj import Transformer as T
-          t=T.from_crs(4326,25830,always_xy=True); x,y=t.transform($LON,$LAT); print(int(x-300),int(y-300),int(x+300),int(y+300))")
-          echo "$X0 $Y0 $X1 $Y1" > $D/bbox25830.txt
-          g() { curl -sS -L -m 120 -A 'Mozilla/5.0' -o "$D/$1" -w "$1 %{http_code} %{size_download} %{content_type}\n" "$2" >> $D/log.txt 2>&1; }
-          read A0 B0 A1 B1 < <(python3 -c "
+          while read -r TID LAT LON; do
+            [ -z "$TID" ] && continue; case "$TID" in \#*) continue;; esac
+            D=$(mktemp -d)
+            read X0 Y0 X1 Y1 < <(python3 -c "
           from pyproj import Transformer as T
           t=T.from_crs(4326,25830,always_xy=True); x,y=t.transform($LON,$LAT); print(int(x-600),int(y-600),int(x+600),int(y+600))")
-          g mdt5.tif "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&CoverageId=Elevacion25830_5&FORMAT=image/tiff&SUBSET=x($A0,$A1)&SUBSET=y($B0,$B1)"
-          g cap_wcs_mds2.xml "https://servicios.idee.es/wcs-inspire/mds?service=WCS&request=GetCapabilities&version=2.0.1"
-          g cap_wcs_mds3.xml "https://servicios.idee.es/wcs-inspire/mdsn?service=WCS&request=GetCapabilities&version=2.0.1"
-          g cnig_lidar.html "https://centrodedescargas.cnig.es/CentroDescargas/buscar.do?filtro.codFamilia=LIDAR&filtro.x=$LON&filtro.y=$LAT"
-          ls -la $D; cat $D/log.txt
+            echo "$X0 $Y0 $X1 $Y1" > $D/bbox_mdt.txt
+            curl -sSf -L -m 180 --retry 3 -A 'Mozilla/5.0' -o $D/mdt5.tif "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&CoverageId=Elevacion25830_5&FORMAT=image/tiff&SUBSET=x($X0,$X1)&SUBSET=y($Y0,$Y1)" || { echo "$TID: sin MDT"; continue; }
+            curl -sSf -L -m 180 --retry 3 -A 'Mozilla/5.0' -o $D/cat_bp.gml "https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx?service=wfs&version=2.0.0&request=GetFeature&typeNames=BU:BuildingPart&srsName=EPSG::25830&bbox=$X0,$Y0,$X1,$Y1" || echo '<x/>' > $D/cat_bp.gml
+            python3 ign/escena.py "$TID" "$LAT" "$LON" $D "ign/$TID.json"
+          done < ign/pedir.txt
       - name: Guardar
         run: |
           git config user.name "kr-bot"; git config user.email "kr-bot@users.noreply.github.com"
-          git add ign; git commit -m "Datos IGN y Catastro de prueba (Henakart)" || true; git push
+          git add ign; git commit -m "Escena IGN y Catastro" || true; git push

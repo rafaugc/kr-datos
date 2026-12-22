@@ -1,0 +1,7 @@
+cap_wcs_mdt.xml 200 12162 text/xml
+curl: (56) Recv failure: Connection reset by peer
+cap_wcs_mds.xml 000 0 
+cap_wms_lidar.xml 200 11926 text/xml
+cat_bu.gml 200 117288 application/x-unknown; charset=utf-8
+cat_bp.gml 200 289334 application/x-unknown; charset=utf-8
+cat_bu_stored.gml 200 298 text/xml; charset=utf-8

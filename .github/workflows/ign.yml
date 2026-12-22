@@ -1,0 +1,34 @@
+name: datos-ign
+on:
+  push:
+    branches: [ign-datos]
+    paths: ['.github/workflows/ign.yml', 'ign/pedir.txt']
+permissions:
+  contents: write
+jobs:
+  bajar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: ign-datos }
+      - run: pip install pyproj
+      - name: Bajar datos abiertos alrededor del circuito
+        run: |
+          set +e
+          LAT=40.4278353; LON=-3.4440086; D=ign/henakart; mkdir -p $D
+          read X0 Y0 X1 Y1 < <(python3 -c "
+          from pyproj import Transformer as T
+          t=T.from_crs(4326,25830,always_xy=True); x,y=t.transform($LON,$LAT); print(int(x-300),int(y-300),int(x+300),int(y+300))")
+          echo "$X0 $Y0 $X1 $Y1" > $D/bbox25830.txt
+          g() { curl -sS -L -m 120 -A 'Mozilla/5.0' -o "$D/$1" -w "$1 %{http_code} %{size_download} %{content_type}\n" "$2" >> $D/log.txt 2>&1; }
+          g cap_wcs_mdt.xml "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&REQUEST=GetCapabilities"
+          g cap_wcs_mds.xml "https://servicios.idee.es/wcs-inspire/mds?SERVICE=WCS&REQUEST=GetCapabilities"
+          g cap_wms_lidar.xml "https://wms-mapa-lidar.idee.es/lidar?SERVICE=WMS&REQUEST=GetCapabilities"
+          g cat_bu.gml "https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx?service=wfs&version=2.0.0&request=GetFeature&typeNames=BU:Building&srsName=EPSG::25830&bbox=$X0,$Y0,$X1,$Y1"
+          g cat_bp.gml "https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx?service=wfs&version=2.0.0&request=GetFeature&typeNames=BU:BuildingPart&srsName=EPSG::25830&bbox=$X0,$Y0,$X1,$Y1"
+          g cat_bu_stored.gml "https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx?service=wfs&version=2&request=getfeature&STOREDQUERIE_ID=GetBuildingByBBOX&srsname=EPSG::25830&bbox=$X0,$Y0,$X1,$Y1"
+          ls -la $D; cat $D/log.txt
+      - name: Guardar
+        run: |
+          git config user.name "kr-bot"; git config user.email "kr-bot@users.noreply.github.com"
+          git add ign; git commit -m "Datos IGN y Catastro de prueba (Henakart)" || true; git push

@@ -38,5 +38,5 @@ for part in re.findall(r'<bu-ext2d:BuildingPart.*?</bu-ext2d:BuildingPart>', s, 
     if f == 0 and area > 400: continue   # sin plantas y grande: pistas, patios o cubiertas abiertas, no se levantan
     h = 2.6 if f == 0 else 1.0 + 3.0 * f
     B.append([[[round(p[0] * 10), round(p[1] * 10)] for p in pts], round(h * 10)])
-json.dump({'kind': 'escena', 'id': tid, 'at': int(time.time() * 1000), 'src': 'IGN MDT05 · Catastro INSPIRE', 'dem': {'r': R, 's': step, 'n': n, 'z': z}, 'b': B}, open(out, 'w'), separators=(',', ':'))
+json.dump({'kind': 'escena', 'id': tid, 'lat0': lat0, 'lon0': lon0, 'at': int(time.time() * 1000), 'src': 'IGN MDT05 · Catastro INSPIRE', 'dem': {'r': R, 's': step, 'n': n, 'z': z}, 'b': B}, open(out, 'w'), separators=(',', ':'))
 print(tid, 'rejilla', n, 'x', n, 'edificios', len(B))

@@ -29,6 +29,12 @@ jobs:
             ls -la $D; grep -c '<bu-ext2d:BuildingPart ' $D/cat_bp.gml || head -c 600 $D/cat_bp.gml
             python3 ign/escena.py "$TID" "$LAT" "$LON" $D "ign/$TID.json"
           done < ign/pedir.txt
+          python3 -c "
+          import json,glob
+          out=[]
+          for f in sorted(glob.glob('ign/t*.json')):
+              d=json.load(open(f)); out.append({'id':d['id'],'lat0':d.get('lat0'),'lon0':d.get('lon0'),'b':len(d.get('b',[]))})
+          json.dump(out,open('ign/indice.json','w'))"
       - name: Guardar
         run: |
           git config user.name "kr-bot"; git config user.email "kr-bot@users.noreply.github.com"

@@ -53,3 +53,6 @@ init|n| ⏎ best|hide| ⏎ effects||Efeitos do display ⏎ comments||Comentário
  ⏎ 
  ⏎ 
  ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 

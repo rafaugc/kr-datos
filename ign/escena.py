@@ -24,8 +24,11 @@ for j in range(n):
         i0, j0 = max(0, min(W - 2, int(fi))), max(0, min(H - 2, int(fj))); a, b = fi - i0, fj - j0
         v = (px[i0, j0] * (1 - a) + px[i0 + 1, j0] * a) * (1 - b) + (px[i0, j0 + 1] * (1 - a) + px[i0 + 1, j0 + 1] * a) * b
         z.append(round(v * 10))
-s = open(din + '/cat_bp.gml', encoding='latin-1').read(); B = []
+s = open(din + '/cat_bp.gml', encoding='latin-1').read(); B = []; seen = set()
 for part in re.findall(r'<bu-ext2d:BuildingPart.*?</bu-ext2d:BuildingPart>', s, re.S):
+    gid = re.search(r'gml:id="([^"]+)"', part)
+    if gid and gid.group(1) in seen: continue
+    if gid: seen.add(gid.group(1))
     pl = re.search(r'<gml:posList[^>]*>([^<]+)', part); fl = re.search(r'numberOfFloorsAboveGround>(\d+)', part)
     if not pl: continue
     v = list(map(float, pl.group(1).split())); pts = [loc(v[k], v[k + 1]) for k in range(0, len(v) - 1, 2)]

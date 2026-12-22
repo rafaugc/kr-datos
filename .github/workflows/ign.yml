@@ -22,7 +22,11 @@ jobs:
           t=T.from_crs(4326,25830,always_xy=True); x,y=t.transform($LON,$LAT); print(int(x-600),int(y-600),int(x+600),int(y+600))")
             echo "$X0 $Y0 $X1 $Y1" > $D/bbox_mdt.txt
             curl -sSf -L -m 180 --retry 3 -A 'Mozilla/5.0' -o $D/mdt5.tif "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&CoverageId=Elevacion25830_5&FORMAT=image/tiff&SUBSET=x($X0,$X1)&SUBSET=y($Y0,$Y1)" || { echo "$TID: sin MDT"; continue; }
-            curl -sSf -L -m 180 --retry 3 -A 'Mozilla/5.0' -o $D/cat_bp.gml "https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx?service=wfs&version=2.0.0&request=GetFeature&typeNames=BU:BuildingPart&srsName=EPSG::25830&bbox=$X0,$Y0,$X1,$Y1" || echo '<x/>' > $D/cat_bp.gml
+            : > $D/cat_bp.gml
+            for XA in $X0 $((X0+600)); do for YA in $Y0 $((Y0+600)); do
+              curl -sS -L -m 180 --retry 3 -A 'Mozilla/5.0' "https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx?service=wfs&version=2.0.0&request=GetFeature&typeNames=BU:BuildingPart&srsName=EPSG::25830&bbox=$XA,$YA,$((XA+600)),$((YA+600))" >> $D/cat_bp.gml || true
+            done; done
+            ls -la $D; grep -c '<bu-ext2d:BuildingPart ' $D/cat_bp.gml || head -c 600 $D/cat_bp.gml
             python3 ign/escena.py "$TID" "$LAT" "$LON" $D "ign/$TID.json"
           done < ign/pedir.txt
       - name: Guardar

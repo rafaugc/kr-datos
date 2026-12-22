@@ -24,7 +24,7 @@ jobs:
             curl -sSf -L -m 180 --retry 3 -A 'Mozilla/5.0' -o $D/mdt5.tif "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&CoverageId=Elevacion25830_5&FORMAT=image/tiff&SUBSET=x($X0,$X1)&SUBSET=y($Y0,$Y1)" || { echo "$TID: sin MDT"; continue; }
             : > $D/cat_bp.gml
             for XA in $X0 $((X0+600)); do for YA in $Y0 $((Y0+600)); do
-              curl -sS -L -m 180 --retry 3 -A 'Mozilla/5.0' "https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx?service=wfs&version=2.0.0&request=GetFeature&typeNames=BU:BuildingPart&srsName=EPSG::25830&bbox=$XA,$YA,$((XA+600)),$((YA+600))" >> $D/cat_bp.gml || true
+              curl -sS -L -m 180 --retry 3 -A 'Mozilla/5.0' -w '%{http_code} %{size_download}\n' -o $D/c_${XA}_${YA}.gml "https://ovc.catastro.meh.es/INSPIRE/wfsBU.aspx?service=wfs&version=2.0.0&request=GetFeature&typeNames=BU:BuildingPart&srsName=EPSG::25830&bbox=$XA,$YA,$((XA+600)),$((YA+600))" < /dev/null || true; cat $D/c_${XA}_${YA}.gml >> $D/cat_bp.gml; head -c 300 $D/c_${XA}_${YA}.gml; echo
             done; done
             ls -la $D; grep -c '<bu-ext2d:BuildingPart ' $D/cat_bp.gml || head -c 600 $D/cat_bp.gml
             python3 ign/escena.py "$TID" "$LAT" "$LON" $D "ign/$TID.json"

@@ -90,6 +90,24 @@ def _tipo(titles) -> str:
     return 'Cronos' if re.search(r'CRONO|QUALI|CLASIF|ENTREN|PRACT|LIBRE|ESSAI|CHRONO|PREVIA|POLE|TIME ?ATTACK|(?<![A-Z0-9])Q ?\d(?![A-Z0-9])', up) else 'Carrera'
 
 
+def _norm(s: str) -> str:
+    import unicodedata
+    s = unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode()
+    return re.sub(r'\s+', ' ', s).strip().upper()
+
+
+def _mismo_piloto(nombre: str, conocidos: list[str]) -> str:
+    """Nombre del histórico -> el mismo piloto tal y como sale en el directo (si se parecen), o el del histórico."""
+    n = _norm(nombre)
+    if not n:
+        return ''
+    for c in set(conocidos):
+        cn = _norm(c)
+        if cn and (cn == n or cn.startswith(n) or n.startswith(cn)):
+            return c
+    return n
+
+
 class _GridParser(HTMLParser):
     """Lee la tabla HTML de Apex: filas <tr data-id="r..."> con celdas <td data-type="...">."""
 
@@ -145,6 +163,7 @@ class ApexState:
     # ---------- sesiones ----------
     def _new_session(self):
         self.laps: list[dict] = []
+        self.hist: dict[str, dict] = {}  # histórico de Apex de esta sesión, por fila (lo rellena el grabador)
         self.last_lap: dict[str, tuple] = {}
         self.session_title = (self.title1, self.title2)
 
@@ -195,7 +214,11 @@ class ApexState:
     def _build(self, partial):
         by_row: dict[str, list] = {}
         teamrace = any(l.get('team') for l in self.laps)
-        for l in self.laps:
+        try:
+            relleno = self._relleno(teamrace)
+        except Exception:  # el relleno nunca debe impedir guardar la sesión
+            relleno = []
+        for l in self.laps + relleno:
             # en carreras por equipos, cada piloto con su kart es una tanda distinta
             key = (l['row'], l['driver']) if teamrace else l['row']
             by_row.setdefault(key, []).append(l)
@@ -232,6 +255,7 @@ class ApexState:
             # (se mira solo en las 3 primeras: en las cronos hay pausas en boxes que Apex cuenta como vueltas)
             difs = [int(l['n']) - i for i, l in enumerate(ls[:3]) if str(l.get('n', '')).isdigit()]
             v0 = max(1, min(difs)) if difs else None
+            rell = sum(1 for l in ls if l.get('rell'))
             stints.append({
                 'v0': v0, 'kart': kart_n, 'driver': driver.strip().upper(), 'cls': '',
                 'team': (max(set(teams), key=teams.count) if teams else ''),
@@ -242,6 +266,7 @@ class ApexState:
                 'lider': [l.get('lider', '') for l in ls],
                 'pitsv': [l.get('pits', '') for l in ls],
                 'ts': [round(l['ts'], 1) for l in ls],
+                **({'rell': rell} if rell else {}),
             })
         stints.sort(key=lambda s: (s['pos'] is None, s['pos'] or 0))
         cols = [(i, t) for i, t in sorted(self.col_type.items()) if t and t not in ('sta', 'grp')]
@@ -265,7 +290,97 @@ class ApexState:
             'circuit': self.name, 'slug': self.slug, 'date': f"{dt:%Y-%m-%d}", 'time': f"{dt:%H:%M}",
             'group': t2 or '', 'type': stype, 'title': title, 'source': 'grabador',
             'partial': partial, 'stints': stints,
+            **({'rellenas': n_rell} if (n_rell := sum(st.get('rell', 0) for st in stints)) else {}),
         })
+
+    # ---------- relleno con el histórico de Apex ----------
+    def faltan(self, now: float | None = None) -> list[str]:
+        """Filas de la sesión en curso a las que les pueden faltar vueltas (el grabador se enganchó tarde,
+        se cortó la conexión, hubo relevo de grabador…). Se detecta de tres formas:
+          - Apex cuenta más vueltas (columna de vueltas) de las que se han visto,
+          - la mejor vuelta que marca Apex no está entre las vistas,
+          - si el circuito no manda la columna de vueltas, se repasan todas cada 5 min por si hay huecos a mitad."""
+        if not self.laps:
+            return []
+        now = now or time.time()
+        vistas: dict[str, int] = {}
+        tiempos: dict[str, list] = {}
+        for rid, h in self.hist.items():  # lo que ya trajo el histórico cuenta como visto
+            vistas[rid] = len(h.get('vueltas') or {})
+            tiempos[rid] = list((h.get('vueltas') or {}).values())
+        for l in self.laps:
+            tiempos.setdefault(l['row'], []).append(l['t'])
+            h = self.hist.get(l['row'])
+            if not h or l['ts'] > h.get('pedido', 0):
+                vistas[l['row']] = vistas.get(l['row'], 0) + 1
+        con_vueltas = 'tlp' in self.col_type.values()
+        en_sesion = {l['row'] for l in self.laps}
+        out = []
+        for rid, r in self.rows.items():
+            tlp = str(r.get('tlp', '')).strip()
+            if tlp.isdigit() and int(tlp) - vistas.get(rid, 0) >= 1 and (rid in en_sesion or int(tlp) >= 2):
+                out.append(rid)
+                continue
+            if rid not in en_sesion:
+                continue
+            best = parse_time(r.get('blp', ''))
+            if best and not any(abs(best - t) < 0.0015 for t in tiempos.get(rid, [])):
+                out.append(rid)
+            elif not con_vueltas and now - self.hist.get(rid, {}).get('pedido', 0) > 300:
+                out.append(rid)
+        return out
+
+    def _relleno(self, teamrace: bool) -> list[dict]:
+        """Vueltas del histórico que el grabador no vio. Solo se usan filas cuyo histórico coincide con lo grabado
+        (al menos la mitad de sus vueltas grabadas aparecen con el mismo tiempo), para no mezclar otra sesión.
+        La hora de cada vuelta rellenada se calcula sumando o restando tiempos de vuelta desde una vuelta grabada."""
+        from .historico import piloto_de
+        out = []
+        for rid, h in self.hist.items():
+            vs = h.get('vueltas') or {}
+            mine = sorted((l for l in self.laps if l['row'] == rid), key=lambda x: x['ts'])
+            if not vs or not mine:
+                continue
+            nums = sorted(vs)
+            matched: dict[int, dict] = {}
+            k = 0
+            for l in mine:
+                n_ap = int(l['n']) if str(l.get('n', '')).isdigit() else None
+                if n_ap in vs and n_ap not in matched and abs(vs[n_ap] - l['t']) < 0.0015:
+                    matched[n_ap] = l
+                    k = nums.index(n_ap) + 1
+                    continue
+                for j in range(k, len(nums)):
+                    if abs(vs[nums[j]] - l['t']) < 0.0015 and nums[j] not in matched:
+                        matched[nums[j]] = l
+                        k = j + 1
+                        break
+            comparables = [l for l in mine if l['ts'] <= h.get('pedido', float('inf')) + 2]  # las que pudo traer el histórico
+            if not matched or len(matched) < 0.5 * len(comparables):
+                continue
+            anchors = sorted(matched)
+            row = self.rows.get(rid, {})
+            drivers = [l['driver'] for l in mine if l['driver']]
+            drv_row = max(set(drivers), key=drivers.count) if drivers else ''
+            kart = row.get('no') or mine[-1]['kart'] or h.get('kart', '')
+            team = row.get('team') or next((l['team'] for l in mine if l.get('team')), '')
+            for n in nums:
+                if n in matched:
+                    continue
+                a = min(anchors, key=lambda x: abs(x - n))
+                if n < a:
+                    ts = matched[a]['ts'] - sum(vs.get(x, 0) for x in range(n + 1, a + 1))
+                else:
+                    ts = matched[a]['ts'] + sum(vs.get(x, 0) for x in range(a + 1, n + 1))
+                if any(abs(l['t'] - vs[n]) < 0.0015 and abs(l['ts'] - ts) < 1.5 * vs[n] for l in mine):
+                    continue  # ya la vio el grabador (numerada distinto): no duplicar
+                drv = drv_row
+                if teamrace and h.get('pilotos'):
+                    drv = _mismo_piloto(piloto_de(h, n), drivers) or drv_row
+                out.append({'row': rid, 't': vs[n], 'ts': ts, 'kart': kart, 'driver': drv, 'team': team,
+                            'gap': None, 'pos': '', 'lider': '', 'pits': '', 'n': str(n), 'rell': True})
+        return out
+
 
     # ---------- entrada ----------
     def feed(self, message: str, ts: float | None = None):

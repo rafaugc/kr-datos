@@ -1,0 +1,21 @@
+name: Probar histórico de Apex
+
+# Prueba manual: conecta un momento a cada circuito y pide a Apex el histórico de vueltas de 3 karts.
+on:
+  workflow_dispatch:
+    inputs:
+      solo:
+        description: 'Circuitos (nombres cortos separados por espacios; vacío = todos)'
+        default: ''
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m grabador.historico --probar ${{ github.event.inputs.solo }}

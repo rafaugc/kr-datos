@@ -26,6 +26,7 @@ import websockets
 
 from .apex import ApexState
 from . import ajustes
+from . import historico
 
 ROOT = Path(__file__).resolve().parent.parent
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
@@ -283,6 +284,45 @@ def save_sessions(state: ApexState, stats: dict):
             f"{sum(len(t['laps']) for t in s['stints'])} vueltas)")
 
 
+HIST_EVERY = 90  # como mucho una consulta al histórico de Apex cada 90 s por circuito
+
+
+async def revisar_historico(c: dict, state: ApexState, stats: dict):
+    """Si a algún kart de la sesión en curso le faltan vueltas, se las pide al histórico de Apex
+    (sirve cuando el grabador se engancha con la sesión empezada, se corta la conexión o hay relevo de grabador)."""
+    if stats.get('hist_ocupado') or time.time() - stats.get('hist_ts', 0) < HIST_EVERY:
+        return
+    filas = state.faltan()
+    if not filas:
+        return
+    stats['hist_ts'] = time.time()
+    stats['hist_ocupado'] = True
+    sesion = state.laps  # si cambia de sesión mientras se pide, lo recibido no vale
+    try:
+        port = c.get('hport') or (c['port'] - 3 if c.get('port') else None)
+        if not port:
+            return
+        nums = [int(r[1:]) for r in filas if r[1:].isdigit()]
+        h = await asyncio.to_thread(historico.historico, port, nums)
+        if state.laps is not sesion:
+            return
+        antes = sum(len(v.get('vueltas', {})) for v in state.hist.values())
+        pedido = stats['hist_ts']
+        for n, v in h.items():
+            if v.get('vueltas'):
+                v['pedido'] = pedido
+                state.hist[f'r{n}'] = v
+        nuevas = sum(len(v.get('vueltas', {})) for v in state.hist.values()) - antes
+        stats['hist_consultas'] = stats.get('hist_consultas', 0) + 1
+        if h:
+            stats['hist_ok'] = stats.get('hist_ok', 0) + 1
+        log(f"[{c['slug']}] histórico de Apex: {len(filas)} karts con huecos, {len(h)} respondidos ({nuevas:+d} vueltas)")
+    except Exception as e:
+        log(f"[{c['slug']}] histórico de Apex: error {e!r}")
+    finally:
+        stats['hist_ocupado'] = False
+
+
 async def record(c: dict, deadline: float, stats: dict, raw_dir: Path):
     slug = c['slug']
     url = c.get('ws') or f"wss://{c.get('host', 'live-data.apex-timing.com')}:{c['port']}/"
@@ -335,6 +375,8 @@ async def record(c: dict, deadline: float, stats: dict, raw_dir: Path):
                         state.tick(now)
                         save_sessions(state, stats)
                         stats['en_sesion'] = len(state.laps)
+                        if not stats.get('hist_ocupado') and time.time() - stats.get('hist_ts', 0) >= HIST_EVERY:
+                            asyncio.create_task(revisar_historico(c, state, stats))
                         save_live(state, stats)
                         if PUB:
                             await PUB.maybe()
@@ -430,6 +472,8 @@ async def main_async(minutes: float, only: list[str] | None):
         s.pop('live_ts', None)
         s.pop('muestra_grid', None)
         s.pop('muestra_n', None)
+        s.pop('hist_ts', None)
+        s.pop('hist_ocupado', None)
         s['ultima_ejecucion'] = fin
         s['sesiones_total'] = prev.get('sesiones_total', 0) + s['sesiones']
         if s['conectado']:

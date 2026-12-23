@@ -51,7 +51,7 @@ def pedir(port: int, filas: list[int], timeout=20) -> str:
 
 
 def _ms(s):
-    s = (s or '').strip().lstrip('r')
+    s = re.sub(r'^[a-zA-Z]+', '', (s or '').strip())  # Apex marca algunas: p = mejor personal, g = mejor de la sesión…
     return int(s) if s.lstrip('-').isdigit() else None
 
 
@@ -155,7 +155,6 @@ def probar(slugs):
             except Exception as e:
                 print(f'   puerto {cand}: error {e!r}'); continue
             h = leer(txt)
-            print('     BRUTO:', txt[:900].replace('\n', ' / '))
             nv = {f: len(v['vueltas']) for f, v in h.items()}
             print(f'   puerto {cand}: {len(txt)} bytes, vueltas por fila {nv}, vueltas en el directo {[tlp.get(f) for f in filas[:3]]}')
             if h:

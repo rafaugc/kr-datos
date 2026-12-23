@@ -743,3 +743,19 @@ r9c6|tn|1:29.326 ⏎ r9c7|ib|1:17.902 ⏎ r9c8|in|16.582 ⏎ r9c10|in|10 ⏎ r9|
 r22c2|si| ⏎ 
 r22|*in|0 ⏎ 
 r15c2|si| ⏎ r15|*in|0 ⏎ 
+r13c2|si| ⏎ 
+r13|*in|0 ⏎ 
+r11c2|si| ⏎ r11|*in|0 ⏎ 
+r20c2|si| ⏎ 
+r20|*in|0 ⏎ 
+r17c2|si| ⏎ r17|*in|0 ⏎ 
+r18c2|si| ⏎ r18|*in|0 ⏎ 
+r16c2|si| ⏎ r16|*in|0 ⏎ 
+r19c2|si| ⏎ r19|*in|0 ⏎ 
+r10c2|si| ⏎ 
+r10|*in|0 ⏎ 
+r21c2|si| ⏎ r21|*in|0 ⏎ 
+r12c2|si| ⏎ r12|*in|0 ⏎ 
+r14c2|si| ⏎ r14|*in|0 ⏎ 
+r9c2|si| ⏎ 
+r9|*in|0 ⏎ 

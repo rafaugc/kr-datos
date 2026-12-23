@@ -378,13 +378,6 @@ r4c2|sf| ⏎ r4c6|tn|51.830 ⏎ r4c9|in|23 ⏎ r4|*|| ⏎
  ⏎ 
  ⏎ 
  ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
 dyn1|text|00:11:00 ⏎ 
  ⏎ 
  ⏎ 
@@ -495,7 +488,6 @@ r10c2|in| ⏎
 dyn1|countdown|210209 ⏎ 
 r13c2|sr| ⏎ 
 r13c6|ti|49.368 ⏎ r13c7|ib|49.368 ⏎ r13c8|in|0.673 ⏎ r13c9|in|6 ⏎ r13|*|49368| ⏎ 
-r9c2|sr| ⏎ r9c6|ti|51.531 ⏎ r9c7|ib|51.531 ⏎ r9c8|in|2.836 ⏎ r9c9|in|8 ⏎ r9|*|51531| ⏎ 
 r12c2|in| ⏎ 
 r13c2|in| ⏎ 
 r8c2|sr| ⏎ r8c6|ti|55.289 ⏎ r8c7|ib|55.289 ⏎ r8c8|in|6.594 ⏎ r8c9|in|8 ⏎ r8|*|55289| ⏎ 
@@ -583,3 +575,10 @@ r11c2|sf| ⏎ r11c6|tn|1:12.050 ⏎ r11c9|in|8 ⏎ r11|*|| ⏎
  ⏎ 
 dyn1|countdown|600819 ⏎ 
 init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#FF8000 !important; color:#FFFFFF !important; ⏎ css|no2|border-bottom-color:#0080FF !important; color:#FFFFFF !important; ⏎ css|no3|border-bottom-color:#80FFFF !important; color:#000000 !important; ⏎ css|no4|border-bottom-color:#000000 !important; color:#FFFFFF !important; ⏎ css|no5|border-bottom-color:#8000FF !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1|| ⏎ title2||Sesión 37 ⏎ dyn1|countdown|596814 ⏎ light|lg| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Pista Principal (850m) ⏎ com||<p><b>18:02</b><span data-flag="green"></span>Start</p> ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="31" data-min="16">Piloto</td><td data-id="c6" data-type="llp" data-pr="2" data-width="22" data-min="7">Última vuelta</td><td data-id="c7" data-type="blp" data-pr="1" data-width="22" data-min="7">Mejor vuelta</td><td data-id="c8" data-type="gap" data-pr="4" data-width="15" data-min="7">Gap</td><td data-id="c9" data-type="tlp" data-pr="5" data-width="8" data-min="4">Vueltas</td></tr><tr data-id="r17" data-pos="1"><td data-id="r17c1" class="in"></td><td data-id="r17c2" class="sr"></td><td class="rk"><div><p data-id="r17c3" class=""></p></div></td><td class="no"><div data-id="r17c4" class="no1">6</div></td><td data-id="r17c5" class="dr">KART 6</td><td data-id="r17c6" class=""></td><td data-id="r17c7" class="ib"></td><td data-id="r17c8" class="in"></td><td data-id="r17c9" class="in"></td></tr></tbody> ⏎ msg|| ⏎ 
+r17c2|in| ⏎ 
+dyn1|countdown|566827 ⏎ 
+dyn1|countdown|536706 ⏎ 
+dyn1|countdown|506641 ⏎ 
+r17c1|gs| ⏎ 
+r17c2|su| ⏎ r17c3||1 ⏎ r17c6|tb|1:43.709 ⏎ r17c7|ib|1:43.709 ⏎ r17c9|in|1 ⏎ r17|*|103709| ⏎ 
+r17c2|in| ⏎ 

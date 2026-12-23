@@ -109,101 +109,6 @@
  ⏎ 
  ⏎ 
  ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
 dyn1|countdown|720514 ⏎ 
 init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#FF8000 !important; color:#FFFFFF !important; ⏎ css|no2|border-bottom-color:#0080FF !important; color:#FFFFFF !important; ⏎ css|no3|border-bottom-color:#80FFFF !important; color:#000000 !important; ⏎ css|no4|border-bottom-color:#000000 !important; color:#FFFFFF !important; ⏎ css|no5|border-bottom-color:#8000FF !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1|| ⏎ title2||Sesión 16 ⏎ dyn1|countdown|720185 ⏎ light|lg| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Pista Principal (850m) ⏎ com||<p><b>12:47</b><span data-flag="green"></span>Start</p> ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="31" data-min="16">Piloto</td><td data-id="c6" data-type="llp" data-pr="2" data-width="22" data-min="7">Última vuelta</td><td data-id="c7" data-type="blp" data-pr="1" data-width="22" data-min="7">Mejor vuelta</td><td data-id="c8" data-type="gap" data-pr="4" data-width="15" data-min="7">Gap</td><td data-id="c9" data-type="tlp" data-pr="5" data-width="8" data-min="4">Vueltas</td></tr><tr data-id="r1" data-pos="1"><td data-id="r1c1" class="in"></td><td data-id="r1c2" class="sr"></td><td class="rk"><div><p data-id="r1c3" class=""></p></div></td><td class="no"><div data-id="r1c4" class="no1">3</div></td><td data-id="r1c5" class="dr">KART 3</td><td data-id="r1c6" class=""></td><td data-id="r1c7" class="ib"></td><td data-id="r1c8" class="in"></td><td data-id="r1c9" class="in"></td></tr></tbody> ⏎ msg|| ⏎ 
 r1c2|in| ⏎ 
@@ -273,3 +178,20 @@ r3c2|in| ⏎
 r1c2|in| ⏎ 
 r2c2|in| ⏎ 
 dyn1|countdown|256072 ⏎ 
+r3c2|sr| ⏎ 
+r3c6|tn|51.845 ⏎ r3c9|in|9 ⏎ r3|*|51494| ⏎ 
+r1c2|sr| ⏎ r1c6|tn|50.569 ⏎ r1c9|in|9 ⏎ r1|*|50517| ⏎ 
+r2c2|sr| ⏎ 
+r2c6|tn|50.649 ⏎ r2c9|in|9 ⏎ r2|*|50586| ⏎ 
+r3c2|in| ⏎ 
+dyn1|countdown|225909 ⏎ 
+r1c2|in| ⏎ 
+r2c2|in| ⏎ 
+dyn1|countdown|195945 ⏎ 
+r3c2|sr| ⏎ r3c6|tn|51.456 ⏎ r3c9|in|10 ⏎ r3|*|51428| ⏎ 
+r1c2|sr| ⏎ r1c6|tb|50.108 ⏎ r1c7|ib|50.108 ⏎ r1c9|in|10 ⏎ r2c1|gl| ⏎ r2c8|in|0.318 ⏎ r3c1|gs| ⏎ r3c8|in|1.251 ⏎ r1|*|50108| ⏎ 
+r2c2|sr| ⏎ r2c6|ti|50.187 ⏎ r2c7|ib|50.187 ⏎ r2c8|in|0.079 ⏎ r2c9|in|10 ⏎ r2|*|50187| ⏎ 
+r3c2|in| ⏎ 
+r1c2|in| ⏎ 
+r2c2|in| ⏎ 
+dyn1|countdown|165909 ⏎ 

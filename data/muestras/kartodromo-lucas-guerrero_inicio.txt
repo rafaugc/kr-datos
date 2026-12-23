@@ -759,3 +759,6 @@ r12c2|si| ⏎ r12|*in|0 ⏎
 r14c2|si| ⏎ r14|*in|0 ⏎ 
 r9c2|si| ⏎ 
 r9|*in|0 ⏎ 
+ ⏎ 
+light|lf| ⏎ com||<p><b>15:27</b><span data-flag="chequered"></span>Llegada</p> ⏎ 
+ ⏎ 

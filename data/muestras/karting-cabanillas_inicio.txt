@@ -602,3 +602,14 @@ r17c2|sr| ⏎
 r17c6|tn|1:17.256 ⏎ r17c9|in|5 ⏎ r17|*|57630| ⏎ 
 dyn1|countdown|145866 ⏎ 
 r17c2|in| ⏎ 
+r17c2|sr| ⏎ r17c6|tb|52.092 ⏎ r17c7|ib|52.092 ⏎ r17c9|in|6 ⏎ r17|*|52092| ⏎ 
+r17c2|in| ⏎ 
+dyn1|countdown|85746 ⏎ 
+dyn1|countdown|55619 ⏎ 
+r17c2|sr| ⏎ 
+r17c6|tb|49.023 ⏎ r17c7|ib|49.023 ⏎ r17c9|in|7 ⏎ r17|*|49023| ⏎ 
+r17c2|in| ⏎ 
+dyn1|countdown|25478 ⏎ 
+light|lf| ⏎ com||<p><b>18:12</b><span data-flag="chequered"></span>Llegada</p><p><b>18:02</b><span data-flag="green"></span>Start</p> ⏎ 
+dyn1|text| ⏎ 
+r17c2|sf| ⏎ r17c6|tn|50.331 ⏎ r17c9|in|8 ⏎ r17|*|| ⏎ 

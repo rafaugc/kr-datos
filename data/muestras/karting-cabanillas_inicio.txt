@@ -378,13 +378,26 @@ r4c2|sf| ⏎ r4c6|tn|51.830 ⏎ r4c9|in|23 ⏎ r4|*|| ⏎
  ⏎ 
  ⏎ 
  ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
 dyn1|text|00:11:00 ⏎ 
  ⏎ 
  ⏎ 
+ ⏎ 
+light|lg| ⏎ 
+com||<p><b>17:27</b><span data-flag="green"></span>Start</p> ⏎ r8c2|sr| ⏎ r8|*|| ⏎ dyn1|countdown|660494 ⏎ 
+r10c2|sr| ⏎ r10|*|| ⏎ 
+r9c2|sr| ⏎ 
+r9|*|| ⏎ 
+r8c2|in| ⏎ 
+r10c2|in| ⏎ 
+r9c2|in| ⏎ 
+r11c2|sr| ⏎ r11|*|| ⏎ 
+r11c2|in| ⏎ 
+dyn1|countdown|630430 ⏎ 
+dyn1|countdown|600315 ⏎ 
+r8c1|gs| ⏎ r8c2|su| ⏎ r8c3||1 ⏎ r8c6|tb|1:03.012 ⏎ r8c7|ib|1:03.012 ⏎ r8c9|in|1 ⏎ r8|*|63012| ⏎ 
+r9c1|gs| ⏎ r9c2|su| ⏎ r9c3||1 ⏎ r9c6|tb|1:01.673 ⏎ r9c7|ib|1:01.673 ⏎ r9c9|in|1 ⏎ r8c2|sr| ⏎ r8c3||2 ⏎ r8c6|ti|1:03.012 ⏎ r8c8|in|1.339 ⏎ r8|#|2 ⏎ r9|*|61673| ⏎ r9|#|1 ⏎ 
+r8c2|in| ⏎ 
+r9c2|in| ⏎ 
+r10c1|gs| ⏎ r10c2|su| ⏎ r10c3||3 ⏎ r10c6|ti|1:16.559 ⏎ r10c7|ib|1:16.559 ⏎ r10c8|in|14.886 ⏎ r10c9|in|1 ⏎ r10|*|76559| ⏎ 
+r10c2|in| ⏎ 
+dyn1|countdown|570395 ⏎ 

@@ -155,6 +155,7 @@ def probar(slugs):
             except Exception as e:
                 print(f'   puerto {cand}: error {e!r}'); continue
             h = leer(txt)
+            print('     BRUTO:', txt[:900].replace('\n', ' / '))
             nv = {f: len(v['vueltas']) for f, v in h.items()}
             print(f'   puerto {cand}: {len(txt)} bytes, vueltas por fila {nv}, vueltas en el directo {[tlp.get(f) for f in filas[:3]]}')
             if h:

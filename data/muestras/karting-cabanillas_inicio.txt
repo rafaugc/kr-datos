@@ -613,3 +613,5 @@ dyn1|countdown|25478 ⏎
 light|lf| ⏎ com||<p><b>18:12</b><span data-flag="chequered"></span>Llegada</p><p><b>18:02</b><span data-flag="green"></span>Start</p> ⏎ 
 dyn1|text| ⏎ 
 r17c2|sf| ⏎ r17c6|tn|50.331 ⏎ r17c9|in|8 ⏎ r17|*|| ⏎ 
+ ⏎ 
+ ⏎ 

@@ -1369,5 +1369,3 @@ light|lf| ⏎ com||<p><b>15:27</b><span data-flag="chequered"></span>Llegada</p>
  ⏎ 
  ⏎ 
  ⏎ 
- ⏎ 
- ⏎ 

@@ -2,7 +2,8 @@
 
   python -m grabador.reprocesar raw_dir --circuitos karting-cabanillas [--volcar karting-cabanillas 10:00 12:00]
 
-- Recupera sesiones que no estén ya guardadas (mismo título y horas que se solapan = ya existe).
+- Recupera sesiones que no estén ya guardadas (mismo título y horas que se solapan = ya existe) y que sean de las que se
+  guardan (ver filtro.py). Con --todo, también tandas, carreras sin nombre y otros días.
 - --volcar guarda en data/muestras/ los mensajes en bruto de un circuito entre dos horas (UTC), para analizarlos.
 """
 from __future__ import annotations
@@ -14,6 +15,7 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
+from . import ajustes, filtro
 from .apex import ApexState
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -43,6 +45,7 @@ def main():
     ap.add_argument('raw_dir')
     ap.add_argument('--circuitos', nargs='*', default=[])
     ap.add_argument('--volcar', nargs=3, metavar=('SLUG', 'DESDE', 'HASTA'))
+    ap.add_argument('--todo', action='store_true', help='también las sesiones que el grabador no guardaría')
     ap.add_argument('--reemplazar', action='store_true', help='sustituir sesiones ya guardadas por la versión reprocesada')
     a = ap.parse_args()
     circuits = {c['slug']: c for c in json.loads((ROOT / 'circuitos.json').read_text())}
@@ -92,6 +95,10 @@ def main():
         for s in got:
             old = exists_like(s)
             if old and not a.reemplazar:
+                continue
+            motivo = None if old or a.todo else filtro.descarte(ajustes.grabar(), c, s['date'], s['time'], *filtro.titulos(s))
+            if motivo:
+                print(f'  no se guarda ({motivo}): {s["date"]} {s["time"]} · {s["title"]}')
                 continue
             if old:
                 s['id'] = old.stem

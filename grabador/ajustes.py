@@ -22,6 +22,10 @@ Cambios ("ops"), los mismos que entiende la página:
                                    cambios de kart en las paradas de una carrera (Análisis de carrera): una pareja por parada
                                    (¿cambió?, nº del kart nuevo); con "e":"*", la regla de toda la carrera (1 todos cambian, 0 nadie,
                                    2 se marca parada a parada). Sin esa respuesta la app no enseña el análisis.
+  {"o":"g","d":[5,6,7]}            qué días se graba (1 = lunes)
+  {"o":"g","c":CIRCUITO,"v":0|1|2} qué se graba de un circuito: nada / solo carreras con nombre / todo (ver filtro.py)
+  {"o":"c","k":"circuito|día|hora","v":1|0|null}   los pilotos de esa sesión cuentan / no cuentan / automático (por el nombre)
+  {"o":"p","p":"data/descartadas/<circuito>/<día>/<archivo>.json"}   recuperar una sesión que no se guardó
 """
 from __future__ import annotations
 
@@ -36,6 +40,8 @@ ROOT = Path(__file__).resolve().parent.parent
 PIL = ROOT / 'data' / 'pilotos.json'
 BR = 'telemetria'  # rama donde la app deja los cambios (carpeta aj/)
 SES_RE = re.compile(r'^data/sesiones/[a-z0-9][a-z0-9-]{1,60}/\d{4}-\d\d-\d\d/[\w.+-]{1,120}\.json$')
+DES_RE = re.compile(SES_RE.pattern.replace('sesiones', 'descartadas'))
+CIR_RE = re.compile(r'[a-z0-9-]{2,60}')
 TEMA_F = {'carbon', 'azul', 'pizarra', 'verde', 'burdeos', 'negro', 'claro'}
 TEMA_R = {'amarillo', 'naranja', 'cian', 'azul', 'verde', 'rosa', 'blanco', 'amarillof', 'verdef', 'azulf', 'turquesaf', 'naranjaf', 'rojof', 'rosaf', 'magentaf', 'violetaf'}
 TEMA_L = {'zendots', 'michroma', 'audiowide', 'orbitron', 'tektur', 'oxanium', 'chakra', 'rajdhani', 'exo2', 'opensans'}
@@ -55,9 +61,60 @@ def load() -> dict:
         d = json.loads(PIL.read_text())
     except Exception:
         d = {}
-    for k, v in (('unir', {}), ('quitar', []), ('mojado', {}), ('distintos', []), ('lastre', {}), ('vref', {}), ('karts', {})):
+    for k, v in (('unir', {}), ('quitar', []), ('mojado', {}), ('distintos', []), ('lastre', {}), ('vref', {}), ('karts', {}),
+                 ('grabar', {}), ('cuenta', {})):
         d.setdefault(k, v)
     return d
+
+
+_GRABAR = {'ver': None, 'g': {}}
+
+
+def grabar() -> dict:
+    """Los pulsadores de qué se graba (clave «grabar»), siempre los últimos que haya en el disco."""
+    try:
+        st = PIL.stat()
+        ver = (str(PIL), st.st_mtime_ns, st.st_size)
+        if ver != _GRABAR['ver']:
+            _GRABAR['g'] = json.loads(PIL.read_text()).get('grabar') or {}
+            _GRABAR['ver'] = ver
+    except FileNotFoundError:
+        _GRABAR.update(ver=None, g={})
+    except Exception:
+        pass  # a medio escribir: vale lo que había
+    return _GRABAR['g']
+
+
+def grabar_en_github() -> dict:
+    """Lo mismo, para el fotógrafo, que trabaja sin la carpeta data/."""
+    repo = os.environ.get('GITHUB_REPOSITORY') or 'rafaugc/kr-datos'
+    try:
+        with urllib.request.urlopen(f'https://raw.githubusercontent.com/{repo}/main/data/pilotos.json', timeout=20) as r:
+            return json.loads(r.read()).get('grabar') or {}
+    except Exception:
+        return {}
+
+
+def _entero(v, *validos) -> bool:
+    return isinstance(v, int) and not isinstance(v, bool) and v in validos
+
+
+def recuperar(p: str) -> None:
+    """Pasa una sesión de descartadas/ a sesiones/. «elegida»: la ha pedido el usuario, así que cuenta aunque no tenga nombre."""
+    f = ROOT / p
+    if not DES_RE.match(p) or not f.exists():
+        return
+    s = json.loads(f.read_text())
+    s.pop('descarte', None)
+    s['elegida'] = True
+    base = ROOT / p.replace('descartadas', 'sesiones', 1)
+    dest, n = base, 2
+    while dest.exists():
+        dest, n = base.with_name(f'{base.stem}-{n}.json'), n + 1
+    s['id'] = dest.stem
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(json.dumps(s, ensure_ascii=False, separators=(',', ':')))
+    f.unlink()
 
 
 def apply_op(d: dict, o: dict) -> None:
@@ -101,7 +158,7 @@ def apply_op(d: dict, o: dict) -> None:
     elif t == 'v':
         # vuelta normal de un circuito en segundos (en seco, a 85 kg); None = volver a la de por defecto
         c = str(o.get('c') or '')
-        if re.fullmatch(r'[a-z0-9-]{2,60}', c):
+        if CIR_RE.fullmatch(c):
             v = o.get('v')
             vals = v if isinstance(v, list) else [v]
             vals = [round(float(q), 3) for q in vals[:6] if isinstance(q, (int, float)) and not isinstance(q, bool) and 15 <= q <= 300]
@@ -112,12 +169,27 @@ def apply_op(d: dict, o: dict) -> None:
     elif t == 'l':
         # lastre de un circuito: segundos por vuelta que cuestan 10 kg (None = volver al automático)
         c = str(o.get('c') or '')
-        if re.fullmatch(r'[a-z0-9-]{2,60}', c):
+        if CIR_RE.fullmatch(c):
             v = o.get('v')
             if isinstance(v, (int, float)) and not isinstance(v, bool) and 0 <= v <= 2:
                 d['lastre'][c] = round(float(v), 3)
             else:
                 d['lastre'].pop(c, None)
+    elif t == 'g':
+        c, v, dias = str(o.get('c') or ''), o.get('v'), o.get('d')
+        if CIR_RE.fullmatch(c) and _entero(v, 0, 1, 2):
+            d['grabar'].setdefault('circ', {})[c] = v
+        if isinstance(dias, list) and all(_entero(x, *range(1, 8)) for x in dias):
+            d['grabar']['dias'] = sorted(set(dias))
+    elif t == 'c':
+        k = str(o.get('k') or '')
+        if MOJ_RE.match(k):
+            if _entero(o.get('v'), 0, 1):
+                d['cuenta'][k] = o['v']
+            else:
+                d['cuenta'].pop(k, None)
+    elif t == 'p':
+        recuperar(str(o.get('p') or ''))
     elif t == 'k':
         k, e, v = str(o.get('k') or ''), re.sub(r'\s+', ' ', str(o.get('e') or '')).strip()[:80], o.get('v')
         if MOJ_RE.match(k) and e:
@@ -169,6 +241,10 @@ def dump(d: dict) -> str:
         out['lastre'] = dict(sorted(d['lastre'].items()))
     if d.get('karts'):
         out['karts'] = {k: dict(sorted(v.items())) for k, v in sorted(d['karts'].items())}
+    if d.get('grabar'):
+        out['grabar'] = {k: dict(sorted(v.items())) if k == 'circ' else v for k, v in sorted(d['grabar'].items())}
+    if d.get('cuenta'):
+        out['cuenta'] = dict(sorted(d['cuenta'].items()))
     if d.get('tema'):
         out['tema'] = d['tema']
     if d.get('_ultimo'):

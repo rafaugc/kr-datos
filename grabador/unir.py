@@ -3,11 +3,15 @@
 Dos archivos son la misma sesión si: uno de los dos quedó a medias, mismo circuito, mismo título, se tocan en el
 tiempo (menos de 10 min entre el final de uno y el principio del otro, o se solapan)
 y comparten al menos la mitad de los karts. Las vueltas repetidas se quitan.
+Se miran las sesiones guardadas y, aparte, las descartadas (data/descartadas, ver filtro.py).
 """
 from __future__ import annotations
 
 import json
 from pathlib import Path
+
+from .apex import _tipo
+from .filtro import titulos
 
 ROOT = Path(__file__).resolve().parent.parent
 GAP = 10 * 60
@@ -18,18 +22,27 @@ def span(s):
     return (min(ts), max(ts)) if ts else (None, None)
 
 
+def mismos_karts(a, b):
+    ka, kb = {str(s['kart']) for s in a['stints']}, {str(s['kart']) for s in b['stints']}
+    return len(ka & kb) >= 0.5 * min(len(ka), len(kb))
+
+
+def a_la_vez(a, b):
+    """¿Se solapan en el tiempo? (la han grabado los dos grabadores)"""
+    (a0, a1), (b0, b1) = span(a), span(b)
+    return a0 is not None and b0 is not None and min(a1, b1) - max(a0, b0) > 0
+
+
 def same(a, b):
     if a.get('slug') != b.get('slug') or a.get('title') != b.get('title'):
         return False
     (a0, a1), (b0, b1) = span(a), span(b)
     if a0 is None or b0 is None:
         return False
-    overlap = min(a1, b1) - max(a0, b0) > 0  # grabadas a la vez por dos turnos
     near = b0 - a1 <= GAP and a0 - b1 <= GAP
-    if not (overlap or ((a.get('partial') or b.get('partial')) and near)):
+    if not (a_la_vez(a, b) or ((a.get('partial') or b.get('partial')) and near)):
         return False
-    ka, kb = {str(s['kart']) for s in a['stints']}, {str(s['kart']) for s in b['stints']}
-    return len(ka & kb) >= 0.5 * min(len(ka), len(kb))
+    return mismos_karts(a, b)
 
 
 ARR = ('laps', 'gaps', 'ts', 'posv', 'lider', 'pitsv')
@@ -70,12 +83,10 @@ def merge(a, b):
 
 def limpiar(d):
     """Quita vueltas fantasma ya guardadas (mismo tiempo repetido a menos de media vuelta de la anterior,
-    herencia de juntar los dos grabadores) y corrige el tipo de las clasificaciones tipo "Q1". Devuelve si cambió algo."""
-    import re
+    herencia de juntar los dos grabadores) y corrige el tipo («QUALY JUNIOR» se guardaba como carrera). Devuelve si cambió algo."""
     changed = False
-    t = (str(d.get('title') or '') + ' ' + str(d.get('group') or '')).upper()
-    if d.get('type') == 'Carrera' and re.search(r'POLE|TIME ?ATTACK|(?<![A-Z0-9])Q ?\d(?![A-Z0-9])', t):
-        d['type'] = 'Cronos'
+    if d.get('source') == 'grabador' and d.get('type') != (tipo := _tipo(titulos(d))):
+        d['type'] = tipo
         changed = True
     for s in d.get('stints', []):
         laps, ts = s.get('laps', []), s.get('ts', [])
@@ -96,9 +107,8 @@ def limpiar(d):
 
 
 def main():
-    base = ROOT / 'data' / 'sesiones'
     changed = 0
-    for circuit in base.glob('*') if base.exists() else []:
+    for circuit in [c for b in ('sesiones', 'descartadas') for c in (ROOT / 'data' / b).glob('*')]:
         files = sorted(circuit.rglob('*.json'))
         items = []
         for f in files:

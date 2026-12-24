@@ -25,7 +25,8 @@
   "grabar": true,
   "url": "https://live.apex-timing.com/circuito-dr7/",
   "lat": 40.0198,
-  "lon": -3.0272
+  "lon": -3.0272,
+  "solo_carreras": true
  },
  {
   "slug": "grancanaria-karting",
@@ -108,7 +109,8 @@
   "grabar": true,
   "url": "https://www.apex-timing.com/live-timing/karting-vendrell/index.html",
   "lat": 41.22,
-  "lon": 1.53
+  "lon": 1.53,
+  "solo_carreras": true
  },
  {
   "slug": "kartodromo-lucas-guerrero",

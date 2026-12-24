@@ -19,6 +19,8 @@ from pathlib import Path
 from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 
+from .filtro import clase
+
 # sesiones en sentido inverso: si el circuito tiene su circuito «inverso» aparte en circuitos.json (campo «inverso_de»),
 # las tandas cuyo nombre lo dice (INVERSO, INV., INVERTIDO…) se guardan allí. El id no cambia (la foto de Apex lo usa).
 INV_RE = re.compile(r'\binv(?:\.|ers[oa]s?|ertid[oa]s?)?(?!\w)', re.I)
@@ -86,8 +88,10 @@ def set_name(row: dict, value: str, team_col: bool):
 
 
 def _tipo(titles) -> str:
-    up = ' - '.join(x for x in titles if x).upper()
-    return 'Cronos' if re.search(r'CRONO|QUALI|CLASIF|ENTREN|PRACT|LIBRE|ESSAI|CHRONO|PREVIA|POLE|TIME ?ATTACK|(?<![A-Z0-9])Q ?\d(?![A-Z0-9])', up) else 'Carrera'
+    c = clase(*titles)
+    if c == 'otra':     # entrenos: a la mejor vuelta, como una clasificación; tandas sin nombre: «Carrera», como siempre
+        return 'Cronos' if re.search(r'ENTREN|PRACT|LIBRE|ESSAI|PREVIA', ' - '.join(x for x in titles if x).upper()) else 'Carrera'
+    return 'Cronos' if c == 'qualy' else 'Carrera'
 
 
 def _norm(s: str) -> str:

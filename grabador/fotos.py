@@ -23,6 +23,7 @@ from pathlib import Path
 
 import websockets
 
+from . import ajustes, filtro
 from .apex import ApexState
 from .grabar import ROOT, UA, log, resolve
 
@@ -177,7 +178,8 @@ async def main_async(minutes: float, only: list[str] | None):
     global UPLOADS
     UPLOADS = asyncio.Queue()
     circuits = json.loads((ROOT / 'circuitos.json').read_text())
-    active = [resolve(c) for c in circuits if c.get('grabar') and (not only or c['slug'] in only)]
+    g = ajustes.grabar_en_github()
+    active = [resolve(c) for c in circuits if filtro.modo(g, c) and (not only or c['slug'] in only)]
     active = [c for c in active if (c.get('port') or c.get('ws')) and c.get('url') and not c.get('sin_fotos')]
     limpiar([c['slug'] for c in circuits if not c.get('url')])
     deadline = time.time() + minutes * 60

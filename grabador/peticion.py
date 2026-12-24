@@ -20,6 +20,8 @@ import sys
 import unicodedata
 from pathlib import Path
 
+from . import ajustes
+
 ROOT = Path(__file__).resolve().parent.parent
 CIRC = ROOT / 'circuitos.json'
 SES = ROOT / 'data' / 'sesiones'
@@ -63,6 +65,9 @@ def add_circuit(body: str) -> str:
         old.update({'url': url, 'grabar': True, 'nombre': nombre or old['nombre']})
         old.pop('port_fijo', None)
         save_circ(lst)
+        d = ajustes.load()
+        if d['grabar'].get('circ', {}).pop(slug, None) is not None:   # si estaba apagado en la app, vuelve a lo normal
+            ajustes.PIL.write_text(ajustes.dump(d))
         return f'"{old["nombre"]}" ya estaba en la lista: lo he dejado grabando con este enlace.'
     lst.append({'slug': slug, 'nombre': nombre, 'tz': 'Europe/Lisbon' if pais.lower().startswith('port') else 'Europe/Madrid',
                 'grabar': True, 'url': url})

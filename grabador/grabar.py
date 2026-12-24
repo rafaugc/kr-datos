@@ -1,8 +1,9 @@
-"""Graba en directo los circuitos activados en circuitos.json.
+"""Graba en directo los circuitos de circuitos.json que estén encendidos en la app (ver filtro.py).
 
 Uso:  python -m grabador.grabar --minutos 345
 Guarda:
-  data/sesiones/<slug>/<fecha>/<id>.json   sesiones terminadas (formato de la app)
+  data/sesiones/<slug>/<fecha>/<id>.json      sesiones terminadas (formato de la app)
+  data/descartadas/<slug>/<fecha>/<id>.json   las que no se quieren (tandas, carreras sin nombre, otros días): 30 días, por si acaso
   data/estado.json                          estado de cada circuito en la última ejecución
   raw/<slug>_<inicio>.jsonl.gz              todo lo recibido, tal cual (copia de seguridad)
 """
@@ -20,12 +21,14 @@ import subprocess
 import sys
 import time
 import urllib.request
+from datetime import datetime
 from pathlib import Path
 
 import websockets
 
 from .apex import ApexState
 from . import ajustes
+from . import filtro
 from . import historico
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -140,7 +143,7 @@ def publish_git():
                     p.unlink()
             else:
                 p.parent.mkdir(parents=True, exist_ok=True)
-                p.write_text(_juntar(p, text) if rel.replace('\\', '/').startswith('data/sesiones/') and p.exists() else text)
+                p.write_text(_juntar(p, text) if rel.replace('\\', '/').startswith(('data/sesiones/', 'data/descartadas/')) and p.exists() else text)
         try:  # ajustes hechos desde la app (pilotos juntados, mojado, sesiones borradas…)
             applied = ajustes.apply_pending()
         except Exception as e:
@@ -228,10 +231,19 @@ def live_path(slug):
     return ROOT / 'data' / 'envivo' / f'{slug}.json'
 
 
-def save_live(state: ApexState, stats: dict):
+def se_guarda(state: ApexState, c: dict) -> bool:
+    """¿Hay una sesión en curso, y es de las que se guardan?"""
+    if not state.laps:
+        return False
+    t = datetime.fromtimestamp(state.laps[0]['ts'], state.tz)
+    t1, t2 = state.session_title if any(state.session_title) else (state.title1, state.title2)
+    return filtro.descarte(ajustes.grabar(), c, f'{t:%Y-%m-%d}', f'{t:%H:%M}', t1, t2) is None
+
+
+def save_live(state: ApexState, stats: dict, c: dict):
     """Foto de la sesión en curso (se sobrescribe); así se ve en la app antes de que termine."""
     p = live_path(state.slug)
-    if not state.laps:
+    if not se_guarda(state, c):
         if p.exists():
             remove_mine(p)
             if PUB:
@@ -264,10 +276,13 @@ def sample_write(slug, msg, stats):
         MINE[str(fp.relative_to(ROOT))] = fp.read_text()
 
 
-def save_sessions(state: ApexState, stats: dict):
+def save_sessions(state: ApexState, stats: dict, c: dict):
     while state.finished:
         s = state.finished.pop(0)
-        d = ROOT / 'data' / 'sesiones' / s['slug'] / s['date']
+        motivo = filtro.descarte(ajustes.grabar(), c, s['date'], s['time'], *filtro.titulos(s))
+        if motivo:
+            s['descarte'] = motivo
+        d = ROOT / 'data' / ('descartadas' if motivo else 'sesiones') / s['slug'] / s['date']
         d.mkdir(parents=True, exist_ok=True)
         path = d / f"{s['id']}.json"
         n = 2
@@ -276,9 +291,12 @@ def save_sessions(state: ApexState, stats: dict):
             n += 1
         s['id'] = path.stem
         write_mine(path, json.dumps(s, ensure_ascii=False, separators=(',', ':')))
-        stats['sesiones'] += 1
         if PUB:
             PUB.mark()
+        if motivo:
+            log(f"[{s['slug']}] no se guarda ({motivo}): {s['time']} {s['title']}")
+            continue
+        stats['sesiones'] += 1
         stats['ultima_sesion'] = f"{s['date']} {s['time']} {s['title']}"
         log(f"[{s['slug']}] sesión guardada: {path.name} ({len(s['stints'])} pilotos, "
             f"{sum(len(t['laps']) for t in s['stints'])} vueltas)")
@@ -323,6 +341,17 @@ async def revisar_historico(c: dict, state: ApexState, stats: dict):
         stats['hist_ocupado'] = False
 
 
+def elegidos(only: list[str] | None = None) -> list[dict]:
+    """Circuitos de circuitos.json que están encendidos ahora mismo en la app."""
+    g = ajustes.grabar()
+    return [c for c in json.loads((ROOT / 'circuitos.json').read_text()) if filtro.modo(g, c) and (not only or c['slug'] in only)]
+
+
+def sigue(state: ApexState, c: dict, deadline: float) -> bool:
+    """Se graba hasta que acaba el turno o, si lo han apagado en la app, hasta que termina la sesión en curso."""
+    return time.time() < deadline and bool(state.laps or filtro.modo(ajustes.grabar(), c))
+
+
 async def record(c: dict, deadline: float, stats: dict, raw_dir: Path):
     slug = c['slug']
     url = c.get('ws') or f"wss://{c.get('host', 'live-data.apex-timing.com')}:{c['port']}/"
@@ -332,7 +361,7 @@ async def record(c: dict, deadline: float, stats: dict, raw_dir: Path):
     ctx = ssl.create_default_context()
     delay = 5
     try:
-        while time.time() < deadline:
+        while sigue(state, c, deadline):
             try:
                 async with websockets.connect(url, origin=origin, ssl=ctx if url.startswith('wss') else None, user_agent_header=UA,
                                               ping_interval=None, max_size=2 ** 24, open_timeout=20,
@@ -345,12 +374,12 @@ async def record(c: dict, deadline: float, stats: dict, raw_dir: Path):
                         await ws.send('init')
                     except Exception:
                         pass
-                    while time.time() < deadline:
+                    while sigue(state, c, deadline):
                         try:
                             msg = await asyncio.wait_for(ws.recv(), timeout=60)
                         except asyncio.TimeoutError:
                             state.tick()
-                            save_sessions(state, stats)
+                            save_sessions(state, stats, c)
                             if PUB:
                                 await PUB.maybe()
                             if time.time() - stats.get('ultimo_mensaje_ts', time.time()) > SILENCE_RECONNECT:
@@ -373,11 +402,11 @@ async def record(c: dict, deadline: float, stats: dict, raw_dir: Path):
                         if state.title1 or state.title2:
                             stats['titulo'] = ' - '.join(x for x in (state.title1, state.title2) if x)
                         state.tick(now)
-                        save_sessions(state, stats)
+                        save_sessions(state, stats, c)
                         stats['en_sesion'] = len(state.laps)
                         if not stats.get('hist_ocupado') and time.time() - stats.get('hist_ts', 0) >= HIST_EVERY:
                             asyncio.create_task(revisar_historico(c, state, stats))
-                        save_live(state, stats)
+                        save_live(state, stats, c)
                         if PUB:
                             await PUB.maybe()
             except Exception as e:
@@ -387,23 +416,25 @@ async def record(c: dict, deadline: float, stats: dict, raw_dir: Path):
                 delay = min(delay * 2, 300)
     finally:
         state.close_session(partial=True)
-        save_sessions(state, stats)
+        save_sessions(state, stats, c)
         if live_path(slug).exists():
             remove_mine(live_path(slug))
         raw.close()
+        if time.time() < deadline:
+            stats['conectado'] = False
+            log(f'[{slug}] apagado desde la app: dejo de escucharlo')
 
 
 async def main_async(minutes: float, only: list[str] | None):
-    circuits = json.loads((ROOT / 'circuitos.json').read_text())
-    active = [c for c in circuits if c.get('grabar') and (not only or c['slug'] in only)]
-    if not active:
-        log('No hay circuitos activados en circuitos.json')
-        return
-    active = [resolve(c) for c in active]
-    active = [c for c in active if c.get('port') or c.get('ws')]
     global PUB
     # KR_PUBLICAR=1: grabador en un ordenador propio (portátil en casa), que también sube lo grabado
     PUB = Publisher(os.environ.get('GITHUB_ACTIONS') == 'true' or os.environ.get('KR_PUBLICAR') == '1')
+    active = elegidos(only)
+    if not active and not PUB.enabled:
+        log('No hay ningún circuito encendido')
+        return
+    active = [resolve(c) for c in active]
+    active = [c for c in active if c.get('port') or c.get('ws')]
     raw_dir = ROOT / 'raw'
     raw_dir.mkdir(exist_ok=True)
     t_ini = time.time()
@@ -414,24 +445,28 @@ async def main_async(minutes: float, only: list[str] | None):
     tasks = {c['slug']: asyncio.create_task(record(c, deadline, stats[c['slug']], raw_dir)) for c in active}
 
     async def watch_list():
-        # cada 5 min mira si se han añadido circuitos nuevos (desde la app) y empieza a grabarlos
+        # cada minuto mira si en la app han encendido o añadido algún circuito y empieza a grabarlo
+        # (los que apagan se paran solos, ver sigue)
+        n = 0
         while time.time() < deadline - 120:
-            await asyncio.sleep(300)
-            if os.environ.get('GITHUB_ACTIONS') == 'true':
+            await asyncio.sleep(60)
+            n += 1
+            if n % 5 == 0 and os.environ.get('GITHUB_ACTIONS') == 'true':
                 await asyncio.to_thread(subprocess.run, ['git', 'pull', '-q', '--rebase', '-X', 'theirs'], cwd=ROOT, capture_output=True)
             try:
-                fresh = json.loads((ROOT / 'circuitos.json').read_text())
+                fresh = elegidos(only)
             except Exception:
                 continue
             for c in fresh:
-                if c.get('grabar') and c['slug'] not in tasks and (not only or c['slug'] in only):
-                    c = resolve(c)
-                    if not (c.get('port') or c.get('ws')):
-                        continue
-                    stats[c['slug']] = {'nombre': c['nombre'], 'conectado': False, 'conexiones': 0, 'mensajes': 0,
-                                        'sesiones': 0, 'errores_lectura': 0}
-                    log(f"[{c['slug']}] circuito nuevo en la lista, empiezo a grabarlo")
-                    tasks[c['slug']] = asyncio.create_task(record(c, deadline, stats[c['slug']], raw_dir))
+                if c['slug'] in tasks and not tasks[c['slug']].done():
+                    continue
+                c = await asyncio.to_thread(resolve, c)
+                if not (c.get('port') or c.get('ws')):
+                    continue
+                stats.setdefault(c['slug'], {'nombre': c['nombre'], 'conectado': False, 'conexiones': 0, 'mensajes': 0,
+                                             'sesiones': 0, 'errores_lectura': 0})
+                log(f"[{c['slug']}] encendido, empiezo a grabarlo")
+                tasks[c['slug']] = asyncio.create_task(record(c, deadline, stats[c['slug']], raw_dir))
 
     async def watch_ajustes():
         # cada minuto mira si desde la app se han juntado pilotos, marcado sesiones, etc. y lo sube a GitHub
@@ -441,8 +476,7 @@ async def main_async(minutes: float, only: list[str] | None):
                 if n:
                     log(f'{n} ajustes nuevos desde la app')
                     PUB.mark()
-                if ajustes.PENDING:
-                    await PUB.maybe()
+                await PUB.maybe()   # aquí y no solo al recibir datos: con todos los circuitos apagados también hay que atender a la app
             except Exception as e:
                 log(f'Ajustes de la app: error {e!r}')
             await asyncio.sleep(60)
@@ -450,7 +484,8 @@ async def main_async(minutes: float, only: list[str] | None):
     watcher = asyncio.create_task(watch_list())
     aj_watcher = asyncio.create_task(watch_ajustes()) if PUB.enabled else None
     rel = asyncio.create_task(relevo(t_ini, deadline)) if PUB.enabled else None
-    while any(not t.done() for t in tasks.values()):
+    # aunque no quede ningún circuito encendido, el turno sigue vivo: es quien aplica lo que se toca en la app
+    while any(not t.done() for t in tasks.values()) or (PUB.enabled and time.time() < deadline):
         await asyncio.sleep(5)
     watcher.cancel()
     if aj_watcher:

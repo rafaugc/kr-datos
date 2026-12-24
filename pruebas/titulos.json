@@ -1,0 +1,41 @@
+{
+ "_": "Títulos reales de Apex (y alguno inventado) con lo que son. [título 1, título 2, clase, ¿tiene nombre propio?]. La app lleva una copia en test/titulos.json: si cambias una, cambia la otra.",
+ "casos": [
+  ["", "Sesión 12", "otra", false], ["", "Sessão 3", "otra", false], ["", "Sesion 7", "otra", false], ["", "Session 4", "otra", false],
+  ["", "Carrera 35", "carrera", false], ["", "Corrida 2", "carrera", false],
+  ["", "", "otra", false], ["", "Sin anunciar", "otra", false], ["", "Previa (sin anunciar)", "otra", false],
+  ["", "10'", "otra", false], ["", "15´", "otra", false], ["", "20minuticos", "otra", false], ["", "20 min", "otra", false],
+  ["", "CARRERA", "carrera", false], ["", "CRONO", "qualy", false], ["", "CRONO 10´", "qualy", false], ["", "CARRERA 15´", "carrera", false],
+  ["", "CARRERA 5 VUELTAS", "carrera", false], ["", "20 carrera", "carrera", false], ["", "15 crono", "qualy", false],
+  ["GP 5+20", "Final", "carrera", false], ["GP 5 + 10+10", "Pré-FInal", "carrera", false], ["GP 10+30", "Qualificação", "qualy", false],
+  ["", "SESION 4 390CC", "otra", false],
+  ["CLAUDE TEST SIMULADOR", "TEST RESISTENCIA SIM", "otra", false],
+
+  ["", "LIBRES", "otra", true], ["", "FREE PRACTICE", "otra", true], ["", "ENTRENAMIENTOS LIBRES", "otra", true], ["", "ENTRENOS +65", "otra", true],
+  ["", "Enrtrenos 70 gold", "otra", true], ["", "ENTRENAMIENTOS+85 AMATER", "otra", true], ["", "ENTRENO 70KG", "otra", true], ["", "LIBRES 4 - 9:00", "otra", true],
+  ["", "LIBRESRUK.2", "otra", true], ["COPA X", "WARM UP", "otra", true],
+
+  ["", "Q1", "qualy", true], ["", "Q1 TEEN", "qualy", true], ["", "Q JUNIOR CUP", "qualy", true], ["", "Q KRT INV.", "qualy", true], ["", "QUALY JUNIOR", "qualy", true],
+  ["", "QUALY G.1", "qualy", true], ["", "QUALY 4T", "qualy", true], ["", "70G Q1", "qualy", true], ["", "85S Q2", "qualy", true], ["", "Clasi +70 +90", "qualy", true],
+  ["", "Clasificacion +65", "qualy", true], ["", "Clasificación overall", "qualy", true], ["", "CLASIFICACION 70KG", "qualy", true], ["", "crono 1", "qualy", true],
+  ["", "crono PARIENTES CUP", "qualy", true], ["", "CRONORUK.1", "qualy", true], ["", "PRIMER GRUPO CRONO", "qualy", true], ["", "SUPERPOLE 2 HEAT 2", "qualy", true],
+  ["", "superpole rº 1", "qualy", true], ["", "superpoile 2", "qualy", true], ["", "superpole3", "qualy", true], ["", "ENTRENOS CRONOMETRADOS +85", "qualy", true],
+  ["2HORAS AMATEUR", "Clasificación", "qualy", true], ["25H de Gran Canaria", "QUALIFYING", "qualy", true], ["I CHRISTMAS SERIES", "CRONO 1", "qualy", true],
+  ["ALL KARTING +65", "CRONOS", "qualy", true], ["CRONOS 85 A", "Clasificación", "qualy", true], ["GOLD +75", "SUPERPOLE", "qualy", true], ["SPRINT 1", "Clasificación", "qualy", true],
+  ["SPRINT 2", "Previa (sin anunciar)", "qualy", true], ["GP KARTIANOS KC+", "SP2 G1 KC+", "qualy", true], ["TKV CUP", "QUALY 1 - Qualificação", "qualy", true],
+  ["MCS FINAL A", "Qualificação", "qualy", true], ["TSUNAMI HEAT 1", "Qualificação", "qualy", true], ["TROFEO NAVIDAD 6H", "Clasificación", "qualy", true],
+
+  ["", "R1", "carrera", true], ["", "R2 TEEN ", "carrera", true], ["", "R1 JUNIOR", "carrera", true], ["", "70G R1", "carrera", true], ["", "85S R2", "carrera", true],
+  ["", "HEAT 1", "carrera", true], ["", "HEAT 2 INVERSO", "carrera", true], ["", "SEMIFINAL INVERSO", "carrera", true], ["", "FINAL", "carrera", true], ["", "FINAL ORO", "carrera", true],
+  ["", "carrera 1", "carrera", true], ["", "carrera3", "carrera", true], ["", "Carrera1 +70 +90", "carrera", true], ["", "Carrera +85 pro", "carrera", true], ["", "Carrera overall", "carrera", true],
+  ["", "RACE 1 ", "carrera", true], ["", "RACE 1 - G1", "carrera", true], ["", "SPRINT 1 85KG", "carrera", true], ["", "PARIENTES CUP", "carrera", true], ["", "CARRERA 1 4T ZUERA", "carrera", true],
+  ["", "CARRERA VEINLUC", "carrera", true], ["", "Carrera lentos", "carrera", true], ["2HORAS AMATEUR", "Final", "carrera", true], ["4 HORAS POR EQUIPOS ", "Final", "carrera", true],
+  ["25H de Gran Canaria", "25H de GRAN CANARIA", "carrera", true], ["I CHRISTMAS SERIES", "HEAT 1", "carrera", true], ["ALL KARTING +85 AMATEUR", "CARRERA 1", "carrera", true],
+  ["CZCK GP11 +85", "Final", "carrera", true], ["INDIVIDUAL 1H", "CARRERA", "carrera", true], ["SPRINT CUP CLASH", "HEAT 2 B", "carrera", true], ["TROFEO DE NAVIDAD +85 ", "GRUPO B", "carrera", true],
+  ["TROFEO NAVIDAD +75", "CARRERA", "carrera", true], ["GOLD +75", "LONG RACE", "carrera", true], ["FEMENINA + SILVER", "SPRINT", "carrera", true], ["SPRINT 1", "Carrera", "carrera", true],
+  ["GP  KCRMAX", "R2 KCMAX", "carrera", true], ["GP KARTIANOS KC+", "R1 G1 KC+", "carrera", true], ["3H KARTING LOS SANTOS", "CARRERA", "carrera", true],
+  ["FINAL A - TKV CUP", "Final", "carrera", true], ["TKV CUP", "RACE A - Final", "carrera", true], ["JET RACING", "Pré-FInal", "carrera", true], ["MCS", "MANGA AB - Final", "carrera", true],
+  ["COPA X", "Carrera 3", "carrera", true],
+  ["Gp7 Karted Beta Sr5 Pro", "Clasificación", "qualy", true], ["Gp7 Karted Beta Sr5 Pro", "Carrera 1", "carrera", true], ["+95", "Cronos", "qualy", true], ["Karted Beta", "Carrera Corta", "carrera", true]
+ ]
+}

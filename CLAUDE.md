@@ -6,3 +6,10 @@
   ver su CLAUDE.md) y lo personal está en `rafaugc/kr-privado`.
 - Rama `telemetria`: solo `aj/` (ajustes que deja la app; los aplica `grabador/ajustes.py`).
 - El grabador recibe empujes continuos: antes de subir cambios, rebasar sobre origin/main.
+- **Qué se graba** (24/12/2026): lo decide `grabador/filtro.py` con los pulsadores de la app (pestaña «Circuitos»), que llegan como
+  ajustes `g` y se guardan en `data/pilotos.json`, clave `grabar` (`dias`: 1 = lunes; `circ`: 0 nada, 1 carreras con nombre, 2 todo). Sin tocar nada: viernes, sábado y
+  domingo, y solo sesiones con un nombre escrito por el circuito; `solo_carreras` en `circuitos.json` = circuito que solo enciende Apex en carreras (se guarda todo).
+  Se escucha igualmente todos los días: lo que no se guarda va a `data/descartadas/` 30 días (lista en `data/descartadas.json`) y la app lo puede recuperar (ajuste `p`).
+- **Un ajuste nuevo de la app** hay que enseñárselo antes al grabador (`apply_op`, `load` y `dump` de `ajustes.py`): lo que no conoce lo borra. Y los grabadores en marcha siguen
+  con el código viejo hasta su relevo: tras subirlo, relevarlos (lanzar `grabar.yml` con `forzar` y, cuando lleve 3 min, cancelar el viejo; luego `grabar2.yml`).
+- **Pruebas**: `python -m unittest discover -s pruebas -t .` (pasan tardes reales por el grabador entero). Nombres de sesiones: `pruebas/titulos.json`, igual que `test/titulos.json` de la app.

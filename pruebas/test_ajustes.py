@@ -73,6 +73,22 @@ class Cuenta(ConCarpeta):
         self.assertEqual(self.aplica({'o': 'c', 'k': 'lo que sea', 'v': 1})['cuenta'], {})
 
 
+class Caretas(ConCarpeta):
+    K = 'henakart|2026-12-13|13:53'
+
+    def test_cambian_no_cambian_y_automatico(self):
+        self.assertEqual(self.aplica({'o': 'x', 'k': self.K, 'v': 1})['caretas'], {self.K: 1})
+        self.assertEqual(self.aplica({'o': 'x', 'k': self.K, 'v': 0})['caretas'], {self.K: 0})
+        self.assertEqual(self.aplica({'o': 'x', 'k': self.K, 'v': None})['caretas'], {})
+
+    def test_mal_escrito(self):
+        self.assertEqual(self.aplica({'o': 'x', 'k': 'lo que sea', 'v': 1}, {'o': 'x', 'k': self.K, 'v': True}, {'o': 'x', 'k': self.K, 'v': 5})['caretas'], {})
+
+    def test_no_se_pierde_al_aplicar_otros_ajustes(self):
+        self.aplica({'o': 'x', 'k': self.K, 'v': 1})
+        self.assertEqual(self.aplica({'o': 'q', 'n': 'ALGUIEN'})['caretas'], {self.K: 1})
+
+
 class Recuperar(ConCarpeta):
     REL = 'henakart/2026-12-09/2026-12-09_1220_henakart.json'
 

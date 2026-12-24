@@ -25,6 +25,8 @@ Cambios ("ops"), los mismos que entiende la página:
   {"o":"g","d":[5,6,7]}            qué días se graba (1 = lunes)
   {"o":"g","c":CIRCUITO,"v":0|1|2} qué se graba de un circuito: nada / solo carreras con nombre / todo (ver filtro.py)
   {"o":"c","k":"circuito|día|hora","v":1|0|null}   los pilotos de esa sesión cuentan / no cuentan / automático (por el nombre)
+  {"o":"x","k":"circuito|día|hora","v":1|0|null}   justo antes de esa sesión cambian las caretas (los números pasan a ser otros karts) /
+                                   no cambian / lo decide la app con los tiempos
   {"o":"p","p":"data/descartadas/<circuito>/<día>/<archivo>.json"}   recuperar una sesión que no se guardó
 """
 from __future__ import annotations
@@ -62,7 +64,7 @@ def load() -> dict:
     except Exception:
         d = {}
     for k, v in (('unir', {}), ('quitar', []), ('mojado', {}), ('distintos', []), ('lastre', {}), ('vref', {}), ('karts', {}),
-                 ('grabar', {}), ('cuenta', {})):
+                 ('grabar', {}), ('cuenta', {}), ('caretas', {})):
         d.setdefault(k, v)
     return d
 
@@ -181,13 +183,13 @@ def apply_op(d: dict, o: dict) -> None:
             d['grabar'].setdefault('circ', {})[c] = v
         if isinstance(dias, list) and all(_entero(x, *range(1, 8)) for x in dias):
             d['grabar']['dias'] = sorted(set(dias))
-    elif t == 'c':
-        k = str(o.get('k') or '')
+    elif t in ('c', 'x'):
+        k, donde = str(o.get('k') or ''), d['cuenta' if t == 'c' else 'caretas']
         if MOJ_RE.match(k):
             if _entero(o.get('v'), 0, 1):
-                d['cuenta'][k] = o['v']
+                donde[k] = o['v']
             else:
-                d['cuenta'].pop(k, None)
+                donde.pop(k, None)
     elif t == 'p':
         recuperar(str(o.get('p') or ''))
     elif t == 'k':
@@ -243,8 +245,9 @@ def dump(d: dict) -> str:
         out['karts'] = {k: dict(sorted(v.items())) for k, v in sorted(d['karts'].items())}
     if d.get('grabar'):
         out['grabar'] = {k: dict(sorted(v.items())) if k == 'circ' else v for k, v in sorted(d['grabar'].items())}
-    if d.get('cuenta'):
-        out['cuenta'] = dict(sorted(d['cuenta'].items()))
+    for k in ('cuenta', 'caretas'):
+        if d.get(k):
+            out[k] = dict(sorted(d[k].items()))
     if d.get('tema'):
         out['tema'] = d['tema']
     if d.get('_ultimo'):

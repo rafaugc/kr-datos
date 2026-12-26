@@ -279,3 +279,26 @@ r46c2|sf| ⏎ r46c6|tn|1:03.670 ⏎ r46c9|in|10 ⏎ r46|*|| ⏎
  ⏎ 
  ⏎ 
  ⏎ 
+ ⏎ 
+light|lg| ⏎ 
+com||<p><b>17:44</b><span data-flag="green"></span>Start</p> ⏎ r49c2|sr| ⏎ r49|*|| ⏎ dyn1|countdown|600638 ⏎ 
+r52c2|sr| ⏎ r52|*|| ⏎ 
+r50c2|sr| ⏎ 
+r50|*|| ⏎ 
+r49c2|in| ⏎ 
+r51c2|sr| ⏎ r52c2|in| ⏎ r51|*|| ⏎ 
+r53c2|sr| ⏎ 
+r53|*|| ⏎ 
+r50c2|in| ⏎ 
+r51c2|in| ⏎ 
+r53c2|in| ⏎ 
+dyn1|countdown|570488 ⏎ 
+r49c1|gs| ⏎ r49c2|su| ⏎ r49c3||1 ⏎ r49c6|tb|55.116 ⏎ r49c7|ib|55.116 ⏎ r49c9|in|1 ⏎ r49|*|55116| ⏎ 
+r49c1|gf| ⏎ r52c1|gl| ⏎ r52c2|su| ⏎ r52c3||2 ⏎ r52c6|ti|55.436 ⏎ r52c7|ib|55.436 ⏎ r52c8|in|0.320 ⏎ r52c9|in|1 ⏎ r50|#|3 ⏎ r51|#|4 ⏎ r52|*|55436| ⏎ r52|#|2 ⏎ 
+dyn1|countdown|540373 ⏎ 
+r49c2|in| ⏎ 
+r52c2|in| ⏎ 
+r50c1|gs| ⏎ r50c2|su| ⏎ r50c3||3 ⏎ r50c6|ti|1:00.343 ⏎ r50c7|ib|1:00.343 ⏎ r50c8|in|5.227 ⏎ r50c9|in|1 ⏎ r50|*|60343| ⏎ 
+r53c1|gs| ⏎ 
+r53c2|su| ⏎ r53c3||3 ⏎ r53c6|ti|57.009 ⏎ r53c7|ib|57.009 ⏎ r53c8|in|1.893 ⏎ r53c9|in|1 ⏎ r50c2|sr| ⏎ r50c3||4 ⏎ r50|#|4 ⏎ r51|#|5 ⏎ r53|*|57009| ⏎ r53|#|3 ⏎ 
+r51c2|su| ⏎ r51c3||5 ⏎ r51c6|ti|1:02.981 ⏎ r51c7|ib|1:02.981 ⏎ r51c8|in|7.865 ⏎ r51c9|in|1 ⏎ r51|*|62981| ⏎ 

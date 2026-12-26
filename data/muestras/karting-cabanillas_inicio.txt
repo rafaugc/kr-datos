@@ -234,3 +234,35 @@ r46c2|in| ⏎
 r40c2|in| ⏎ 
 r43c2|in| ⏎ 
 dyn1|countdown|59361 ⏎ 
+r39c2|sr| ⏎ r39c6|tn|56.267 ⏎ r39c9|in|10 ⏎ r39|*|51145| ⏎ 
+r42c2|sr| ⏎ 
+r42c6|tn|53.117 ⏎ r42c9|in|8 ⏎ r42|*|52742| ⏎ 
+r39c2|in| ⏎ 
+r41c2|sr| ⏎ r41c6|tn|54.161 ⏎ r41c9|in|10 ⏎ r41|*|53110| ⏎ 
+r48c2|sr| ⏎ r48c6|tn|56.220 ⏎ r48c9|in|9 ⏎ r48|*|55954| ⏎ 
+r42c2|in| ⏎ 
+r41c2|in| ⏎ 
+r48c2|in| ⏎ 
+dyn1|countdown|29213 ⏎ 
+r38c2|sr| ⏎ 
+r38c6|ti|51.607 ⏎ r38c7|ib|51.607 ⏎ r38c8|in|0.638 ⏎ r38c9|in|10 ⏎ r38|*|51607| ⏎ 
+r40c2|sr| ⏎ r40c6|tn|51.687 ⏎ r40c9|in|11 ⏎ r40|*|51402| ⏎ 
+r47c2|sr| ⏎ r47c6|tn|59.256 ⏎ r47c9|in|9 ⏎ r47|*|59223| ⏎ 
+r38c2|in| ⏎ 
+r40c2|in| ⏎ 
+r43c2|sr| ⏎ 
+r43c6|tn|1:00.622 ⏎ r43c9|in|10 ⏎ r46c2|sr| ⏎ r46c6|tn|1:04.462 ⏎ r46c9|in|9 ⏎ r43|*|55554| ⏎ r46|*|62637| ⏎ 
+r47c2|in| ⏎ 
+r46c2|in| ⏎ r43c2|in| ⏎ 
+light|lf| ⏎ com||<p><b>17:29</b><span data-flag="chequered"></span>Llegada</p><p><b>17:19</b><span data-flag="green"></span>Start</p> ⏎ dyn1|text| ⏎ r39c2|sf| ⏎ r39c6|tb|50.964 ⏎ r39c7|ib|50.964 ⏎ r39c9|in|11 ⏎ r40c8|in|0.152 ⏎ r38c8|in|0.643 ⏎ r42c8|in|1.398 ⏎ r43c8|in|1.873 ⏎ r41c8|in|2.146 ⏎ r48c8|in|3.841 ⏎ r47c8|in|8.226 ⏎ r46c8|in|11.279 ⏎ r39|*|| ⏎ 
+r42c2|sf| ⏎ r42c6|tn|53.997 ⏎ r42c9|in|9 ⏎ r42|*|| ⏎ 
+r41c2|sf| ⏎ 
+r41c6|ti|53.065 ⏎ r41c7|ib|53.065 ⏎ r41c8|in|2.101 ⏎ r41c9|in|11 ⏎ r41|*|| ⏎ 
+r48c2|sf| ⏎ r48c6|ti|54.642 ⏎ r48c7|ib|54.642 ⏎ r48c8|in|3.678 ⏎ r48c9|in|10 ⏎ r48|*|| ⏎ 
+r38c2|sf| ⏎ r38c6|ti|51.345 ⏎ r38c7|ib|51.345 ⏎ r38c8|in|0.381 ⏎ r38c9|in|11 ⏎ r38|*|| ⏎ 
+r40c1|gf| ⏎ 
+r40c2|sf| ⏎ r40c3||1 ⏎ r40c6|tb|50.755 ⏎ r40c7|ib|50.755 ⏎ r40c8|in| ⏎ r40c9|in|12 ⏎ r39c1|gm| ⏎ r39c3||2 ⏎ r39c6|ti|50.964 ⏎ r39c8|in|0.209 ⏎ r38c8|in|0.590 ⏎ r42c1|gs| ⏎ r42c8|in|1.607 ⏎ r43c1|gf| ⏎ r43c8|in|2.082 ⏎ r41c1|gl| ⏎ r41c8|in|2.310 ⏎ r48c8|in|3.887 ⏎ r47c8|in|8.435 ⏎ r46c8|in|11.488 ⏎ r39|#|2 ⏎ r40|*|| ⏎ r40|#|1 ⏎ 
+r47c2|sf| ⏎ 
+r47c6|ti|58.818 ⏎ r47c7|ib|58.818 ⏎ r47c8|in|8.063 ⏎ r47c9|in|10 ⏎ r47|*|| ⏎ 
+r43c2|sf| ⏎ r43c3||4 ⏎ r43c6|ti|52.093 ⏎ r43c7|ib|52.093 ⏎ r43c8|in|1.338 ⏎ r43c9|in|11 ⏎ r42c1|gl| ⏎ r42c3||5 ⏎ r41c1|gs| ⏎ r42|#|5 ⏎ r43|*|| ⏎ r43|#|4 ⏎ 
+r46c2|sf| ⏎ r46c6|tn|1:03.670 ⏎ r46c9|in|10 ⏎ r46|*|| ⏎ 

@@ -184,3 +184,19 @@ r114c7|| ⏎ r114c8|| ⏎ r114|*i1|35051 ⏎
 r70c7|tn|36.262 ⏎ r70|*i2|20678 ⏎ 
 dyn1|count|633063 ⏎ 
 r71c7|tn|38.790 ⏎ r71|*i2|23467 ⏎ 
+r112c7|ti|34.689 ⏎ r112|*i2|21850 ⏎ 
+r113c7|tn|35.277 ⏎ r113|*i2|21863 ⏎ 
+r69c7|tn|44.411 ⏎ r69|*i2|22359 ⏎ 
+r114c7|tn|35.560 ⏎ r114|*i2|21941 ⏎ 
+dyn1|count|663003 ⏎ 
+r74c2|ss| ⏎ 
+r74c6|ib|24.568 ⏎ r74c7|ib|31.177 ⏎ r74c8|ib|19.697 ⏎ 
+r75c2|ss| ⏎ r75c6|ib|24.331 ⏎ r75c7|ib|31.585 ⏎ r75c8|ib|20.254 ⏎ 
+light|lf| ⏎ 
+com||<p><b>12:09</b><span data-flag="chequered"></span>Llegada</p> ⏎ r74c2|sf| ⏎ r75c2|sf| ⏎ dyn1|text| ⏎ 
+r76c2|sf| ⏎ r76c6|ib|24.697 ⏎ r76c7|ib|31.606 ⏎ r76c8|ib|20.111 ⏎ 
+r66c2|sf| ⏎ 
+r66c6|ib|26.829 ⏎ r66c7|ib|34.887 ⏎ r66c8|ib|21.243 ⏎ r78c2|sf| ⏎ r78c6|ib|26.970 ⏎ r78c7|ib|35.240 ⏎ r78c8|ib|21.206 ⏎ 
+init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#0000FF !important; color:#FFFFFF !important; ⏎ css|no2|border-bottom-color:#FF0000 !important; color:#FFFFFF !important; ⏎ css|no3|border-bottom-color:#FFFF00 !important; color:#000000 !important; ⏎ css|no4|border-bottom-color:#FFFF00 !important; color:#000000 !important; ⏎ css|no5|border-bottom-color:#E67300 !important; color:#FFFFFF !important; ⏎ css|no8|border-bottom-color:#FFB062 !important; color:#000000 !important; ⏎ css|no9|border-bottom-color:#FFFF00 !important; color:#000000 !important; ⏎ css|no10|border-bottom-color:#59FF83 !important; color:#000000 !important; ⏎ css|no6|border-bottom-color:#00FF00 !important; color:#000000 !important; ⏎ css|no7|border-bottom-color:#000000 !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1|| ⏎ title2||KART PRIVADO ⏎ dyn1|count|1260 ⏎ light|lg| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Karting Campillos ⏎ com|| ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="18" data-min="16">Piloto</td><td data-id="c6" data-type="s1" data-pr="3" data-width="10" data-min="6">S1</td><td data-id="c7" data-type="s2" data-pr="3" data-width="10" data-min="6">S2</td><td data-id="c8" data-type="s3" data-pr="3" data-width="12" data-min="6">S3</td><td data-id="c9" data-type="llp" data-pr="2" data-width="10" data-min="7">Última vuelta</td><td data-id="c10" data-type="blp" data-pr="1" data-width="10" data-min="7">Mejor vuelta</td><td data-id="c11" data-type="gap" data-pr="4" data-width="10" data-min="7">Gap</td><td data-id="c12" data-type="int" data-pr="5" data-width="10" data-min="7">Interv.</td><td data-id="c13" data-type="tlp" data-pr="5" data-width="6" data-min="4">Vueltas</td></tr></tbody> ⏎ msg|| ⏎ 
+dyn1|count|31259 ⏎ 
+dyn1|count|61266 ⏎ 

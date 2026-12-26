@@ -502,3 +502,14 @@ r26c2|in| ⏎
 r11c2|sr| ⏎ r11c6|tn|59.263 ⏎ r11c9|in|9 ⏎ r11|*|50598| ⏎ 
 dyn1|countdown|65638 ⏎ 
 r11c2|in| ⏎ 
+r26c2|sr| ⏎ 
+r26c6|tn|58.822 ⏎ r26c9|in|8 ⏎ r26|*|58783| ⏎ 
+dyn1|countdown|35609 ⏎ 
+r26c2|in| ⏎ 
+r11c2|sr| ⏎ r11c6|tn|50.787 ⏎ r11c9|in|10 ⏎ r11|*|50717| ⏎ 
+r11c2|in| ⏎ 
+dyn1|countdown|5515 ⏎ 
+light|lf| ⏎ 
+com||<p><b>13:35</b><span data-flag="chequered"></span>Llegada</p><p><b>13:25</b><span data-flag="green"></span>Start</p> ⏎ r29c2|sf| ⏎ dyn1|text| ⏎ 
+r26c2|sf| ⏎ r26c6|ti|58.117 ⏎ r26c7|ib|58.117 ⏎ r26c8|in|7.963 ⏎ r26c9|in|9 ⏎ r26|*|| ⏎ 
+r11c2|sf| ⏎ r11c6|tn|50.996 ⏎ r11c9|in|11 ⏎ r11|*|| ⏎ 

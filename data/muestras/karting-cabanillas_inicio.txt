@@ -392,3 +392,54 @@ r52c2|sr| ⏎ r52c6|ti|50.848 ⏎ r52c7|ib|50.848 ⏎ r52c8|in|0.894 ⏎ r52c9|i
 dyn1|countdown|179792 ⏎ 
 r49c2|in| ⏎ 
 r52c2|in| ⏎ 
+r53c2|sr| ⏎ r53c6|ti|51.892 ⏎ r53c7|ib|51.892 ⏎ r53c8|in|1.938 ⏎ r53c9|in|8 ⏎ r53|*|51892| ⏎ 
+r50c2|sr| ⏎ 
+r50c6|tn|54.372 ⏎ r50c9|in|8 ⏎ r50|*|53258| ⏎ 
+r53c2|in| ⏎ 
+dyn1|countdown|149781 ⏎ 
+r50c2|in| ⏎ 
+r51c2|sr| ⏎ r51c6|tn|53.578 ⏎ r51c9|in|8 ⏎ r51|*|53245| ⏎ 
+r49c1|gs| ⏎ 
+r49c2|sr| ⏎ r49c6|tb|49.834 ⏎ r49c7|ib|49.834 ⏎ r49c9|in|9 ⏎ r52c1|gs| ⏎ r52c8|in|1.014 ⏎ r53c8|in|2.058 ⏎ r50c8|in|3.139 ⏎ r51c8|in|3.411 ⏎ r49|*|49834| ⏎ 
+r51c2|in| ⏎ 
+r52c2|sr| ⏎ 
+r52c6|tn|51.567 ⏎ r52c9|in|9 ⏎ r52|*|50848| ⏎ 
+r49c2|in| ⏎ 
+r52c2|in| ⏎ 
+dyn1|countdown|119651 ⏎ 
+r53c2|sr| ⏎ r53c6|ti|51.871 ⏎ r53c7|ib|51.871 ⏎ r53c8|in|2.037 ⏎ r53c9|in|9 ⏎ r53|*|51871| ⏎ 
+r53c2|in| ⏎ 
+r50c2|sr| ⏎ 
+r50c6|tn|54.312 ⏎ r50c9|in|9 ⏎ r50|*|53804| ⏎ 
+r53c1|gf| ⏎ 
+r51c2|su| ⏎ r51c3||4 ⏎ r51c6|ti|52.488 ⏎ r51c7|ib|52.488 ⏎ r51c8|in|2.654 ⏎ r51c9|in|9 ⏎ r50c1|gs| ⏎ r50c3||5 ⏎ r50|#|5 ⏎ r51|*|52488| ⏎ r51|#|4 ⏎ 
+dyn1|countdown|89584 ⏎ 
+r50c2|in| ⏎ 
+r49c2|sr| ⏎ 
+r49c6|tb|49.767 ⏎ r49c7|ib|49.767 ⏎ r49c9|in|10 ⏎ r52c8|in|1.081 ⏎ r53c8|in|2.104 ⏎ r51c8|in|2.721 ⏎ r50c8|in|3.206 ⏎ r49|*|49767| ⏎ 
+r52c2|sr| ⏎ 
+r52c6|tn|51.005 ⏎ r52c9|in|10 ⏎ r52|*|50927| ⏎ 
+r51c2|in| ⏎ 
+r49c2|in| ⏎ 
+r52c2|in| ⏎ 
+dyn1|countdown|59580 ⏎ 
+r53c2|sr| ⏎ 
+r53c6|tn|51.874 ⏎ r53c9|in|10 ⏎ r53|*|51871| ⏎ 
+r53c2|in| ⏎ 
+r50c2|sr| ⏎ r50c6|ti|52.917 ⏎ r50c7|ib|52.917 ⏎ r50c8|in|3.150 ⏎ r50c9|in|10 ⏎ r50|*|52917| ⏎ 
+r51c2|sr| ⏎ r51c6|ti|52.173 ⏎ r51c7|ib|52.173 ⏎ r51c8|in|2.406 ⏎ r51c9|in|10 ⏎ r51|*|52173| ⏎ 
+r49c2|sr| ⏎ r49c6|tn|50.022 ⏎ r49c9|in|11 ⏎ r49|*|49767| ⏎ 
+r50c2|in| ⏎ 
+r52c2|sr| ⏎ 
+r52c6|tn|51.286 ⏎ r52c9|in|11 ⏎ r52|*|50961| ⏎ 
+dyn1|countdown|29448 ⏎ 
+r51c2|in| ⏎ 
+r49c2|in| ⏎ 
+r52c2|in| ⏎ 
+r53c2|sr| ⏎ 
+r53c6|tn|51.900 ⏎ r53c9|in|11 ⏎ r53|*|51872| ⏎ 
+light|lf| ⏎ com||<p><b>17:54</b><span data-flag="chequered"></span>Llegada</p><p><b>17:44</b><span data-flag="green"></span>Start</p> ⏎ dyn1|text| ⏎ 
+r53c2|in| ⏎ 
+r50c2|sf| ⏎ r50c6|tn|53.870 ⏎ r50c9|in|11 ⏎ r50|*|| ⏎ 
+r51c1|gf| ⏎ 
+r51c2|sf| ⏎ r51c3||3 ⏎ r51c6|ti|51.831 ⏎ r51c7|ib|51.831 ⏎ r51c8|in|2.064 ⏎ r51c9|in|11 ⏎ r53c1|gl| ⏎ r53c3||4 ⏎ r51|*|| ⏎ r51|#|3 ⏎ r53|#|4 ⏎ r49c2|sf| ⏎ r49c6|tn|50.806 ⏎ r49c9|in|12 ⏎ r49|*|| ⏎ 

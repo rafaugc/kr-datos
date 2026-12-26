@@ -11,3 +11,17 @@ init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#FF8000 !important; color
  ⏎ 
  ⏎ 
  ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 
+light|lg| ⏎ com||<p><b>14:28</b><span data-flag="green"></span>Start</p> ⏎ r21c2|sr| ⏎ r21|*|| ⏎ dyn1|countdown|600355 ⏎ 
+r24c2|sr| ⏎ r24|*|| ⏎ 
+r22c2|sr| ⏎ 
+r22|*|| ⏎ 
+r21c2|in| ⏎ 
+r23c2|sr| ⏎ 
+r23|*|| ⏎ 
+r24c2|in| ⏎ 
+r22c2|in| ⏎ 
+r23c2|in| ⏎ 
+dyn1|countdown|570301 ⏎ 

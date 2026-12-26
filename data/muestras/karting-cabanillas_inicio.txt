@@ -133,3 +133,18 @@ r22c2|in| ⏎
 dyn1|countdown|39028 ⏎ 
 r23c2|sr| ⏎ r23c6|tn|54.861 ⏎ r23c9|in|10 ⏎ r23|*|54496| ⏎ 
 r23c2|in| ⏎ 
+dyn1|countdown|9029 ⏎ 
+r24c2|sr| ⏎ r24c6|tn|1:00.889 ⏎ r24c9|in|10 ⏎ r24|*|58720| ⏎ 
+r22c2|sr| ⏎ r22c6|tn|54.477 ⏎ r22c9|in|10 ⏎ r22|*|53978| ⏎ 
+light|lf| ⏎ com||<p><b>14:38</b><span data-flag="chequered"></span>Llegada</p><p><b>14:28</b><span data-flag="green"></span>Start</p> ⏎ r32c2|sf| ⏎ 
+dyn1|text| ⏎ 
+r24c2|in| ⏎ 
+r22c2|in| ⏎ 
+r23c2|sf| ⏎ 
+r23c6|tn|55.506 ⏎ r23c9|in|11 ⏎ r23|*|| ⏎ 
+r21c2|sf| ⏎ 
+r21c6|tn|1:37.915 ⏎ r21c9|in|10 ⏎ r21|*|| ⏎ 
+r24c2|sf| ⏎ 
+r24c6|tn|59.819 ⏎ r24c9|in|11 ⏎ r24|*|| ⏎ 
+r22c2|sf| ⏎ r22c6|tn|54.797 ⏎ r22c9|in|11 ⏎ r22|*|| ⏎ 
+ ⏎ 

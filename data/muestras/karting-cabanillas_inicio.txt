@@ -421,3 +421,6 @@ dyn1|countdown|12496 ⏎
 light|lf| ⏎ 
 com||<p><b>13:10</b><span data-flag="chequered"></span>Llegada</p><p><b>13:00</b><span data-flag="green"></span>Start</p> ⏎ r18c2|sf| ⏎ r27c2|sf| ⏎ dyn1|text| ⏎ 
 r28c2|sf| ⏎ r28c6|ti|57.464 ⏎ r28c7|ib|57.464 ⏎ r28c8|in|35.293 ⏎ r28c9|in|9 ⏎ r28|*|| ⏎ 
+r20c2|sf| ⏎ r20c6|tn|1:04.130 ⏎ r20c9|in|10 ⏎ r20|*|| ⏎ 
+r17c2|sf| ⏎ r17c6|tn|1:23.028 ⏎ r17c9|in|8 ⏎ r17|*|| ⏎ 
+ ⏎ 

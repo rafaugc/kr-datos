@@ -337,3 +337,38 @@ r6469c2|ss| ⏎
  ⏎ 
 r6487c2|ss| ⏎ 
 r6488c2|ss| ⏎ 
+r6413c2|ss| ⏎ 
+r6486c2|ss| ⏎ 
+light|lg| ⏎ com||<p><b>21:53</b><span data-flag="green"></span>Start</p><p><b>21:50</b><span data-flag="green"></span>Start</p><p><b>21:50</b><span data-flag="green"></span>Start</p><p><b>21:50</b><span data-flag="green"></span>Start</p><p><b>21:50</b><span data-flag="green"></span>Start</p> ⏎ 
+r6418|*|| ⏎ 
+light|lr| ⏎ 
+light|lg| ⏎ 
+com||<p><b>21:54</b><span data-flag="green"></span>Start</p><p><b>21:53</b><span data-flag="green"></span>Start</p><p><b>21:50</b><span data-flag="green"></span>Start</p><p><b>21:50</b><span data-flag="green"></span>Start</p><p><b>21:50</b><span data-flag="green"></span>Start</p><p><b>21:50</b><span data-flag="green"></span>Start</p> ⏎ 
+r6418|*|| ⏎ 
+r6418|*|| ⏎ 
+r6477|*|| ⏎ 
+r6417|*|| ⏎ r6420|*|| ⏎ 
+r6480|*|| ⏎ 
+r6472|*|| ⏎ 
+r6423|*|| ⏎ 
+r6483|*|| ⏎ 
+r6471c2|in| ⏎ r6471|*|| ⏎ 
+r6478c2|in| ⏎ 
+r6479c2|in| ⏎ r6410|*|| ⏎ r6478|*|| ⏎ r6479|*|| ⏎ 
+r6474c2|in| ⏎ 
+r6474|*|| ⏎ r6408c2|in| ⏎ r6408|*|| ⏎ 
+r6421c2|in| ⏎ r6421|*|| ⏎ 
+r6416c2|in| ⏎ r6416|*|| ⏎ 
+r6491c2|in| ⏎ r6484c2|in| ⏎ r6481c2|in| ⏎ r6491|*|| ⏎ r6484|*|| ⏎ r6481|*|| ⏎ 
+r6492c2|in| ⏎ 
+r6492|*|| ⏎ r6490c2|in| ⏎ r6490|*|| ⏎ 
+r6475c2|in| ⏎ 
+r6475|*|| ⏎ r6482c2|in| ⏎ r6482|*|| ⏎ r6470c2|in| ⏎ r6470|*|| ⏎ 
+r6469c2|in| ⏎ r6469|*|| ⏎ 
+r6473c2|in| ⏎ 
+r6487c2|in| ⏎ r6473|*|| ⏎ r6487|*|| ⏎ 
+r6413c2|in| ⏎ 
+r6413|*|| ⏎ r6486c2|in| ⏎ 
+r6486|*|| ⏎ 
+r6488c2|in| ⏎ r6488|*|| ⏎ r6489|*|| ⏎ 
+dyn1|text|Vuelta 1/10 ⏎ r6418c1|gs| ⏎ r6418c2|sr| ⏎ r6418c3||1 ⏎ r6418c6|tb|1:02.909 ⏎ r6418c7|in|Vuelta 1 ⏎ r6418c8|tb|1:02.909 ⏎ r6418|*|62909| ⏎ msg||Mejor vuelta : CHICHARRO BAEZ Oscar Luis - 1:02.909 (54.36 Km/h) ⏎ 

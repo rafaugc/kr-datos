@@ -474,3 +474,92 @@ r10c10|to|2:04. ⏎
 r7c10|to|2:09. ⏎ 
 r10c10|to|2:05. ⏎ 
 r7c10|to|2:10. ⏎ 
+r10c10|to|2:06. ⏎ 
+r7c10|to|2:11. ⏎ 
+r10c10|to|2:07. ⏎ 
+r7c10|to|2:12. ⏎ 
+r10c10|to|2:08. ⏎ 
+r7c10|to|2:13. ⏎ 
+r4c1|sr| ⏎ 
+r4c5|ti|33.694 ⏎ r4c6|ib|33.694 ⏎ r4c7|in|0.755 ⏎ r4c8|in|6 ⏎ r4|*|33694| ⏎ 
+r10c10|to|2:09. ⏎ 
+r7c10|to|2:14. ⏎ 
+r10c10|to|2:10. ⏎ 
+r7c10|to|2:15. ⏎ 
+r10c10|to|2:11. ⏎ 
+r10c1|so| ⏎ r10|*out|0 ⏎ 
+r7c10|to|2:16. ⏎ 
+r3c1|in| ⏎ 
+r7c10|to|2:17. ⏎ 
+r2c1|in| ⏎ 
+r7c10|to|2:18. ⏎ 
+r7c10|to|2:19. ⏎ 
+r7c1|so| ⏎ 
+r7c10|to|2:20. ⏎ r7|*out|0 ⏎ 
+r5c1|sr| ⏎ r5c5|ti|35.160 ⏎ r5c6|ib|35.160 ⏎ r5c7|in|2.221 ⏎ r5c8|in|6 ⏎ r5|*|35160| ⏎ 
+r4c1|in| ⏎ 
+r6c1|su| ⏎ 
+r6c2||5 ⏎ r6c5|ti|35.287 ⏎ r6c6|ib|35.287 ⏎ r6c7|in|2.348 ⏎ r6c8|in|6 ⏎ r7c2||6 ⏎ r6|*|35287| ⏎ r6|#|5 ⏎ r7|#|6 ⏎ 
+dyn1|countdown|962562 ⏎ 
+r9c1|sr| ⏎ r9c5|ti|35.575 ⏎ r9c6|ib|35.575 ⏎ r9c7|in|2.636 ⏎ r9c8|in|6 ⏎ r9|*|35575| ⏎ 
+r8c1|sr| ⏎ r8c5|ti|35.892 ⏎ r8c6|ib|35.892 ⏎ r8c7|in|2.953 ⏎ r8c8|in|6 ⏎ r8|*|35892| ⏎ 
+r1c1|sr| ⏎ r1c5|ti|35.953 ⏎ r1c6|ib|35.953 ⏎ r1c7|in|3.014 ⏎ r1c8|in|6 ⏎ r1|*|35953| ⏎ 
+r5c1|in| ⏎ 
+r6c1|in| ⏎ 
+r9c1|in| ⏎ 
+r8c1|in| ⏎ 
+r3c1|sr| ⏎ 
+r3c5|tb|32.853 ⏎ r3c6|ib|32.853 ⏎ r3c8|in|7 ⏎ r2c7|in|0.401 ⏎ r4c7|in|0.841 ⏎ r5c7|in|2.307 ⏎ r6c7|in|2.434 ⏎ r7c7|in|2.495 ⏎ r9c7|in|2.722 ⏎ r8c7|in|3.039 ⏎ r1c7|in|3.100 ⏎ r10c7|in|4.160 ⏎ r3|*|32853| ⏎ 
+r1c1|in| ⏎ 
+r2c1|sr| ⏎ r2c5|ti|33.226 ⏎ r2c6|ib|33.226 ⏎ r2c7|in|0.373 ⏎ r2c8|in|7 ⏎ r2|*|33226| ⏎ 
+r4c1|si| ⏎ r4c9|in|1 ⏎ r4c10|to|00. ⏎ r4|*in|0 ⏎ 
+r2c10|in|0:04 ⏎ 
+r3c10|in|0:04 ⏎ 
+r4c10|to|01. ⏎ 
+r4c10|to|02. ⏎ 
+r4c10|to|03. ⏎ 
+r3c1|in| ⏎ 
+r4c10|to|04. ⏎ r10c1|sr| ⏎ 
+r10c5|tn|3:20.966 ⏎ r10c8|in|2 ⏎ r10c10|in|0:00 ⏎ r10|*|37013| ⏎ r5c10|in|0:04 ⏎ 
+r2c1|in| ⏎ 
+r6c10|in|0:04 ⏎ 
+r4c10|to|05. ⏎ 
+r8c10|in|0:04 ⏎ 
+r9c10|in|0:04 ⏎ 
+r4c10|to|06. ⏎ 
+r4c10|to|07. ⏎ r1c10|in|0:04 ⏎ 
+r4c10|to|08. ⏎ 
+r4c10|to|09. ⏎ 
+dyn1|countdown|932415 ⏎ 
+r4c10|to|10. ⏎ r5c1|si| ⏎ r5c9|in|1 ⏎ r5c10|to|00. ⏎ r5|*in|0 ⏎ 
+r4c10|to|11. ⏎ 
+r5c10|to|01. ⏎ 
+r7c1|sr| ⏎ r7c5|tn|3:31.463 ⏎ r7c8|in|2 ⏎ r7c10|in|0:00 ⏎ r7|*|35348| ⏎ 
+r4c10|to|12. ⏎ 
+r5c10|to|02. ⏎ 
+r4c10|to|13. ⏎ 
+r5c10|to|03. ⏎ 
+r6c1|sr| ⏎ 
+r6c5|ti|35.265 ⏎ r6c6|ib|35.265 ⏎ r6c7|in|2.412 ⏎ r6c8|in|7 ⏎ r6|*|35265| ⏎ 
+r4c10|to|14. ⏎ 
+r10c1|in| ⏎ 
+r5c10|to|04. ⏎ 
+r4c10|to|15. ⏎ 
+r5c10|to|05. ⏎ 
+r4c10|to|16. ⏎ 
+r5c10|to|06. ⏎ 
+r4c10|to|17. ⏎ 
+r5c10|to|07. ⏎ 
+r4c10|to|18. ⏎ 
+r5c10|to|08. ⏎ 
+r4c10|to|19. ⏎ 
+r5c10|to|09. ⏎ 
+r4c10|to|20. ⏎ 
+r5c10|to|10. ⏎ 
+r4c10|to|21. ⏎ 
+r5c10|to|11. ⏎ 
+r7c1|in| ⏎ 
+r4c10|to|22. ⏎ 
+light|lr| ⏎ 
+r1c2|| ⏎ r1c5|| ⏎ r1c6|ib| ⏎ r1c7|in| ⏎ r1c8|in| ⏎ r1c10|in| ⏎ r2c2|| ⏎ r2c5|| ⏎ r2c6|ib| ⏎ r2c7|in| ⏎ r2c8|in| ⏎ r2c10|in| ⏎ r3c2|| ⏎ r3c5|| ⏎ r3c6|ib| ⏎ r3c8|in| ⏎ r3c10|in| ⏎ r4c1|in| ⏎ r4c2|| ⏎ r4c5|| ⏎ r4c6|ib| ⏎ r4c7|in| ⏎ r4c8|in| ⏎ r4c9|in| ⏎ r4c10|in| ⏎ r5c1|in| ⏎ r5c2|| ⏎ r5c5|| ⏎ r5c6|ib| ⏎ r5c7|in| ⏎ r5c8|in| ⏎ r5c9|in| ⏎ r5c10|in| ⏎ r6c1|in| ⏎ r6c2|| ⏎ r6c5|| ⏎ r6c6|ib| ⏎ r6c7|in| ⏎ r6c8|in| ⏎ r6c10|in| ⏎ r7c2|| ⏎ r7c5|| ⏎ r7c6|ib| ⏎ r7c7|in| ⏎ r7c8|in| ⏎ r7c9|in| ⏎ r7c10|in| ⏎ r8c2|| ⏎ r8c5|| ⏎ r8c6|ib| ⏎ r8c7|in| ⏎ r8c8|in| ⏎ r8c10|in| ⏎ r9c2|| ⏎ r9c5|| ⏎ r9c6|ib| ⏎ r9c7|in| ⏎ r9c8|in| ⏎ r9c10|in| ⏎ r10c2|| ⏎ r10c5|| ⏎ r10c6|ib| ⏎ r10c7|in| ⏎ r10c8|in| ⏎ r10c9|in| ⏎ r10c10|in| ⏎ r1|#|1 ⏎ r3|#|3 ⏎ r4|#|4 ⏎ r5|#|5 ⏎ r6|#|6 ⏎ r7|#|7 ⏎ r9|#|9 ⏎ 
+dyn1|text|00:20:00 ⏎ 

@@ -311,3 +311,29 @@ r6487|*out|0 ⏎
 r6491c2|ss| ⏎ 
 r6484c2|ss| ⏎ 
 r6488c2|so| ⏎ r6488|*out|0 ⏎ 
+r6481c2|ss| ⏎ 
+r6413c2|so| ⏎ r6413|*out|0 ⏎ 
+r6486c2|so| ⏎ r6486|*out|0 ⏎ 
+r6492c2|ss| ⏎ 
+r6490c2|ss| ⏎ 
+light|lg| ⏎ com||<p><b>21:50</b><span data-flag="green"></span>Start</p> ⏎ r6418|*|| ⏎ 
+r6489c2|so| ⏎ r6489|*out|0 ⏎ 
+r6477|*|| ⏎ 
+r6475c2|ss| ⏎ 
+light|lr| ⏎ 
+light|lg| ⏎ 
+com||<p><b>21:50</b><span data-flag="green"></span>Start</p><p><b>21:50</b><span data-flag="green"></span>Start</p> ⏎ r6489c2|in| ⏎ r6420|*|| ⏎ 
+r6417|*|| ⏎ 
+r6482c2|ss| ⏎ 
+light|lr| ⏎ 
+light|lg| ⏎ 
+com||<p><b>21:50</b><span data-flag="green"></span>Start</p><p><b>21:50</b><span data-flag="green"></span>Start</p><p><b>21:50</b><span data-flag="green"></span>Start</p> ⏎ r6470c2|ss| ⏎ r6472|*|| ⏎ 
+light|lr| ⏎ 
+light|lg| ⏎ 
+com||<p><b>21:50</b><span data-flag="green"></span>Start</p><p><b>21:50</b><span data-flag="green"></span>Start</p><p><b>21:50</b><span data-flag="green"></span>Start</p><p><b>21:50</b><span data-flag="green"></span>Start</p> ⏎ r6480|*|| ⏎ 
+r6473c2|ss| ⏎ 
+light|lr| ⏎ 
+r6469c2|ss| ⏎ 
+ ⏎ 
+r6487c2|ss| ⏎ 
+r6488c2|ss| ⏎ 

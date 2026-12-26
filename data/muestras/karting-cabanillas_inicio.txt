@@ -599,3 +599,59 @@ r48c2|su| ⏎ r48c3||8 ⏎ r48c6|ti|58.081 ⏎ r48c7|ib|58.081 ⏎ r48c8|in|7.55
 init|r| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#FF8000 !important; color:#FFFFFF !important; ⏎ css|no2|border-bottom-color:#0080FF !important; color:#FFFFFF !important; ⏎ css|no3|border-bottom-color:#80FFFF !important; color:#000000 !important; ⏎ css|no4|border-bottom-color:#000000 !important; color:#FFFFFF !important; ⏎ css|no5|border-bottom-color:#8000FF !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1|| ⏎ title2||Carrera 39 ⏎ dyn1|text|00:15:00 ⏎ light|lr| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Pista Principal (850m) ⏎ com|| ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="33" data-min="16">Piloto</td><td data-id="c6" data-type="llp" data-pr="2" data-width="23" data-min="7">Última vuelta</td><td data-id="c7" data-type="gap" data-pr="1" data-width="23" data-min="8">Gap</td><td data-id="c8" data-type="blp" data-pr="6" data-width="19" data-min="7">Mejor vuelta</td></tr><tr data-id="r57" data-pos="1"><td data-id="r57c1" class="in"></td><td data-id="r57c2" class="in"></td><td class="rk"><div><p data-id="r57c3" class=""></p></div></td><td class="no"><div data-id="r57c4" class="no1">16</div></td><td data-id="r57c5" class="dr">MARQUIÑOS</td><td data-id="r57c6" class=""></td><td data-id="r57c7" class="ib"></td><td data-id="r57c8" class="in"></td></tr><tr data-id="r58" data-pos="2"><td data-id="r58c1" class="in"></td><td data-id="r58c2" class="in"></td><td class="rk"><div><p data-id="r58c3" class=""></p></div></td><td class="no"><div data-id="r58c4" class="no1">8</div></td><td data-id="r58c5" class="dr">ELJULIUS</td><td data-id="r58c6" class=""></td><td data-id="r58c7" class="ib"></td><td data-id="r58c8" class="in"></td></tr><tr data-id="r56" data-pos="3"><td data-id="r56c1" class="in"></td><td data-id="r56c2" class="in"></td><td class="rk"><div><p data-id="r56c3" class=""></p></div></td><td class="no"><div data-id="r56c4" class="no1">7</div></td><td data-id="r56c5" class="dr">MATEODC21</td><td data-id="r56c6" class=""></td><td data-id="r56c7" class="ib"></td><td data-id="r56c8" class="in"></td></tr><tr data-id="r62" data-pos="4"><td data-id="r62c1" class="in"></td><td data-id="r62c2" class="in"></td><td class="rk"><div><p data-id="r62c3" class=""></p></div></td><td class="no"><div data-id="r62c4" class="no1">3</div></td><td data-id="r62c5" class="dr">SUPER DANI</td><td data-id="r62c6" class=""></td><td data-id="r62c7" class="ib"></td><td data-id="r62c8" class="in"></td></tr><tr data-id="r54" data-pos="5"><td data-id="r54c1" class="in"></td><td data-id="r54c2" class="in"></td><td class="rk"><div><p data-id="r54c3" class=""></p></div></td><td class="no"><div data-id="r54c4" class="no1">12</div></td><td data-id="r54c5" class="dr">TIBERIO</td><td data-id="r54c6" class=""></td><td data-id="r54c7" class="ib"></td><td data-id="r54c8" class="in"></td></tr><tr data-id="r61" data-pos="6"><td data-id="r61c1" class="in"></td><td data-id="r61c2" class="in"></td><td class="rk"><div><p data-id="r61c3" class=""></p></div></td><td class="no"><div data-id="r61c4" class="no1">15</div></td><td data-id="r61c5" class="dr">CHECO 79</td><td data-id="r61c6" class=""></td><td data-id="r61c7" class="ib"></td><td data-id="r61c8" class="in"></td></tr><tr data-id="r60" data-pos="7"><td data-id="r60c1" class="in"></td><td data-id="r60c2" class="in"></td><td class="rk"><div><p data-id="r60c3" class=""></p></div></td><td class="no"><div data-id="r60c4" class="no1">6</div></td><td data-id="r60c5" class="dr">JPABLO</td><td data-id="r60c6" class=""></td><td data-id="r60c7" class="ib"></td><td data-id="r60c8" class="in"></td></tr><tr data-id="r59" data-pos="8"><td data-id="r59c1" class="in"></td><td data-id="r59c2" class="in"></td><td class="rk"><div><p data-id="r59c3" class=""></p></div></td><td class="no"><div data-id="r59c4" class="no1">2</div></td><td data-id="r59c5" class="dr">SALOMÓN</td><td data-id="r59c6" class=""></td><td data-id="r59c7" class="ib"></td><td data-id="r59c8" class="in"></td></tr><tr data-id="r64" data-pos="9"><td data-id="r64c1" class="in"></td><td data-id="r64c2" class="in"></td><td class="rk"><div><p data-id="r64c3" class=""></p></div></td><td class="no"><div data-id="r64c4" class="no1">1</div></td><td data-id="r64c5" class="dr">MIGUELH</td><td data-id="r64c6" class=""></td><td data-id="r64c7" class="ib"></td><td data-id="r64c8" class="in"></td></tr><tr data-id="r63" data-pos="10"><td data-id="r63c1" class="in"></td><td data-id="r63c2" class="in"></td><td class="rk"><div><p data-id="r63c3" class=""></p></div></td><td class="no"><div data-id="r63c4" class="no1">11</div></td><td data-id="r63c5" class="dr">ANDRÉS ARENAS</td><td data-id="r63c6" class=""></td><td data-id="r63c7" class="ib"></td><td data-id="r63c8" class="in"></td></tr><tr data-id="r55" data-pos="11"><td data-id="r55c1" class="in"></td><td data-id="r55c2" class="in"></td><td class="rk"><div><p data-id="r55c3" class=""></p></div></td><td class="no"><div data-id="r55c4" class="no1">9</div></td><td data-id="r55c5" class="dr">KOSSMAR</td><td data-id="r55c6" class=""></td><td data-id="r55c7" class="ib"></td><td data-id="r55c8" class="in"></td></tr></tbody> ⏎ msg|| ⏎ 
  ⏎ 
  ⏎ 
+ ⏎ 
+light|lg| ⏎ com||<p><b>19:18</b><span data-flag="green"></span>Start</p> ⏎ r58|*|| ⏎ 
+dyn1|countdown|900456 ⏎ r57|*|| ⏎ 
+r56|*|| ⏎ 
+r62|*|| ⏎ 
+r54|*|| ⏎ 
+r61|*|| ⏎ 
+r60|*|| ⏎ 
+r59|*|| ⏎ 
+r64|*|| ⏎ 
+r63|*|| ⏎ 
+r55|*|| ⏎ 
+dyn1|countdown|870519 ⏎ 
+r58c1|gs| ⏎ r58c2|su| ⏎ r58c3||1 ⏎ r58c6|tb|57.608 ⏎ r58c7|in|Vuelta 1 ⏎ r58c8|tb|57.608 ⏎ r57|#|2 ⏎ r58|*|57608| ⏎ r58|#|1 ⏎ msg||Mejor vuelta : ELJULIUS - 57.608 (53.12 Km/h) ⏎ 
+r58c1|gf| ⏎ r58c6|ti|57.608 ⏎ r58c8|in|57.608 ⏎ r56c1|gl| ⏎ r56c2|su| ⏎ r56c3||2 ⏎ r56c6|tb|56.875 ⏎ r56c7|ib|0.251 ⏎ r56c8|tb|56.875 ⏎ r57|#|3 ⏎ r56|*|56875| ⏎ r56|#|2 ⏎ msg||Mejor vuelta : MATEODC21 - 56.875 (53.80 Km/h) ⏎ 
+dyn1|countdown|840406 ⏎ 
+r54c1|gs| ⏎ r54c2|su| ⏎ r54c3||3 ⏎ r54c6|ti|59.125 ⏎ r54c7|ib|3.005 ⏎ r54c8|in|59.125 ⏎ r57|#|4 ⏎ r62|#|5 ⏎ r54|*|59125| ⏎ r54|#|3 ⏎ 
+r61c1|gs| ⏎ r61c2|su| ⏎ r61c3||4 ⏎ r61c6|ti|1:00.104 ⏎ r61c7|ib|4.094 ⏎ r61c8|in|1:00.104 ⏎ r57|#|5 ⏎ r62|#|6 ⏎ r61|*|60104| ⏎ r61|#|4 ⏎ 
+r57c1|gs| ⏎ r57c2|sd| ⏎ r57c3||5 ⏎ r57c6|ti|1:03.214 ⏎ r57c7|ib|5.681 ⏎ r57c8|in|1:03.214 ⏎ r57|*|63214| ⏎ 
+r64c1|gs| ⏎ 
+r64c2|su| ⏎ r64c3||6 ⏎ r64c6|ti|1:03.959 ⏎ r64c7|ib|9.834 ⏎ r64c8|in|1:03.959 ⏎ r62|#|7 ⏎ r60|#|8 ⏎ r59|#|9 ⏎ r64|*|63959| ⏎ r64|#|6 ⏎ 
+r59c1|gs| ⏎ 
+r59c2|su| ⏎ r59c3||7 ⏎ r59c6|ti|1:06.393 ⏎ r59c7|ib|11.538 ⏎ r59c8|in|1:06.393 ⏎ r62|#|8 ⏎ r60|#|9 ⏎ r59|*|66393| ⏎ r59|#|7 ⏎ 
+r63c1|gs| ⏎ r63c2|su| ⏎ r63c3||8 ⏎ r63c6|ti|1:08.266 ⏎ r63c7|ib|14.755 ⏎ r63c8|in|1:08.266 ⏎ r62|#|9 ⏎ r60|#|10 ⏎ r63|*|68266| ⏎ r63|#|8 ⏎ r58c2|sr| ⏎ 
+r56c2|sr| ⏎ 
+r54c2|sr| ⏎ 
+r61c2|sr| ⏎ 
+r57c2|sr| ⏎ 
+r55c1|gs| ⏎ r55c2|su| ⏎ r55c3||9 ⏎ r55c6|ti|1:14.325 ⏎ r55c7|ib|21.078 ⏎ r55c8|in|1:14.325 ⏎ r62|#|10 ⏎ r60|#|11 ⏎ r55|*|74325| ⏎ r55|#|9 ⏎ 
+r64c2|sr| ⏎ 
+r59c2|sr| ⏎ 
+r63c2|sr| ⏎ 
+dyn1|countdown|810414 ⏎ 
+r55c2|sr| ⏎ 
+r62c1|gs| ⏎ 
+r62c2|sd| ⏎ r62c3||10 ⏎ r62c6|ti|1:47.352 ⏎ r62c7|ib|50.716 ⏎ r62c8|in|1:47.352 ⏎ r62|*|107352| ⏎ 
+r56c1|gf| ⏎ r56c2|su| ⏎ r56c3||1 ⏎ r56c6|tb|55.645 ⏎ r56c7|in|Vuelta 2 ⏎ r56c8|tb|55.645 ⏎ r58c1|gl| ⏎ r58c2|sd| ⏎ r58c3||2 ⏎ r58c7|ib| ⏎ r54c2|in| ⏎ r54c7|ib|2.754 ⏎ r61c2|in| ⏎ r61c7|ib|3.843 ⏎ r57c2|in| ⏎ r57c7|ib|5.430 ⏎ r64c2|in| ⏎ r64c7|ib|9.583 ⏎ r59c2|in| ⏎ r59c7|ib|11.287 ⏎ r63c2|in| ⏎ r63c7|ib|14.504 ⏎ r55c2|in| ⏎ r55c7|ib|20.827 ⏎ r62c7|ib|50.465 ⏎ r58|#|2 ⏎ r56|*|55645| ⏎ r56|#|1 ⏎ msg||Mejor vuelta : MATEODC21 - 55.645 (54.99 Km/h) ⏎ 
+r56c1|gs| ⏎ r56c6|ti|55.645 ⏎ r56c8|in|55.645 ⏎ r54c1|gf| ⏎ r54c2|su| ⏎ r54c3||2 ⏎ r54c6|tb|55.168 ⏎ r54c7|ib|2.277 ⏎ r54c8|tb|55.168 ⏎ r58c3||3 ⏎ r58|#|3 ⏎ r54|*|55168| ⏎ r54|#|2 ⏎ msg||Mejor vuelta : TIBERIO - 55.168 (55.47 Km/h) ⏎ 
+r54c1|gs| ⏎ r61c1|gf| ⏎ r61c2|su| ⏎ r61c3||3 ⏎ r61c6|ti|55.514 ⏎ r61c7|ib|3.712 ⏎ r61c8|in|55.514 ⏎ r58c3||4 ⏎ r58|#|4 ⏎ r61|*|55514| ⏎ r61|#|3 ⏎ 
+r54c6|ti|55.168 ⏎ 
+r54c8|in|55.168 ⏎ r57c1|gm| ⏎ r57c2|su| ⏎ r57c3||4 ⏎ r57c6|tb|54.454 ⏎ r57c7|ib|4.239 ⏎ r57c8|tb|54.454 ⏎ r58c3||5 ⏎ r57|*|54454| ⏎ r57|#|4 ⏎ r58|#|5 ⏎ msg||Mejor vuelta : MARQUIÑOS - 54.454 (56.19 Km/h) ⏎ 
+dyn1|countdown|780276 ⏎ 
+r62c2|in| ⏎ 
+r57c1|gl| ⏎ 
+r58c1|gs| ⏎ r58c6|tn|1:07.051 ⏎ r58c7|ib|11.155 ⏎ r58|*|57608| ⏎ 
+r56c2|sr| ⏎ 
+r64c2|sr| ⏎ r64c6|ti|1:01.311 ⏎ r64c7|ib|15.249 ⏎ r64c8|in|1:01.311 ⏎ r64|*|61311| ⏎ 
+r59c2|sr| ⏎ r59c6|ti|1:00.849 ⏎ r59c7|ib|16.491 ⏎ r59c8|in|1:00.849 ⏎ r59|*|60849| ⏎ 
+r54c2|sr| ⏎ 
+r61c2|sr| ⏎ 
+r57c2|sr| ⏎ 
+r58c2|sr| ⏎ 
+r63c2|sr| ⏎ 
+r63c6|ti|1:03.940 ⏎ r63c7|ib|22.799 ⏎ r63c8|in|1:03.940 ⏎ r63|*|63940| ⏎ 
+r55c2|sr| ⏎ r55c6|ti|1:03.466 ⏎ r55c7|ib|28.648 ⏎ r55c8|in|1:03.466 ⏎ r55|*|63466| ⏎ 
+dyn1|countdown|750234 ⏎ 

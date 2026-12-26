@@ -481,3 +481,24 @@ dyn1|countdown|245922 ⏎
 r11c2|sr| ⏎ 
 r11c6|tb|50.154 ⏎ r11c7|ib|50.154 ⏎ r11c9|in|6 ⏎ r29c8|in|1.962 ⏎ r26c8|in|9.786 ⏎ r11|*|50154| ⏎ 
 r11c2|in| ⏎ 
+dyn1|countdown|215904 ⏎ 
+r26c2|sr| ⏎ r26c6|ti|58.684 ⏎ r26c7|ib|58.684 ⏎ r26c8|in|8.530 ⏎ r26c9|in|5 ⏎ r26|*|58684| ⏎ 
+r26c2|in| ⏎ 
+dyn1|countdown|185846 ⏎ 
+r11c2|sr| ⏎ 
+r11c6|tn|51.017 ⏎ r11c9|in|7 ⏎ r11|*|50154| ⏎ 
+r11c2|in| ⏎ 
+dyn1|countdown|155770 ⏎ 
+r26c2|sr| ⏎ r26c6|tn|59.011 ⏎ r26c9|in|6 ⏎ r26|*|58684| ⏎ 
+r26c2|in| ⏎ 
+r11c2|sr| ⏎ 
+r11c6|tn|50.772 ⏎ r11c9|in|8 ⏎ r11|*|50465| ⏎ 
+dyn1|countdown|125816 ⏎ 
+r11c2|in| ⏎ 
+dyn1|countdown|95799 ⏎ 
+r26c2|sr| ⏎ 
+r26c6|tn|59.762 ⏎ r26c9|in|7 ⏎ r26|*|58848| ⏎ 
+r26c2|in| ⏎ 
+r11c2|sr| ⏎ r11c6|tn|59.263 ⏎ r11c9|in|9 ⏎ r11|*|50598| ⏎ 
+dyn1|countdown|65638 ⏎ 
+r11c2|in| ⏎ 

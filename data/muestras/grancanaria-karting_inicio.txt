@@ -185,3 +185,55 @@ init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#0080FF !important; color
  ⏎ 
  ⏎ 
  ⏎ 
+ ⏎ 
+ ⏎ 
+light|lg| ⏎ 
+com||<p><b>23:26</b><span data-flag="green"></span>Start</p> ⏎ r6408c2|so| ⏎ r6408|*out|0 ⏎ dyn1|countdown|510535 ⏎ 
+r6474c2|so| ⏎ r6474|*out|0 ⏎ 
+r6410c2|so| ⏎ r6410|*out|0 ⏎ 
+r6478c2|so| ⏎ r6478|*out|0 ⏎ 
+r6484c2|so| ⏎ 
+r6484|*out|0 ⏎ 
+r6420c2|so| ⏎ r6420|*out|0 ⏎ 
+r6481c2|so| ⏎ r6481|*out|0 ⏎ 
+r6496c2|so| ⏎ r6496|*out|0 ⏎ 
+r6480c2|so| ⏎ r6480|*out|0 ⏎ 
+r6473c2|so| ⏎ 
+r6473|*out|0 ⏎ 
+r6493c2|so| ⏎ r6493|*out|0 ⏎ 
+r6495c2|so| ⏎ 
+r6495|*out|0 ⏎ 
+r6475c2|so| ⏎ r6475|*out|0 ⏎ 
+r6413c2|so| ⏎ 
+r6413|*out|0 ⏎ 
+r6472c2|so| ⏎ r6472|*out|0 ⏎ 
+dyn1|countdown|480508 ⏎ 
+r6417c2|so| ⏎ 
+r6417|*out|0 ⏎ 
+r6423c2|so| ⏎ r6423|*out|0 ⏎ 
+r6490c2|so| ⏎ 
+r6490|*out|0 ⏎ 
+r6477c2|so| ⏎ 
+r6477|*out|0 ⏎ 
+r6494c2|so| ⏎ 
+r6494|*out|0 ⏎ 
+r6479c2|so| ⏎ r6479|*out|0 ⏎ 
+r6408c2|sr| ⏎ r6408|*|| ⏎ 
+r6491c2|so| ⏎ 
+r6491|*out|0 ⏎ 
+dyn1|countdown|450395 ⏎ 
+r6474c2|sr| ⏎ 
+r6474|*|| ⏎ 
+r6410c2|sr| ⏎ r6410|*|| ⏎ 
+r6478c2|sr| ⏎ 
+r6478|*|| ⏎ 
+r6469c2|so| ⏎ r6469|*out|0 ⏎ 
+r6484c2|sr| ⏎ 
+r6484|*|| ⏎ 
+r6420c2|sr| ⏎ r6420|*|| ⏎ 
+r6408c2|in| ⏎ 
+r6474c2|in| ⏎ 
+r6410c2|in| ⏎ 
+r6478c2|in| ⏎ 
+r6413c2|in| ⏎ r6417c2|in| ⏎ r6423c2|in| ⏎ r6472c2|in| ⏎ r6475c2|in| ⏎ r6477c2|in| ⏎ r6490c2|in| ⏎ 
+r6420c2|in| ⏎ 

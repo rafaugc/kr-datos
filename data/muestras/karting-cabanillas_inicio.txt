@@ -315,3 +315,24 @@ r33c2|in| ⏎
 dyn1|countdown|77049 ⏎ 
 r36c2|sr| ⏎ 
 r36c6|ti|51.288 ⏎ r36c7|ib|51.288 ⏎ r36c8|in|2.043 ⏎ r36c9|in|12 ⏎ r36|*|51288| ⏎ 
+r36c2|in| ⏎ 
+r35c2|sr| ⏎ 
+r35c6|tn|51.841 ⏎ r35c9|in|16 ⏎ r35|*|51746| ⏎ 
+r36c1|gf| ⏎ r33c1|gl| ⏎ r33c2|sr| ⏎ r33c6|ti|52.069 ⏎ r33c7|ib|52.069 ⏎ r33c8|in|2.824 ⏎ r33c9|in|15 ⏎ r33|*|52069| ⏎ 
+dyn1|countdown|47095 ⏎ 
+r35c2|in| ⏎ 
+r33c2|in| ⏎ 
+r37c2|ss| ⏎ 
+dyn1|countdown|16958 ⏎ 
+r36c2|sr| ⏎ 
+r36c6|tn|51.303 ⏎ r36c9|in|13 ⏎ r36|*|51288| ⏎ 
+r37c2|sr| ⏎ r37c6|tn|1:27.233 ⏎ r37c9|in|9 ⏎ r37|*|50721| ⏎ 
+r36c2|in| ⏎ 
+r37c2|in| ⏎ 
+light|lf| ⏎ com||<p><b>14:58</b><span data-flag="chequered"></span>Llegada</p><p><b>14:43</b><span data-flag="green"></span>Start</p> ⏎ r34c2|sf| ⏎ 
+dyn1|text| ⏎ 
+r35c2|sf| ⏎ 
+r35c6|tn|55.924 ⏎ r35c9|in|17 ⏎ r33c2|sf| ⏎ r33c6|tn|54.325 ⏎ r33c9|in|16 ⏎ r35|*|| ⏎ r33|*|| ⏎ 
+r36c2|sf| ⏎ r36c6|tn|51.575 ⏎ r36c9|in|14 ⏎ r36|*|| ⏎ 
+r37c2|sf| ⏎ r37c6|tn|51.167 ⏎ r37c9|in|10 ⏎ r37|*|| ⏎ 
+ ⏎ 

@@ -513,3 +513,6 @@ light|lf| ⏎
 com||<p><b>13:35</b><span data-flag="chequered"></span>Llegada</p><p><b>13:25</b><span data-flag="green"></span>Start</p> ⏎ r29c2|sf| ⏎ dyn1|text| ⏎ 
 r26c2|sf| ⏎ r26c6|ti|58.117 ⏎ r26c7|ib|58.117 ⏎ r26c8|in|7.963 ⏎ r26c9|in|9 ⏎ r26|*|| ⏎ 
 r11c2|sf| ⏎ r11c6|tn|50.996 ⏎ r11c9|in|11 ⏎ r11|*|| ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 

@@ -437,3 +437,19 @@ init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#FF8000 !important; color
  ⏎ 
  ⏎ 
  ⏎ 
+dyn1|countdown|570478 ⏎ 
+dyn1|countdown|540443 ⏎ 
+init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#FF8000 !important; color:#FFFFFF !important; ⏎ css|no2|border-bottom-color:#0080FF !important; color:#FFFFFF !important; ⏎ css|no3|border-bottom-color:#80FFFF !important; color:#000000 !important; ⏎ css|no4|border-bottom-color:#000000 !important; color:#FFFFFF !important; ⏎ css|no5|border-bottom-color:#8000FF !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1|| ⏎ title2||Sesión 17 ⏎ dyn1|countdown|516337 ⏎ light|lg| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Pista Principal (850m) ⏎ com||<p><b>13:25</b><span data-flag="green"></span>Start</p> ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="31" data-min="16">Piloto</td><td data-id="c6" data-type="llp" data-pr="2" data-width="22" data-min="7">Última vuelta</td><td data-id="c7" data-type="blp" data-pr="1" data-width="22" data-min="7">Mejor vuelta</td><td data-id="c8" data-type="gap" data-pr="4" data-width="15" data-min="7">Gap</td><td data-id="c9" data-type="tlp" data-pr="5" data-width="8" data-min="4">Vueltas</td></tr><tr data-id="r11" data-pos="1"><td data-id="r11c1" class="in"></td><td data-id="r11c2" class="in"></td><td class="rk"><div><p data-id="r11c3" class=""></p></div></td><td class="no"><div data-id="r11c4" class="no1">3</div></td><td data-id="r11c5" class="dr">LUCASETE</td><td data-id="r11c6" class=""></td><td data-id="r11c7" class="ib"></td><td data-id="r11c8" class="in"></td><td data-id="r11c9" class="in"></td></tr><tr data-id="r26" data-pos="2"><td data-id="r26c1" class="in"></td><td data-id="r26c2" class="in"></td><td class="rk"><div><p data-id="r26c3" class=""></p></div></td><td class="no"><div data-id="r26c4" class="no1">9</div></td><td data-id="r26c5" class="dr">JODA2</td><td data-id="r26c6" class=""></td><td data-id="r26c7" class="ib"></td><td data-id="r26c8" class="in"></td><td data-id="r26c9" class="in"></td></tr><tr data-id="r29" data-pos="3"><td data-id="r29c1" class="in"></td><td data-id="r29c2" class="in"></td><td class="rk"><div><p data-id="r29c3" class=""></p></div></td><td class="no"><div data-id="r29c4" class="no1">12</div></td><td data-id="r29c5" class="dr">KART 12</td><td data-id="r29c6" class=""></td><td data-id="r29c7" class="ib"></td><td data-id="r29c8" class="in"></td><td data-id="r29c9" class="in"></td></tr></tbody> ⏎ msg|| ⏎ 
+r11c1|gs| ⏎ 
+r11c2|su| ⏎ r11c3||1 ⏎ r11c6|tb|1:34.434 ⏎ r11c7|ib|1:34.434 ⏎ r11c9|in|1 ⏎ r11|*|94434| ⏎ 
+r11c2|in| ⏎ 
+dyn1|countdown|486349 ⏎ 
+dyn1|countdown|456362 ⏎ 
+r26c1|gs| ⏎ r26c2|su| ⏎ r26c3||2 ⏎ r26c6|ti|2:25.551 ⏎ r26c7|ib|2:25.551 ⏎ r26c8|in|51.117 ⏎ r26c9|in|1 ⏎ r26|*|145551| ⏎ 
+r29c1|gs| ⏎ r29c2|su| ⏎ r29c3||1 ⏎ r29c6|tb|1:11.539 ⏎ r29c7|ib|1:11.539 ⏎ r29c9|in|1 ⏎ r11c3||2 ⏎ r11c6|ti|1:34.434 ⏎ r11c8|in|22.895 ⏎ r26c2|sr| ⏎ r26c3||3 ⏎ r26c8|in|1:14.012 ⏎ r11|#|2 ⏎ r26|#|3 ⏎ r29|*|71539| ⏎ r29|#|1 ⏎ 
+r26c2|in| ⏎ 
+r29c2|in| ⏎ 
+r11c2|su| ⏎ 
+r11c3||1 ⏎ r11c6|tb|1:02.017 ⏎ r11c7|ib|1:02.017 ⏎ r11c8|in| ⏎ r11c9|in|2 ⏎ r29c3||2 ⏎ r29c6|ti|1:11.539 ⏎ r29c8|in|9.522 ⏎ r26c8|in|1:23.534 ⏎ r11|*|62017| ⏎ r11|#|1 ⏎ r29|#|2 ⏎ 
+r11c2|in| ⏎ 
+dyn1|countdown|426209 ⏎ 

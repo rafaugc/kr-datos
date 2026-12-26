@@ -251,3 +251,32 @@ r6410c2|ss| ⏎
 r6478c2|ss| ⏎ 
 r6420c2|ss| ⏎ 
 r6484c2|ss| ⏎ 
+ ⏎ 
+light|lg| ⏎ com||<p><b>23:32</b><span data-flag="green"></span>Start</p><p><b>23:26</b><span data-flag="green"></span>Start</p> ⏎ 
+dyn1|countdown|630797 ⏎ 
+r6408c2|sr| ⏎ 
+r6474c2|sr| ⏎ 
+r6408c2|in| ⏎ 
+r6491c2|sr| ⏎ 
+r6491|*|| ⏎ 
+r6474c2|in| ⏎ 
+r6483c2|sr| ⏎ 
+r6483|*|| ⏎ 
+r6491c2|in| ⏎ 
+dyn1|countdown|600694 ⏎ 
+r6410c2|sr| ⏎ 
+r6483c2|in| ⏎ 
+r6478c2|sr| ⏎ 
+r6410c2|in| ⏎ 
+r6479c2|sr| ⏎ 
+r6479|*|| ⏎ 
+r6478c2|in| ⏎ 
+r6484c2|sr| ⏎ 
+r6479c2|in| ⏎ r6420c2|sr| ⏎ 
+r6469c2|sr| ⏎ r6469|*|| ⏎ 
+r6484c2|in| ⏎ 
+r6481c2|sr| ⏎ r6481|*|| ⏎ 
+dyn1|countdown|570662 ⏎ 
+r6420c2|in| ⏎ 
+r6469c2|in| ⏎ 
+r6408c1|gs| ⏎ r6408c2|su| ⏎ r6408c3||1 ⏎ r6408c6|tb|59.504 ⏎ r6408c7|ib|59.504 ⏎ r6408c9|in|1 ⏎ r6408|*|59504| ⏎ 

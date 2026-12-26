@@ -237,3 +237,17 @@ r6410c2|in| ⏎
 r6478c2|in| ⏎ 
 r6413c2|in| ⏎ r6417c2|in| ⏎ r6423c2|in| ⏎ r6472c2|in| ⏎ r6475c2|in| ⏎ r6477c2|in| ⏎ r6490c2|in| ⏎ 
 r6420c2|in| ⏎ 
+r6469c2|in| ⏎ 
+r6479c2|in| ⏎ r6491c2|in| ⏎ r6494c2|in| ⏎ 
+dyn1|countdown|420333 ⏎ 
+light|lr| ⏎ r6473c2|in| ⏎ r6480c2|in| ⏎ r6493c2|in| ⏎ r6495c2|in| ⏎ r6496c2|in| ⏎ 
+dyn1|text|00:08:30 ⏎ 
+ ⏎ 
+r6481c2|ss| ⏎ 
+r6408c2|ss| ⏎ 
+dyn1|text|00:10:30 ⏎ 
+r6474c2|ss| ⏎ 
+r6410c2|ss| ⏎ 
+r6478c2|ss| ⏎ 
+r6420c2|ss| ⏎ 
+r6484c2|ss| ⏎ 

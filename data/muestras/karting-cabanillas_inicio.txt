@@ -883,3 +883,35 @@ r61c2|sr| ⏎ r61c6|ti|53.686 ⏎ r61c7|ib|38.473 ⏎ r61c8|in|53.686 ⏎ r61|*|
 r62c2|sr| ⏎ r62c6|tn|1:01.115 ⏎ r62c7|ib|13.993 ⏎ r62|*|55057| ⏎ 
 r57c6|tn|51.984 ⏎ r57c7|in|Vuelta 16 ⏎ r56c2|in| ⏎ r54c2|in| ⏎ r58c2|in| ⏎ r61c2|in| ⏎ r59c2|in| ⏎ r64c2|in| ⏎ r62c2|in| ⏎ r55c2|in| ⏎ r63c2|in| ⏎ r60c2|in| ⏎ r57|*|51742| ⏎ 
 dyn1|countdown|28802 ⏎ 
+r56c2|sr| ⏎ r56c6|tn|53.223 ⏎ r56c7|ib|18.782 ⏎ r56|*|53213| ⏎ 
+r54c2|sr| ⏎ r54c6|tn|56.377 ⏎ r54c7|ib|27.023 ⏎ r54|*|55320| ⏎ 
+r58c2|sr| ⏎ 
+r58c6|tn|52.591 ⏎ r58c7|ib|28.380 ⏎ r58|*|52591| ⏎ 
+r55c2|sr| ⏎ r55c6|tn|59.085 ⏎ r55|*|58876| ⏎ 
+r59c2|sr| ⏎ r59c6|tn|59.483 ⏎ r59|*|58274| ⏎ 
+r60c1|gf| ⏎ 
+r60c2|su| ⏎ r60c3||10 ⏎ r60c6|tn|58.632 ⏎ r60c7|ib|3 Vueltas ⏎ r63c1|gl| ⏎ r63c2|sd| ⏎ r63c3||11 ⏎ r63c7|ib| ⏎ r60|*|56277| ⏎ r60|#|10 ⏎ r63|#|11 ⏎ 
+r63c6|tn|1:10.891 ⏎ r63c7|ib|0.359 ⏎ r63|*|68371| ⏎ 
+r64c2|sr| ⏎ 
+r64c6|tn|59.593 ⏎ r64c7|ib|1.125 ⏎ r64|*|59397| ⏎ r61c2|sr| ⏎ 
+r61c6|tn|54.923 ⏎ r61c7|ib|41.412 ⏎ r61|*|53686| ⏎ 
+dyn1|countdown| ⏎ 
+light|lf| ⏎ 
+com||<p><b>19:33</b><span data-flag="chequered"></span>Llegada</p><p><b>19:18</b><span data-flag="green"></span>Start</p> ⏎ r57c2|sf| ⏎ r57c6|tn|51.744 ⏎ r57c7|in|Vuelta 17 ⏎ r56c2|in| ⏎ r54c2|in| ⏎ r58c2|in| ⏎ r61c2|in| ⏎ r59c2|in| ⏎ r64c2|in| ⏎ r62c7|ib|2 Vueltas ⏎ r55c2|in| ⏎ r55c7|ib|34.374 ⏎ r57|*|| ⏎ dyn1|text| ⏎ 
+r60c2|in| ⏎ 
+r63c2|in| ⏎ 
+r62c2|sf| ⏎ 
+r62c6|tn|1:03.703 ⏎ r62|*|| ⏎ 
+r56c2|sf| ⏎ 
+r56c6|tn|53.855 ⏎ r56c7|ib|20.893 ⏎ r56|*|| ⏎ 
+r54c2|sf| ⏎ 
+r54c6|ti|53.074 ⏎ r54c7|ib|28.353 ⏎ r54c8|in|53.074 ⏎ r54|*|| ⏎ 
+r54c1|gf| ⏎ 
+r58c1|gl| ⏎ r58c2|sf| ⏎ r58c6|tn|52.219 ⏎ r58c7|ib|28.855 ⏎ r58|*|| ⏎ 
+r59c2|sf| ⏎ r59c6|ti|55.865 ⏎ r59c8|in|55.865 ⏎ r59|*|| ⏎ 
+r60c2|sf| ⏎ r60c6|ti|55.721 ⏎ r60c8|in|55.721 ⏎ r60|*|| ⏎ 
+r55c2|sf| ⏎ r55c6|tn|1:12.100 ⏎ r55c7|ib|42.771 ⏎ r55|*|| ⏎ 
+r61c2|sf| ⏎ r61c6|tn|1:00.018 ⏎ r61c7|ib|49.686 ⏎ r61|*|| ⏎ 
+r64c2|sf| ⏎ r64c7|ib|2 Vueltas ⏎ r62c7|ib|17.088 ⏎ r55c7|ib|59.859 ⏎ 
+r60c1|gs| ⏎ r63c1|gs| ⏎ r63c2|sf| ⏎ r63c7|ib|4 Vueltas ⏎ 
+ ⏎ 

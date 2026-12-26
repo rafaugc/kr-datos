@@ -566,3 +566,19 @@ r20c2|sr| ⏎ r20c6|tn|59.097 ⏎ r20c9|in|4 ⏎ r20|*|58340| ⏎
 r18c2|in| ⏎ 
 r20c2|in| ⏎ 
 dyn1|countdown|344998 ⏎ 
+r17c2|ss| ⏎ 
+r30c2|ss| ⏎ 
+dyn1|countdown|314952 ⏎ 
+r20c2|sr| ⏎ r20c6|tn|1:09.071 ⏎ r20c9|in|5 ⏎ r20|*|58721| ⏎ 
+dyn1|countdown|284910 ⏎ 
+r18c2|sr| ⏎ r18c6|tn|1:17.304 ⏎ r18c9|in|4 ⏎ r18|*|76564| ⏎ 
+r20c2|in| ⏎ 
+r18c2|in| ⏎ 
+dyn1|countdown|254861 ⏎ 
+dyn1|countdown|224837 ⏎ 
+r20c2|sr| ⏎ 
+r20c6|tn|1:06.255 ⏎ r20c9|in|6 ⏎ r20|*|62492| ⏎ 
+r20c2|in| ⏎ 
+r18c2|sr| ⏎ r18c6|ti|1:12.992 ⏎ r18c7|ib|1:12.992 ⏎ r18c8|in|17.137 ⏎ r18c9|in|5 ⏎ r18|*|72992| ⏎ 
+r18c2|in| ⏎ 
+dyn1|countdown|194753 ⏎ 

@@ -204,12 +204,13 @@
   }
  },
  "grabar": {
+  "circ": {
+   "circuito-dr7": 0,
+   "karting-rivas": 0,
+   "karting-vendrell": 1,
+   "kartodromo-lucas-guerrero": 0
+  },
   "dias": [
-   1,
-   2,
-   3,
-   4,
-   5,
    6,
    7
   ]

@@ -1854,3 +1854,12 @@ dyn1|countdown|169639 ⏎
 r91c2|sr| ⏎ r91c6|ti|49.210 ⏎ r91c7|ib|49.210 ⏎ r91c8|in|39.581 ⏎ r91c9|in|6 ⏎ r91|*|49210| ⏎ 
 r91c2|in| ⏎ 
 dyn1|countdown|139506 ⏎ 
+r91c2|sr| ⏎ 
+r91c6|tn|49.880 ⏎ r91c9|in|7 ⏎ r91|*|49210| ⏎ 
+dyn1|countdown|109474 ⏎ 
+r91c2|in| ⏎ 
+dyn1|countdown|79351 ⏎ 
+dyn1|countdown|49341 ⏎ 
+r91c2|ss| ⏎ 
+dyn1|countdown|19169 ⏎ 
+light|lf| ⏎ com||<p><b>19:15</b><span data-flag="chequered"></span>Llegada</p><p><b>19:05</b><span data-flag="green"></span>Start</p> ⏎ r92c2|sf| ⏎ r91c2|sf| ⏎ dyn1|text| ⏎ 

@@ -271,6 +271,13 @@ def _api(path: str, method: str = 'GET', body: dict | None = None):
     return json.loads(t) if t else None
 
 
+def _borra(name: str, sha) -> None:
+    try:
+        _api(f'contents/aj/{name}', 'DELETE', {'message': 'Ajustes de la app aplicados', 'sha': sha, 'branch': BR})
+    except Exception:
+        pass  # si otro turno ya lo borró, no pasa nada; si ha fallado, poll() lo vuelve a intentar
+
+
 def poll() -> int:
     """Lee los archivos de cambios nuevos que ha dejado la app. Devuelve cuántos cambios nuevos hay."""
     try:
@@ -280,7 +287,11 @@ def poll() -> int:
     n = 0
     for f in sorted((x for x in lst if isinstance(x, dict)), key=lambda x: x.get('name', '')):
         name = f.get('name', '')
-        if not name.endswith('.json') or name in SEEN:
+        if not name.endswith('.json'):
+            continue
+        if name in SEEN:
+            if all(x[0] != name for x in FILES):   # ya aplicado, pero su borrado falló: si se queda, el turno siguiente lo aplicaría encima de lo decidido después
+                _borra(name, f.get('sha'))
             continue
         try:
             with urllib.request.urlopen(urllib.request.Request(f['download_url'], headers={'User-Agent': 'krk-grabador'}), timeout=20) as r:
@@ -320,10 +331,7 @@ def done(k: int) -> None:
     while FILES and FILES[0][2] <= k:
         name, sha, c = FILES.pop(0)
         k -= c
-        try:
-            _api(f'contents/aj/{name}', 'DELETE', {'message': 'Ajustes de la app aplicados', 'sha': sha, 'branch': BR})
-        except Exception:
-            pass  # si otro turno ya lo borró, no pasa nada (aplicar dos veces da lo mismo)
+        _borra(name, sha)
     if FILES and k > 0:
         name, sha, c = FILES[0]
         FILES[0] = (name, sha, c - k)

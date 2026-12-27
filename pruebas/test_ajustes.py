@@ -126,5 +126,34 @@ class Recuperar(ConCarpeta):
         self.assertEqual(len(list((self.dir / 'data' / 'sesiones').rglob('*.json'))), 1)
 
 
+class BorradoQueFalla(unittest.TestCase):
+    """Un archivo ya aplicado cuyo borrado falló se quedaba para siempre: el turno siguiente lo volvía a aplicar encima de lo decidido después (27/12/2026)."""
+
+    def test_se_vuelve_a_borrar_sin_aplicarlo_otra_vez(self):
+        hay, borra, falla = {'1-a.json': 'sha1'}, [], [True]
+
+        def api(path, method='GET', body=None):
+            if method == 'DELETE':
+                borra.append(path)
+                if falla[0]:
+                    raise OSError('409')
+                hay.pop(path.rsplit('/', 1)[1])
+                return None
+            return [{'name': n, 'sha': x, 'download_url': 'data:application/json,{"ops":[{"o":"q","n":"X"}]}'} for n, x in hay.items()]
+
+        for n in ('_api', 'PENDING', 'FILES', 'SEEN'):
+            self.addCleanup(setattr, ajustes, n, getattr(ajustes, n))
+        ajustes._api, ajustes.PENDING, ajustes.FILES, ajustes.SEEN = api, [], [], set()
+        self.assertEqual(ajustes.poll(), 1)
+        self.assertEqual(ajustes.poll(), 0)
+        self.assertEqual(borra, [])          # aún sin subir: no se toca
+        ajustes.done(1)
+        self.assertEqual(list(hay), ['1-a.json'])
+        falla[0] = False
+        self.assertEqual(ajustes.poll(), 0)
+        self.assertEqual(hay, {})
+        self.assertEqual(ajustes.PENDING, [])
+
+
 if __name__ == '__main__':
     unittest.main()

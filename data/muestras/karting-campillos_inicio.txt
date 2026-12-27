@@ -198,3 +198,6 @@ dyn1|count|71036 ⏎
 dyn1|count|101030 ⏎ 
 light|lf| ⏎ com||<p><b>08:41</b><span data-flag="chequered"></span>Llegada</p> ⏎ 
 dyn1|text| ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 

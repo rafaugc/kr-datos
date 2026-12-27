@@ -1580,3 +1580,10 @@ r72c2|sf| ⏎ r72c6|tn|57.158 ⏎ r72c9|in|10 ⏎ r72|*|| ⏎
  ⏎ 
  ⏎ 
  ⏎ 
+ ⏎ 
+ ⏎ 
+light|lg| ⏎ 
+com||<p><b>18:13</b><span data-flag="green"></span>Start</p> ⏎ r76c2|sr| ⏎ r76|*|| ⏎ dyn1|countdown|600533 ⏎ 
+r77c2|sr| ⏎ r77|*|| ⏎ 
+r76c2|in| ⏎ 
+r77c2|in| ⏎ 

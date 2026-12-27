@@ -1879,3 +1879,30 @@ init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#FF8000 !important; color
  ⏎ 
  ⏎ 
  ⏎ 
+ ⏎ 
+light|lg| ⏎ 
+com||<p><b>19:32</b><span data-flag="green"></span>Start</p> ⏎ r94c2|sr| ⏎ r94|*|| ⏎ dyn1|countdown|600372 ⏎ 
+r95c2|sr| ⏎ r95|*|| ⏎ 
+r96c2|sr| ⏎ 
+r96|*|| ⏎ 
+r94c2|in| ⏎ 
+r97c2|sr| ⏎ r97|*|| ⏎ 
+r95c2|in| ⏎ 
+r96c2|in| ⏎ 
+r98c2|sr| ⏎ r98|*|| ⏎ 
+r97c2|in| ⏎ 
+dyn1|countdown|570341 ⏎ 
+r98c2|in| ⏎ 
+r94c1|gs| ⏎ r94c2|su| ⏎ r94c3||1 ⏎ r94c6|tb|1:00.204 ⏎ r94c7|ib|1:00.204 ⏎ r94c9|in|1 ⏎ r94|*|60204| ⏎ 
+dyn1|countdown|540279 ⏎ 
+r95c1|gs| ⏎ r95c2|su| ⏎ r95c3||1 ⏎ r95c6|tb|57.123 ⏎ r95c7|ib|57.123 ⏎ r95c9|in|1 ⏎ r94c2|sr| ⏎ r94c3||2 ⏎ r94c6|ti|1:00.204 ⏎ r94c8|in|3.081 ⏎ r94|#|2 ⏎ r95|*|57123| ⏎ r95|#|1 ⏎ 
+r96c1|gs| ⏎ 
+r96c2|su| ⏎ r96c3||1 ⏎ r96c6|tb|54.139 ⏎ r96c7|ib|54.139 ⏎ r96c9|in|1 ⏎ r95c2|sr| ⏎ r95c3||2 ⏎ r95c6|ti|57.123 ⏎ r95c8|in|2.984 ⏎ r94c3||3 ⏎ r94c8|in|6.065 ⏎ r94|#|3 ⏎ r95|#|2 ⏎ r96|*|54139| ⏎ r96|#|1 ⏎ 
+r94c2|in| ⏎ 
+r95c2|in| ⏎ 
+r97c1|gs| ⏎ r97c2|su| ⏎ r97c3||3 ⏎ r97c6|ti|59.272 ⏎ r97c7|ib|59.272 ⏎ r97c8|in|5.133 ⏎ r97c9|in|1 ⏎ r94c3||4 ⏎ r94|#|4 ⏎ r97|*|59272| ⏎ r97|#|3 ⏎ 
+r96c2|in| ⏎ 
+r97c2|in| ⏎ 
+r98c1|gs| ⏎ r98c2|su| ⏎ r98c3||5 ⏎ r98c6|ti|1:04.289 ⏎ r98c7|ib|1:04.289 ⏎ r98c8|in|10.150 ⏎ r98c9|in|1 ⏎ r98|*|64289| ⏎ 
+dyn1|countdown|510213 ⏎ 
+r98c2|in| ⏎ 

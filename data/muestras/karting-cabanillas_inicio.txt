@@ -355,3 +355,10 @@ init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#FF8000 !important; color
 r1c2|in| ⏎ 
 r2c2|in| ⏎ 
 dyn1|countdown|480420 ⏎ 
+dyn1|countdown|450496 ⏎ 
+dyn1|countdown|420421 ⏎ 
+r1c2|ss| ⏎ 
+dyn1|countdown|390365 ⏎ 
+r2c1|gs| ⏎ r2c2|su| ⏎ r2c3||2 ⏎ r2c6|ti|2:20.451 ⏎ r2c7|ib|2:20.451 ⏎ r2c8|in|58.677 ⏎ r2c9|in|1 ⏎ r2|*|140451| ⏎ 
+r2c2|in| ⏎ 
+dyn1|countdown|360255 ⏎ 

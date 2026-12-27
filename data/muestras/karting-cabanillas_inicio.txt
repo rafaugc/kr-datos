@@ -598,3 +598,8 @@ r11c2|sr| ⏎
 r11c6|ti|52.925 ⏎ r11c7|ib|52.925 ⏎ r11c8|in|2.567 ⏎ r11c9|in|10 ⏎ r11|*|52925| ⏎ 
 r11c2|in| ⏎ 
 dyn1|countdown|27528 ⏎ 
+light|lf| ⏎ com||<p><b>12:38</b><span data-flag="chequered"></span>Llegada</p><p><b>12:28</b><span data-flag="green"></span>Start</p> ⏎ 
+dyn1|text| ⏎ 
+r11c2|sf| ⏎ r11c6|tn|53.401 ⏎ r11c9|in|11 ⏎ r11|*|| ⏎ 
+r30c2|sf| ⏎ 
+ ⏎ 

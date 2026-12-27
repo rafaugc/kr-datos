@@ -1079,3 +1079,8 @@ r54c2|in| ⏎
 r55c2|in| ⏎ 
 light|lf| ⏎ 
 com||<p><b>16:34</b><span data-flag="chequered"></span>Llegada</p><p><b>16:24</b><span data-flag="green"></span>Start</p> ⏎ dyn1|text| ⏎ 
+r54c2|sf| ⏎ r54c3||1 ⏎ r54c6|tb|56.315 ⏎ r54c7|ib|56.315 ⏎ r54c8|in| ⏎ r54c9|in|8 ⏎ r55c3||2 ⏎ r55c8|in|2.131 ⏎ r54|*|| ⏎ r54|#|1 ⏎ r55|#|2 ⏎ 
+r54c1|gf| ⏎ 
+r55c1|gl| ⏎ r55c2|sf| ⏎ r55c6|ti|56.579 ⏎ r55c7|ib|56.579 ⏎ r55c8|in|0.264 ⏎ r55c9|in|8 ⏎ r55|*|| ⏎ 
+ ⏎ 
+ ⏎ 

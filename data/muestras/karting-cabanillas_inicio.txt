@@ -1317,3 +1317,7 @@ r64c2|sr| ⏎ r64c6|tn|1:17.516 ⏎ r64c9|in|8 ⏎ r64|*|66081| ⏎
 r65c2|sr| ⏎ r65c6|tb|53.132 ⏎ r65c7|ib|53.132 ⏎ r65c9|in|10 ⏎ r64c8|in|8.828 ⏎ r65|*|53132| ⏎ 
 light|lf| ⏎ com||<p><b>17:23</b><span data-flag="chequered"></span>Llegada</p><p><b>17:13</b><span data-flag="green"></span>Start</p> ⏎ r69c2|sf| ⏎ dyn1|text| ⏎ 
 r64c2|in| ⏎ 
+r65c2|in| ⏎ 
+r65c2|sf| ⏎ r65c6|tn|56.615 ⏎ r65c9|in|11 ⏎ r65|*|| ⏎ 
+r64c2|sf| ⏎ r64c6|tn|1:06.782 ⏎ r64c9|in|9 ⏎ r64|*|| ⏎ 
+ ⏎ 

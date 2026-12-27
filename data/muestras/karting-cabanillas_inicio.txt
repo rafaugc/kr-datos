@@ -1840,3 +1840,17 @@ r91c2|ss| ⏎
 r92c2|sr| ⏎ 
 r92c2|in| ⏎ 
 dyn1|countdown|319925 ⏎ 
+r92c2|ss| ⏎ 
+dyn1|countdown|289907 ⏎ 
+r91c2|sr| ⏎ 
+r91c6|tn|2:31.302 ⏎ r91c9|in|4 ⏎ r91|*|57738| ⏎ 
+dyn1|countdown|259822 ⏎ 
+r91c2|in| ⏎ 
+dyn1|countdown|229771 ⏎ 
+r91c2|sr| ⏎ r91c6|ti|50.363 ⏎ r91c7|ib|50.363 ⏎ r91c8|in|40.734 ⏎ r91c9|in|5 ⏎ r91|*|50363| ⏎ 
+r91c2|in| ⏎ 
+dyn1|countdown|199664 ⏎ 
+dyn1|countdown|169639 ⏎ 
+r91c2|sr| ⏎ r91c6|ti|49.210 ⏎ r91c7|ib|49.210 ⏎ r91c8|in|39.581 ⏎ r91c9|in|6 ⏎ r91|*|49210| ⏎ 
+r91c2|in| ⏎ 
+dyn1|countdown|139506 ⏎ 

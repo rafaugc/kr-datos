@@ -1066,3 +1066,16 @@ r55c2|in| ⏎
 r54c2|in| ⏎ 
 dyn1|countdown|199670 ⏎ 
 dyn1|countdown|169671 ⏎ 
+dyn1|countdown|139546 ⏎ 
+r55c2|ss| ⏎ 
+r54c2|ss| ⏎ 
+dyn1|countdown|109534 ⏎ 
+dyn1|countdown|79446 ⏎ 
+dyn1|countdown|49380 ⏎ 
+r54c2|sr| ⏎ 
+r54c6|tn|3:18.526 ⏎ r54c9|in|7 ⏎ r54|*|59895| ⏎ r55c2|sr| ⏎ r55c6|tn|3:19.922 ⏎ r55c9|in|7 ⏎ r55|*|58446| ⏎ 
+dyn1|countdown|19235 ⏎ 
+r54c2|in| ⏎ 
+r55c2|in| ⏎ 
+light|lf| ⏎ 
+com||<p><b>16:34</b><span data-flag="chequered"></span>Llegada</p><p><b>16:24</b><span data-flag="green"></span>Start</p> ⏎ dyn1|text| ⏎ 

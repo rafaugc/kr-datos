@@ -370,3 +370,9 @@ dyn1|countdown|209977 ⏎
 r2c2|ss| ⏎ 
 dyn1|countdown|179903 ⏎ 
 dyn1|countdown|149778 ⏎ 
+dyn1|countdown|119750 ⏎ 
+r2c2|sr| ⏎ r2c6|tn|4:24.107 ⏎ r2c9|in|2 ⏎ r2|*|140451| ⏎ 
+r2c2|in| ⏎ 
+dyn1|countdown|89698 ⏎ 
+dyn1|countdown|59673 ⏎ 
+dyn1|countdown|29550 ⏎ 

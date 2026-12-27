@@ -3,6 +3,8 @@
 El nombre de la sesión dice casi todo. Apex tiene dos títulos: el del evento («CZCK GP11 +85») y el de la sesión («Final»).
 Si el circuito no escribe nada, Apex pone uno automático («Sesión 12», «Carrera 35»): son las tandas y carreras de alquiler,
 de gente que no conocemos. Los casos reales, con su respuesta, están en pruebas/titulos.json (la app tiene la misma lista).
+Hay circuitos que escriben a mano hasta las tandas de alquiler («CARRERA GR.1», «crono 4t»): llevan `solo_evento` en circuitos.json
+y allí solo vale la sesión que lleva también nombre de evento («2H - CARRERA 2H»). Visto en Campillos (26 y 27/12/2026).
 """
 from __future__ import annotations
 
@@ -14,10 +16,10 @@ from datetime import date, timedelta
 _AUTO = re.compile(r'^(Sesi[oó]n|Sess[aã]o|Session|Carrera|Corrida) \d+$')      # lo pone Apex; «carrera 1» lo escribe una persona
 _PAQUETE = re.compile(r'^GP ?\d+( ?\+ ?\d+)+$')                                 # paquetes de alquiler de Viana: «GP 5+20» (minutos)
 _VACIO = re.compile(r"^(\d+ ?('|MIN[A-Z]*)?)?( ?(CARRERA|CRONO)( ?\d+ ?('|MIN[A-Z]*|VUELTAS))?)?$")   # «10'», «CARRERA 15'», «CRONO», «20 CARRERA»
-_TANDA = re.compile(r'^(SESION|SESSAO|SESSION) ?\d+')                           # «SESION 4 390CC»
+_TANDA = re.compile(r'^(SESION|SESSAO|SESSION) ?\d+|^(\d+ ?[AO]? ?)?TANDA( ?\d+)?$')      # «SESION 4 390CC», «1 tanda», «3ª TANDA»
 _PRUEBA = re.compile(r'(?<![A-Z])TEST(?![A-Z])')
 _QUALY = re.compile(r'CRONO|CLASI|QUAL|POLE|SUPERPO|TIME ?ATTACK|PREVIA|(?<![A-Z0-9])(Q|SP) ?\d*(?![A-Z0-9])')
-_ENTRENO = re.compile(r'LIBRE|ENTRE?N|ENRTREN|FREE|PRACT|WARM|ESSAI|SESION|SESSAO|SESSION')
+_ENTRENO = re.compile(r'LIBRE|ENTRE?N|ENRTREN|FREE|PRACT|WARM|ESSAI|SESION|SESSAO|SESSION|TANDA|(?<![A-Z0-9])FP ?\d*(?![A-Z0-9])')
 _CARRERA = re.compile(r'CARRERA|CORRIDA|RACE|FINAL|HEAT|MANGA|SPRINT|RESISTENCIA|HORAS|(?<![A-Z0-9])(R ?\d+|\d+ ?H)(?![A-Z0-9])')
 
 
@@ -86,6 +88,6 @@ def descarte(g: dict, c: dict, fecha: str, hora: str, t1, t2) -> str | None:
         d -= timedelta(days=1)
     if d.isoweekday() not in g.get('dias', DIAS):
         return 'dia'
-    if modo(g, c) != TODO and not con_nombre(t1, t2):
+    if modo(g, c) != TODO and not (con_nombre(t1, t2) and (_n(t1) or not c.get('solo_evento'))):
         return 'nombre'
     return None

@@ -73,7 +73,8 @@
   "port": 9373,
   "port_fijo": true,
   "lat": 37.05,
-  "lon": -4.86
+  "lon": -4.86,
+  "solo_evento": true
  },
  {
   "slug": "karting-los-santos",

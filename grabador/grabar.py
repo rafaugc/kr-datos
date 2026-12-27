@@ -223,6 +223,24 @@ async def relevo(t0: float, deadline: float):
         await asyncio.sleep(300)
 
 
+VIGILA = 20 * 60   # cada cuánto mira cada grabador si el otro sigue vivo
+
+
+async def vigila(deadline: float):
+    """Si el otro grabador se ha caído, lo vuelve a lanzar. El aviso programado no basta: el 27/12/2026 GitHub perdió la máquina del segundo
+    y pasó 9 h sin volver. Si aún no le toca por el desfase, el turno lanzado se cierra solo (turno.py) y se insiste en la vuelta siguiente."""
+    otro = 'grabar2.yml' if WF == 'grabar.yml' else 'grabar.yml'
+    while time.time() < deadline - 60:
+        await asyncio.sleep(VIGILA)
+        try:
+            r = await asyncio.to_thread(_gh, 'GET', f'workflows/{otro}/runs?status=in_progress&per_page=1')
+            if r and r.get('total_count') == 0:
+                await asyncio.to_thread(_gh, 'POST', f'workflows/{otro}/dispatches', {'ref': 'main'})
+                log(f'El otro grabador ({otro}) no está en marcha: lo lanzo')
+        except Exception as e:
+            log(f'No pude mirar si el otro grabador sigue vivo ({e!r})')
+
+
 PUB: 'Publisher | None' = None
 LIVE_EVERY = 15   # la foto local se refresca cada 15 s; se sube con cada publicación (las clasificaciones duran ~2 min)
 
@@ -484,6 +502,7 @@ async def main_async(minutes: float, only: list[str] | None):
     watcher = asyncio.create_task(watch_list())
     aj_watcher = asyncio.create_task(watch_ajustes()) if PUB.enabled else None
     rel = asyncio.create_task(relevo(t_ini, deadline)) if PUB.enabled else None
+    vig = asyncio.create_task(vigila(deadline)) if PUB.enabled else None
     # aunque no quede ningún circuito encendido, el turno sigue vivo: es quien aplica lo que se toca en la app
     while any(not t.done() for t in tasks.values()) or (PUB.enabled and time.time() < deadline):
         await asyncio.sleep(5)
@@ -492,6 +511,8 @@ async def main_async(minutes: float, only: list[str] | None):
         aj_watcher.cancel()
     if rel:
         rel.cancel()
+    if vig:
+        vig.cancel()
 
     estado_path = ROOT / 'data' / 'estado.json'
     estado_path.parent.mkdir(exist_ok=True)

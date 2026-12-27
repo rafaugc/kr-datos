@@ -90,7 +90,7 @@ def set_name(row: dict, value: str, team_col: bool):
 def _tipo(titles) -> str:
     c = clase(*titles)
     if c == 'otra':     # entrenos: a la mejor vuelta, como una clasificación; tandas sin nombre: «Carrera», como siempre
-        return 'Cronos' if re.search(r'ENTREN|PRACT|LIBRE|ESSAI|PREVIA', ' - '.join(x for x in titles if x).upper()) else 'Carrera'
+        return 'Cronos' if re.search(r'ENTREN|PRACT|LIBRE|ESSAI|PREVIA|\bFP ?\d*\b', ' - '.join(x for x in titles if x).upper()) else 'Carrera'
     return 'Cronos' if c == 'qualy' else 'Carrera'
 
 

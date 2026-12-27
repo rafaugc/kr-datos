@@ -9,11 +9,12 @@
   ["", "CARRERA 5 VUELTAS", "carrera", false], ["", "20 carrera", "carrera", false], ["", "15 crono", "qualy", false],
   ["GP 5+20", "Final", "carrera", false], ["GP 5 + 10+10", "Pré-FInal", "carrera", false], ["GP 10+30", "Qualificação", "qualy", false],
   ["", "SESION 4 390CC", "otra", false],
+  ["", "1 tanda", "otra", false], ["", "TANDA 2", "otra", false], ["", "3ª TANDA", "otra", false], ["", "TANDA", "otra", false],
   ["CLAUDE TEST SIMULADOR", "TEST RESISTENCIA SIM", "otra", false],
 
   ["", "LIBRES", "otra", true], ["", "FREE PRACTICE", "otra", true], ["", "ENTRENAMIENTOS LIBRES", "otra", true], ["", "ENTRENOS +65", "otra", true],
   ["", "Enrtrenos 70 gold", "otra", true], ["", "ENTRENAMIENTOS+85 AMATER", "otra", true], ["", "ENTRENO 70KG", "otra", true], ["", "LIBRES 4 - 9:00", "otra", true],
-  ["", "LIBRESRUK.2", "otra", true], ["COPA X", "WARM UP", "otra", true],
+  ["", "LIBRESRUK.2", "otra", true], ["COPA X", "WARM UP", "otra", true], ["FP", "FP", "otra", true], ["COPA X", "FP2", "otra", true], ["COPA X", "TANDA 1", "otra", true],
 
   ["", "Q1", "qualy", true], ["", "Q1 TEEN", "qualy", true], ["", "Q JUNIOR CUP", "qualy", true], ["", "Q KRT INV.", "qualy", true], ["", "QUALY JUNIOR", "qualy", true],
   ["", "QUALY G.1", "qualy", true], ["", "QUALY 4T", "qualy", true], ["", "70G Q1", "qualy", true], ["", "85S Q2", "qualy", true], ["", "Clasi +70 +90", "qualy", true],

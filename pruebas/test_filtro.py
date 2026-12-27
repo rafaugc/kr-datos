@@ -27,8 +27,8 @@ class Tipo(unittest.TestCase):
         self.assertEqual(mal, [])
 
     def test_lo_demas_como_siempre(self):
-        self.assertEqual([apex._tipo(('', x)) for x in ('Sesión 7', "10'", 'LIBRES', 'ENTRENOS +65', 'Previa (sin anunciar)')],
-                         ['Carrera', 'Carrera', 'Cronos', 'Cronos', 'Cronos'])
+        self.assertEqual([apex._tipo(('', x)) for x in ('Sesión 7', "10'", '1 tanda', 'LIBRES', 'ENTRENOS +65', 'FP 2', 'Previa (sin anunciar)')],
+                         ['Carrera', 'Carrera', 'Carrera', 'Cronos', 'Cronos', 'Cronos', 'Cronos'])
 
     def test_corrige_las_ya_guardadas(self):
         s = {'title': 'QUALY JUNIOR', 'group': 'QUALY JUNIOR', 'type': 'Carrera', 'source': 'grabador', 'stints': []}
@@ -43,6 +43,7 @@ class Tipo(unittest.TestCase):
 
 HEN = {'slug': 'henakart', 'grabar': True}
 DR7 = {'slug': 'circuito-dr7', 'grabar': True, 'solo_carreras': True}
+CAM = {'slug': 'karting-campillos', 'grabar': True, 'solo_evento': True}
 INV = {'slug': 'henakart-inverso', 'grabar': False, 'inverso_de': 'henakart'}
 VIE, MIE = '2026-12-25', '2026-12-09'
 
@@ -71,6 +72,13 @@ class Pulsadores(unittest.TestCase):
 
     def test_en_un_circuito_de_solo_carreras_vale_sin_nombre(self):
         self.assertIsNone(filtro.descarte({}, DR7, VIE, '10:00', '', 'Carrera 2'))
+
+    def test_donde_escriben_a_mano_hasta_las_tandas_solo_vale_lo_que_lleva_evento(self):
+        f = lambda t1, t2, **k: filtro.descarte(k, CAM, VIE, '10:00', t1, t2)
+        self.assertEqual([f('', x) for x in ('CARRERA GR.1', 'crono 4t', 'ENTRENO GR. 2', 'qualy', 'CARRERA VEINLUC')], ['nombre'] * 5)
+        self.assertIsNone(f('2H', 'CARRERA 2H'))
+        self.assertIsNone(f('GP KARTIANOS KC+', 'R1 G1 KC+'))
+        self.assertIsNone(f('', 'CARRERA GR.1', circ={'karting-campillos': 2}))      # en «Todo» se guarda todo
 
     def test_los_dias_por_defecto_son_viernes_sabado_y_domingo(self):
         f = lambda d: filtro.descarte({}, HEN, d, '10:00', 'X', 'Final')

@@ -52,6 +52,15 @@ class ConCarpeta(unittest.TestCase):
     def hay(self, base):
         return sorted(str(f.relative_to(self.dir / 'data' / base)) for f in (self.dir / 'data' / base).rglob('*.json'))
 
+    def rapido(self, **mas):
+        """El reloj del grabador, mil veces más rápido. `mas`: lo que se cambia además en grabar.py."""
+        real, t0, dormir = time.time, time.time(), asyncio.sleep
+        reloj = types.SimpleNamespace(time=lambda: t0 + (real() - t0) * 1000, strftime=time.strftime, gmtime=time.gmtime)
+        for m, k, v in ((grabar, 'time', reloj), (grabar.asyncio, 'sleep', lambda s: dormir(s / 1000)), (grabar, 'log', lambda *a: None), *((grabar, k, v) for k, v in mas.items())):
+            self.addCleanup(setattr, m, k, getattr(m, k))
+            setattr(m, k, v)
+        return reloj, dormir
+
     def graba(self, cuando, t1, t2, **k):
         sesion(self.st, cuando, t1, t2, **k)
         self.st.close_session()
@@ -122,18 +131,15 @@ class Turno(ConCarpeta):
     """El turno entero, con el reloj mil veces más rápido."""
 
     def corre(self, minutos, *pasos):
-        real, t0, dormir = time.time, time.time(), asyncio.sleep
         self.grabando = []
 
         async def record(c, fin, stats, raw):
             self.grabando.append(c['slug'])
             while grabar.sigue(self.st, c, fin):
                 await dormir(0.005)
-        reloj = types.SimpleNamespace(time=lambda: t0 + (real() - t0) * 1000, strftime=time.strftime, gmtime=time.gmtime)
-        for m, k, v in ((grabar, 'time', reloj), (grabar.asyncio, 'sleep', lambda s: dormir(s / 1000)), (grabar, 'record', record), (grabar, 'publish_git', lambda: None),
-                        (grabar, 'resolve', lambda c: dict(c, port=1)), (ajustes, 'poll', lambda: 0), (grabar, 'log', lambda *a: None), (grabar, 'PUB', None)):
-            self.addCleanup(setattr, m, k, getattr(m, k))
-            setattr(m, k, v)
+        reloj, dormir = self.rapido(record=record, publish_git=lambda: None, resolve=lambda c: dict(c, port=1), PUB=None)
+        self.addCleanup(setattr, ajustes, 'poll', ajustes.poll)
+        ajustes.poll, t0 = lambda: 0, reloj.time()
         os.environ['KR_PUBLICAR'] = '1'
         self.addCleanup(os.environ.pop, 'KR_PUBLICAR')
 
@@ -161,11 +167,55 @@ class Turno(ConCarpeta):
         self.corre(12, self.apaga)
         self.assertEqual(self.grabando, ['henakart'])
 
+    def test_mira_si_el_otro_grabador_sigue_vivo(self):
+        self.addCleanup(setattr, grabar, '_gh', grabar._gh)
+        mira = []
+        grabar._gh = lambda metodo, ruta, cuerpo=None: mira.append(ruta) or {'total_count': 1}
+        self.corre(50)
+        self.assertEqual([r.split('?')[0] for r in mira], ['workflows/grabar2.yml/runs'] * 2)
+
     def enciende(self):
         self.pulsadores(circ={'henakart': 1})
 
     def apaga(self):
         self.pulsadores(circ={'henakart': 0})
+
+
+class ElOtro(ConCarpeta):
+    """Si el otro grabador se cae, este lo vuelve a lanzar: el aviso programado de GitHub puede tardar horas (27/12/2026: 9 h con uno solo)."""
+
+    def vigila(self, *turnos, yo='grabar.yml'):
+        """`turnos`: cuántos turnos del otro hay en marcha cada vez que se mira (o el fallo de GitHub). Devuelve lo que ha lanzado."""
+        turnos, lanzados = list(turnos), []
+
+        def gh(metodo, ruta, cuerpo=None):
+            if metodo == 'POST':
+                lanzados.append((ruta, cuerpo))
+                return {}
+            n = turnos.pop(0)
+            if isinstance(n, Exception):
+                raise n
+            return {'total_count': n}
+        reloj, _ = self.rapido(_gh=gh, WF=yo)
+        asyncio.run(grabar.vigila(reloj.time() + (len(turnos) * 20 - 5) * 60))
+        self.assertEqual(turnos, [])
+        return lanzados
+
+    def test_si_sigue_vivo_no_hace_nada(self):
+        self.assertEqual(self.vigila(1, 2, 1), [])
+
+    def test_si_se_ha_caido_lo_lanza_y_deja_de_insistir_cuando_vuelve(self):
+        self.assertEqual(self.vigila(1, 0, 0, 1, 1), [('workflows/grabar2.yml/dispatches', {'ref': 'main'})] * 2)
+
+    def test_el_segundo_vigila_al_primero(self):
+        self.assertEqual(self.vigila(0, yo='grabar2.yml'), [('workflows/grabar.yml/dispatches', {'ref': 'main'})])
+
+    def test_si_github_falla_lo_vuelve_a_mirar(self):
+        self.assertEqual(len(self.vigila(OSError('sin red'), 0)), 1)
+
+    def test_sin_respuesta_no_lanza_nada(self):
+        self.rapido(_gh=lambda *a: None)
+        asyncio.run(grabar.vigila(grabar.time.time() + 30 * 60))
 
 
 class Lista(ConCarpeta):

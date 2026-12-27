@@ -1209,3 +1209,25 @@ r61c2|sr| ⏎
 r61c6|tn|1:23.681 ⏎ r61c9|in|4 ⏎ r61|*|50761| ⏎ 
 r58c2|sr| ⏎ r58c6|tn|1:55.169 ⏎ r58c9|in|7 ⏎ r58|*|60388| ⏎ 
 r59c2|in| ⏎ 
+r61c2|in| ⏎ 
+r58c2|in| ⏎ 
+dyn1|countdown|28069 ⏎ 
+r57c2|sr| ⏎ 
+r57c6|tn|1:00.768 ⏎ r57c9|in|9 ⏎ r57|*|60174| ⏎ 
+r56c2|sr| ⏎ 
+r56c6|tn|1:17.302 ⏎ r56c9|in|7 ⏎ r56|*|77302| ⏎ 
+r57c2|in| ⏎ 
+r56c2|in| ⏎ 
+r61c1|gf| ⏎ 
+r59c1|gl| ⏎ r59c2|sr| ⏎ r59c6|ti|51.750 ⏎ r59c7|ib|51.750 ⏎ r59c8|in|0.989 ⏎ r59c9|in|10 ⏎ r59|*|51750| ⏎ 
+r61c1|gs| ⏎ r61c2|sr| ⏎ r61c6|tb|49.295 ⏎ r61c7|ib|49.295 ⏎ r61c9|in|5 ⏎ r59c1|gs| ⏎ r59c8|in|2.455 ⏎ r57c8|in|10.277 ⏎ r58c8|in|11.093 ⏎ r56c8|in|27.655 ⏎ r61|*|49295| ⏎ 
+r59c2|in| ⏎ 
+light|lf| ⏎ com||<p><b>16:57</b><span data-flag="chequered"></span>Llegada</p><p><b>16:47</b><span data-flag="green"></span>Start</p> ⏎ r60c2|sf| ⏎ dyn1|text| ⏎ 
+r61c2|in| ⏎ 
+r58c2|sf| ⏎ 
+r58c6|tn|1:03.542 ⏎ r58c9|in|8 ⏎ r58|*|| ⏎ 
+r57c2|sf| ⏎ 
+r57c6|ti|58.756 ⏎ r57c7|ib|58.756 ⏎ r57c8|in|9.461 ⏎ r57c9|in|10 ⏎ r57|*|| ⏎ 
+r61c2|sf| ⏎ r61c6|tn|49.735 ⏎ r61c9|in|6 ⏎ r61|*|| ⏎ 
+r59c2|sf| ⏎ r59c6|tn|52.544 ⏎ r59c9|in|11 ⏎ r59|*|| ⏎ 
+r56c2|sf| ⏎ r56c6|tn|1:20.224 ⏎ r56c9|in|8 ⏎ r56|*|| ⏎ 

@@ -422,3 +422,13 @@ r2c6|tn|3:35.221 ⏎ r2c9|in|3 ⏎ r2|*|| ⏎
  ⏎ 
  ⏎ 
 r8c4|no1|12 ⏎ 
+ ⏎ 
+light|lg| ⏎ 
+com||<p><b>12:11</b><span data-flag="green"></span>Start</p> ⏎ r4c2|sr| ⏎ r4|*|| ⏎ dyn1|countdown|600475 ⏎ 
+r4c2|in| ⏎ 
+dyn1|countdown|570403 ⏎ 
+dyn1|countdown|540426 ⏎ 
+r7c2|sr| ⏎ r7|*|| ⏎ 
+r4c1|gs| ⏎ r4c2|su| ⏎ r4c3||1 ⏎ r4c6|tb|1:20.549 ⏎ r4c7|ib|1:20.549 ⏎ r4c9|in|1 ⏎ r4|*|80549| ⏎ 
+r7c2|in| ⏎ 
+dyn1|countdown|510356 ⏎ r4c2|in| ⏎ 

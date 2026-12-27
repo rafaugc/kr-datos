@@ -1083,3 +1083,6 @@ com||<p><b>15:45</b><span data-flag="chequered"></span>Llegada</p> ⏎ dyn1|text
  ⏎ 
  ⏎ 
  ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 

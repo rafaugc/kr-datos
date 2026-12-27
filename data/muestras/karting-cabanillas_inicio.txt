@@ -1002,3 +1002,10 @@ r52c6|ti|57.388 ⏎ r52c7|ib|57.388 ⏎ r52c8|in|0.036 ⏎ r52c9|in|9 ⏎ r52|*|
 r51c2|in| ⏎ 
 r52c2|in| ⏎ 
 dyn1|countdown|34496 ⏎ 
+dyn1|countdown|4377 ⏎ 
+light|lf| ⏎ com||<p><b>16:12</b><span data-flag="chequered"></span>Llegada</p><p><b>16:02</b><span data-flag="green"></span>Start</p> ⏎ 
+dyn1|text| ⏎ 
+r51c2|sf| ⏎ r51c6|tb|57.302 ⏎ r51c7|ib|57.302 ⏎ r51c9|in|10 ⏎ r52c8|in|0.086 ⏎ r51|*|| ⏎ 
+r52c1|gf| ⏎ 
+r52c2|sf| ⏎ r52c3||1 ⏎ r52c6|tb|57.128 ⏎ r52c7|ib|57.128 ⏎ r52c8|in| ⏎ r52c9|in|10 ⏎ r51c1|gl| ⏎ r51c3||2 ⏎ r51c6|ti|57.302 ⏎ r51c8|in|0.174 ⏎ r51|#|2 ⏎ r52|*|| ⏎ r52|#|1 ⏎ 
+ ⏎ 

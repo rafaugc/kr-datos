@@ -514,3 +514,14 @@ r8c2|su| ⏎
 r8c3||1 ⏎ r8c6|tb|57.359 ⏎ r8c7|ib|57.359 ⏎ r8c8|in| ⏎ r8c9|in|7 ⏎ r20c3||2 ⏎ r20c8|in|1.577 ⏎ r7c8|in|16.346 ⏎ r4c8|in|17.297 ⏎ r8|*|57359| ⏎ r8|#|1 ⏎ r20|#|2 ⏎ 
 r4c2|in| ⏎ 
 r8c2|in| ⏎ 
+dyn1|countdown|16531 ⏎ 
+r7c2|sr| ⏎ 
+r7c6|tn|1:14.238 ⏎ r7c9|in|6 ⏎ r7|*|73705| ⏎ 
+r7c2|in| ⏎ 
+light|lf| ⏎ 
+com||<p><b>12:21</b><span data-flag="chequered"></span>Llegada</p><p><b>12:11</b><span data-flag="green"></span>Start</p> ⏎ r21c2|sf| ⏎ dyn1|text| ⏎ 
+r20c2|sf| ⏎ r20c6|tn|1:11.701 ⏎ r20c9|in|7 ⏎ r20|*|| ⏎ 
+r8c2|sf| ⏎ r8c6|tn|1:07.049 ⏎ r8c9|in|8 ⏎ r8|*|| ⏎ 
+r4c2|sf| ⏎ r4c6|tn|1:21.714 ⏎ r4c9|in|8 ⏎ r4|*|| ⏎ 
+r7c2|sf| ⏎ 
+r7c6|tn|1:14.603 ⏎ r7c9|in|7 ⏎ r7|*|| ⏎ 

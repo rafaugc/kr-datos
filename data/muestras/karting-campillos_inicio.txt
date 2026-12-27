@@ -152,3 +152,14 @@ r73c4|tn|44.507 ⏎ r73c5|| ⏎ r73c6|| ⏎ r73|*i1|25175 ⏎
 light|lf| ⏎ 
 com||<p><b>17:44</b><span data-flag="chequered"></span>Llegada</p> ⏎ dyn1|text| ⏎ 
 r73c4|tn|49.130 ⏎ 
+ ⏎ 
+r82c4|| ⏎ 
+r82c5|| ⏎ r82c6|| ⏎ 
+r99c4|| ⏎ 
+r74c4|| ⏎ 
+r89c4|| ⏎ r93c4|| ⏎ 
+r76c4|| ⏎ r90c4|| ⏎ r75c4|| ⏎ 
+r98c4|| ⏎ 
+r84c4|| ⏎ r84c5|| ⏎ r84c6|| ⏎ 
+r88c4|| ⏎ 
+r73c4|| ⏎ 

@@ -439,3 +439,161 @@ r25348c11|to|1:12. ⏎
 r25366c11|to|25. ⏎ 
 r25357c11|to|2:59. ⏎ 
 r25348c11|to|1:13. ⏎ 
+r25366c11|to|26. ⏎ 
+r25353c11|to|57. ⏎ 
+r25357c11|to|3:00. ⏎ 
+r25362c2|sr| ⏎ r25362c6|tn|1:04.626 ⏎ r25362c10|in|10 ⏎ r25348c11|to|1:14. ⏎ r25362|*|64595| ⏎ 
+r25366c11|to|27. ⏎ 
+r25353c11|to|58. ⏎ 
+r25357c11|to|3:01. ⏎ 
+r25348c11|to|1:15. ⏎ 
+r25366c11|to|28. ⏎ 
+r25353c11|to|59. ⏎ 
+r25359c2|sr| ⏎ r25359c6|ti|1:04.199 ⏎ r25359c7|ib|1:04.199 ⏎ r25359c8|in|0.189 ⏎ r25359c9|in|0.172 ⏎ r25359c10|in|10 ⏎ r25367c9|in|0.099 ⏎ r25359|*|64199| ⏎ 
+r25348c11|to|1:16. ⏎ r25357c2|so| ⏎ r25357|*out|0 ⏎ 
+r25366c11|to|29. ⏎ 
+r25353c11|to|1:00. ⏎ 
+r25348c11|to|1:17. ⏎ 
+r25366c11|to|30. ⏎ 
+r25360c2|sr| ⏎ r25360c6|tn|1:04.538 ⏎ r25360c10|in|10 ⏎ r25360|*|64485| ⏎ 
+r25353c11|to|1:01. ⏎ 
+r25348c11|to|1:18. ⏎ 
+r25358c2|sr| ⏎ r25358c6|tn|1:05.497 ⏎ r25358c10|in|9 ⏎ r25358|*|64999| ⏎ r25366c11|to|31. ⏎ 
+r25365c2|in| ⏎ 
+r25353c11|to|1:02. ⏎ 
+r25348c11|to|1:19. ⏎ 
+r25366c11|to|32. ⏎ 
+r25353c11|to|1:03. ⏎ 
+r25356c2|su| ⏎ r25356c3||3 ⏎ r25356c6|ti|1:04.180 ⏎ r25356c7|ib|1:04.180 ⏎ r25356c8|in|0.170 ⏎ r25356c9|in|0.153 ⏎ r25356c10|in|10 ⏎ r25359c3||4 ⏎ r25359c9|in|0.019 ⏎ r25367c3||5 ⏎ r25362c9|in|0.025 ⏎ r25348c11|to|1:20. ⏎ r25356|*|64180| ⏎ r25356|#|3 ⏎ r25359|#|4 ⏎ r25367|#|5 ⏎ 
+r25364c2|si| ⏎ r25364c11|to|00. ⏎ r25364c12|in|1 ⏎ r25366c11|to|33. ⏎ r25364|*in|0 ⏎ 
+r25353c11|to|1:04. ⏎ 
+r25348c11|to|1:21. ⏎ r25364c11|to|01. ⏎ 
+dyn1|countdown|530818 ⏎ 
+r25351c2|in| ⏎ r25355c2|sr| ⏎ r25355c6|tn|1:04.937 ⏎ r25355c10|in|10 ⏎ r25352c2|si| ⏎ r25352c11|to|00. ⏎ r25352c12|in|1 ⏎ r25366c11|to|34. ⏎ r25352|*in|0 ⏎ r25355|*|64364| ⏎ 
+r25354c2|sr| ⏎ r25354c6|tn|1:04.208 ⏎ r25354c10|in|10 ⏎ r25354|*|64152| ⏎ r25353c11|to|1:05. ⏎ 
+r25364c11|to|02. ⏎ r25352c11|to|01. ⏎ 
+r25348c11|to|1:22. ⏎ r25366c11|to|35. ⏎ 
+r25353c11|to|1:06. ⏎ 
+r25362c11|in|0:11 ⏎ 
+r25364c11|to|03. ⏎ r25348c11|to|1:23. ⏎ 
+r25352c11|to|02. ⏎ r25366c11|to|36. ⏎ 
+r25367c2|sr| ⏎ r25367c6|tn|1:04.458 ⏎ r25367c10|in|10 ⏎ r25367|*|64318| ⏎ 
+r25362c2|in| ⏎ r25353c11|to|1:07. ⏎ r25347c2|sr| ⏎ r25347c6|tn|1:05.331 ⏎ r25347c10|in|10 ⏎ r25347|*|64784| ⏎ 
+r25363c2|su| ⏎ r25363c3||10 ⏎ r25363c6|ti|1:04.581 ⏎ r25363c7|ib|1:04.581 ⏎ r25363c8|in|0.571 ⏎ r25363c9|in|0.149 ⏎ r25363c10|in|10 ⏎ r25348c3||11 ⏎ r25348c9|in|0.119 ⏎ r25353c9|in|0.078 ⏎ r25364c11|to|04. ⏎ r25348|#|11 ⏎ r25363|*|64581| ⏎ r25363|#|10 ⏎ r25348c11|to|1:24. ⏎ r25352c11|to|03. ⏎ 
+r25366c11|to|37. ⏎ 
+r25353c11|to|1:08. ⏎ 
+r25346c2|sr| ⏎ r25346c6|tn|1:04.646 ⏎ r25346c10|in|10 ⏎ r25346|*|64362| ⏎ 
+r25354c5|drteam|DAVID [0:10] ⏎ r25351c5|drteam|MARCO CORONADO [0:10] ⏎ r25356c5|drteam|JONY [0:10] ⏎ r25359c5|drteam|PABLO PIMIENTA [0:10] ⏎ r25367c5|drteam|ALEX BARREDA [0:10] ⏎ r25362c5|drteam|JAIME ESPAÑA [0:11] ⏎ r25346c5|drteam|GERARD SOTO [0:10] ⏎ r25355c5|drteam|CUBAS [0:10] ⏎ r25360c5|drteam|OSCAR MARTINEZ [0:10] ⏎ r25363c5|drteam|SERGIO BALLESTEROS [0:10] ⏎ r25348c5|drteam|VALEN APARICIO [0:00] ⏎ r25348c11|to|1:25. ⏎ r25353c5|drteam|DIEGO MARIAN [0:10] ⏎ r25347c5|drteam|JAVI HARO [0:10] ⏎ r25361c5|drteam|VICTOR DE LOS REYES [0:10] ⏎ r25350c5|drteam|QUIQUE [0:00] ⏎ r25358c5|drteam|RUBEN SAEZ [0:09] ⏎ r25349c5|drteam|RUBEN GALLEGO [0:00] ⏎ r25365c5|drteam|ALFONSO SAGARRUY [0:01] ⏎ r25364c5|drteam|ALVARO BALERIOLA [0:10] ⏎ r25364c11|to|05. ⏎ r25352c5|drteam|JUANJOMARIAN [0:10] ⏎ r25352c11|to|04. ⏎ r25357c5|drteam|DANIEL ARROYO [0:00] ⏎ r25366c5|drteam|ARDANI DEL CURA [0:10] ⏎ 
+r25352c5|drteam|JUANJOMARIAN [0:11] ⏎ r25366c11|to|38. ⏎ r25359c2|in| ⏎ r25357c2|sr| ⏎ r25357c6|tn|4:08.040 ⏎ r25357c10|in|7 ⏎ r25357c11|in|0:00 ⏎ r25357|*|66262| ⏎ 
+r25353c11|to|1:09. ⏎ 
+r25364c11|to|06. ⏎ r25352c11|to|05. ⏎ r25351c5|drteam|MARCO CORONADO [0:11] ⏎ r25351c11|in|0:11 ⏎ r25348c11|to|1:26. ⏎ 
+r25358c5|drteam|RUBEN SAEZ [0:10] ⏎ 
+r25366c11|to|39. ⏎ 
+r25360c5|drteam|OSCAR MARTINEZ [0:11] ⏎ r25360c11|in|0:11 ⏎ r25353c11|to|1:10. ⏎ 
+r25360c2|in| ⏎ r25364c11|to|07. ⏎ r25359c5|drteam|PABLO PIMIENTA [0:11] ⏎ r25359c11|in|0:11 ⏎ r25348c11|to|1:27. ⏎ r25352c11|to|06. ⏎ 
+r25366c11|to|40. ⏎ 
+r25353c11|to|1:11. ⏎ 
+r25358c2|in| ⏎ 
+r25364c11|to|08. ⏎ r25348c11|to|1:28. ⏎ r25352c11|to|07. ⏎ 
+r25366c11|to|41. ⏎ 
+r25347c5|drteam|JAVI HARO [0:11] ⏎ 
+r25347c11|in|0:11 ⏎ r25354c5|drteam|DAVID [0:11] ⏎ r25354c11|in|0:11 ⏎ r25353c11|to|1:12. ⏎ 
+r25348c11|to|1:29. ⏎ r25364c11|to|09. ⏎ r25352c11|to|08. ⏎ 
+r25366c11|to|42. ⏎ 
+r25356c2|in| ⏎ r25353c11|to|1:13. ⏎ 
+r25348c11|to|1:30. ⏎ r25364c11|to|10. ⏎ r25352c11|to|09. ⏎ 
+r25366c11|to|43. ⏎ 
+r25353c11|to|1:14. ⏎ 
+r25355c2|in| ⏎ r25355c5|drteam|CUBAS [0:11] ⏎ r25355c11|in|0:11 ⏎ 
+r25348c11|to|1:31. ⏎ r25364c11|to|11. ⏎ r25352c11|to|10. ⏎ 
+r25354c2|in| ⏎ r25366c11|to|44. ⏎ 
+r25356c5|drteam|JONY [0:11] ⏎ r25356c11|in|0:11 ⏎ 
+r25353c11|to|1:15. ⏎ 
+r25348c11|to|1:32. ⏎ r25364c11|to|12. ⏎ r25352c11|to|11. ⏎ 
+r25363c5|drteam|SERGIO BALLESTEROS [0:11] ⏎ r25363c11|in|0:11 ⏎ r25366c11|to|45. ⏎ 
+r25353c11|to|1:16. ⏎ 
+r25364c11|to|13. ⏎ 
+r25352c11|to|12. ⏎ r25348c11|to|1:33. ⏎ r25367c2|in| ⏎ 
+r25366c11|to|46. ⏎ 
+r25361c2|sr| ⏎ r25361c6|tn|1:05.045 ⏎ r25361c10|in|10 ⏎ r25364c5|drteam|ALVARO BALERIOLA [0:11] ⏎ r25361|*|64986| ⏎ r25367c5|drteam|ALEX BARREDA [0:11] ⏎ r25367c11|in|0:11 ⏎ r25363c2|in| ⏎ r25347c2|in| ⏎ 
+r25353c11|to|1:17. ⏎ 
+r25348c11|to|1:34. ⏎ 
+r25364c11|to|14. ⏎ r25352c11|to|13. ⏎ 
+r25366c11|to|47. ⏎ r25346c2|in| ⏎ 
+r25353c11|to|1:18. ⏎ 
+r25364c11|to|15. ⏎ r25352c11|to|14. ⏎ 
+r25354c5|dr|CREATIA LA TERRAZA DE LEGANES ENDURANCE ⏎ r25351c5|dr|MV RACING TEAM ⏎ r25356c5|dr|CREATIA LEGENDS ⏎ r25359c5|dr|R KARTINGNOW RACING TEAM ⏎ r25367c5|dr|LOS EMILIOS ⏎ r25362c5|dr|ESCUELADEKART.COM ⏎ r25346c5|dr|CALL 1899 RACING ⏎ r25355c5|dr|CREATIA LA TERRAZA DE LEGANES RACING ⏎ r25360c5|dr|R CKM FARMACIA ZENITH ⏎ r25363c5|dr|R SPARTAN RT ⏎ r25348c5|dr|LMKC SCUDERIA ⏎ r25348c11|to|1:35. ⏎ r25353c5|dr|R MV ENDURANCE ⏎ r25347c5|dr|JARAMAFAN RACING PRO ⏎ r25361c5|dr|CKM RESTAURAMOSBOTONES.COM ⏎ r25350c5|dr|R SRT ⏎ r25358c5|dr|KARTINGNOW ENDURANCE TEAM ⏎ r25349c5|dr|R LMKC PUERTAS HGV ⏎ r25365c5|dr|ASR MOTORSPORT ⏎ r25364c5|dr|R SPARTAN RACING ⏎ r25352c5|dr|R MV SPORT ⏎ r25357c2|in| ⏎ r25357c5|dr|R HISPANO ALEMAN MIONIC RACING ⏎ r25366c5|dr|STAR TEAM ⏎ 
+r25366c11|to|48. ⏎ 
+r25353c11|to|1:19. ⏎ 
+r25364c11|to|16. ⏎ 
+r25346c11|in|0:11 ⏎ r25348c11|to|1:36. ⏎ r25352c11|to|15. ⏎ 
+r25366c11|to|49. ⏎ 
+r25353c11|to|1:20. ⏎ 
+r25364c11|to|17. ⏎ r25348c11|to|1:37. ⏎ 
+r25361c11|in|0:11 ⏎ r25352c11|to|16. ⏎ 
+r25366c11|to|50. ⏎ 
+r25353c11|to|1:21. ⏎ 
+r25348c11|to|1:38. ⏎ 
+r25364c11|to|18. ⏎ r25352c11|to|17. ⏎ r25366c11|to|51. ⏎ 
+r25353c11|to|1:22. ⏎ 
+r25348c11|to|1:39. ⏎ 
+r25364c11|to|19. ⏎ r25352c11|to|18. ⏎ r25366c11|to|52. ⏎ 
+r25353c11|to|1:23. ⏎ 
+r25348c11|to|1:40. ⏎ r25364c11|to|20. ⏎ r25352c11|to|19. ⏎ 
+r25366c11|to|53. ⏎ 
+r25353c11|to|1:24. ⏎ 
+r25348c11|to|1:41. ⏎ r25364c11|to|21. ⏎ r25352c11|to|20. ⏎ 
+r25366c11|to|54. ⏎ 
+r25353c11|to|1:25. ⏎ 
+r25348c11|to|1:42. ⏎ r25364c11|to|22. ⏎ r25352c11|to|21. ⏎ 
+r25366c11|to|55. ⏎ 
+r25353c11|to|1:26. ⏎ 
+r25364c11|to|23. ⏎ r25352c11|to|22. ⏎ r25348c11|to|1:43. ⏎ r25361c2|in| ⏎ 
+r25366c11|to|56. ⏎ 
+r25353c11|to|1:27. ⏎ 
+r25348c11|to|1:44. ⏎ r25364c11|to|24. ⏎ r25352c11|to|23. ⏎ 
+r25366c11|to|57. ⏎ 
+r25353c11|to|1:28. ⏎ 
+r25348c11|to|1:45. ⏎ 
+r25364c11|to|25. ⏎ r25352c11|to|24. ⏎ 
+r25366c11|to|58. ⏎ 
+r25353c11|to|1:29. ⏎ 
+r25364c11|to|26. ⏎ 
+r25352c11|to|25. ⏎ r25348c11|to|1:46. ⏎ 
+r25366c11|to|59. ⏎ 
+r25353c11|to|1:30. ⏎ 
+r25364c11|to|27. ⏎ 
+r25348c11|to|1:47. ⏎ r25352c11|to|26. ⏎ 
+r25366c11|to|1:00. ⏎ 
+r25353c11|to|1:31. ⏎ 
+r25364c11|to|28. ⏎ 
+r25348c11|to|1:48. ⏎ r25352c11|to|27. ⏎ 
+r25366c11|to|1:01. ⏎ 
+r25353c11|to|1:32. ⏎ 
+r25348c11|to|1:49. ⏎ 
+r25364c11|to|29. ⏎ r25352c11|to|28. ⏎ 
+r25366c11|to|1:02. ⏎ 
+r25353c11|to|1:33. ⏎ 
+r25348c11|to|1:50. ⏎ 
+r25364c11|to|30. ⏎ r25352c11|to|29. ⏎ r25366c11|to|1:03. ⏎ 
+r25353c11|to|1:34. ⏎ 
+r25348c11|to|1:51. ⏎ 
+r25364c11|to|31. ⏎ r25352c11|to|30. ⏎ r25366c11|to|1:04. ⏎ 
+dyn1|countdown|500694 ⏎ 
+r25353c11|to|1:35. ⏎ 
+r25348c11|to|1:52. ⏎ r25364c11|to|32. ⏎ r25352c11|to|31. ⏎ 
+r25358c11|in|0:04 ⏎ 
+r25365c11|in|0:02 ⏎ r25366c11|to|1:05. ⏎ 
+r25350c11|in|0:01 ⏎ r25353c11|to|1:36. ⏎ 
+r25364c11|to|33. ⏎ r25352c11|to|32. ⏎ 
+r25348c11|to|1:53. ⏎ r25349c11|in|0:01 ⏎ 
+r25366c11|to|1:06. ⏎ 
+r25353c11|to|1:37. ⏎ 
+r25364c11|to|34. ⏎ r25348c11|to|1:54. ⏎ 
+r25352c11|to|33. ⏎ r25366c11|to|1:07. ⏎ 
+r25353c11|to|1:38. ⏎ 
+r25348c11|to|1:55. ⏎ r25364c11|to|35. ⏎ r25352c11|to|34. ⏎ 
+r25354c5|drteam|DAVID [0:11] ⏎ r25351c5|drteam|MARCO CORONADO [0:11] ⏎ r25356c5|drteam|LOREN [0:11] ⏎ r25359c5|drteam|PABLO PIMIENTA [0:11] ⏎ r25367c5|drteam|ALEX BARREDA [0:11] ⏎ r25362c5|drteam|JAIME ESPAÑA [0:11] ⏎ r25346c5|drteam|GERARD SOTO [0:11] ⏎ r25355c5|drteam|CUBAS [0:11] ⏎ r25360c5|drteam|OSCAR MARTINEZ [0:11] ⏎ r25363c5|drteam|SERGIO BALLESTEROS [0:11] ⏎ r25348c5|drteam|VALEN APARICIO [0:01] ⏎ r25353c5|drteam|DIEGO MARIAN [0:10] ⏎ r25347c5|drteam|JAVI HARO [0:11] ⏎ r25361c5|drteam|VICTOR DE LOS REYES [0:11] ⏎ r25350c5|drteam|QUIQUE [0:01] ⏎ r25358c5|drteam|RUBEN SAEZ [0:10] ⏎ r25349c5|drteam|RUBEN GALLEGO [0:01] ⏎ r25365c5|drteam|ALFONSO SAGARRUY [0:02] ⏎ r25364c5|drteam|ALVARO BALERIOLA [0:11] ⏎ r25352c5|drteam|JUANJOMARIAN [0:11] ⏎ r25357c5|drteam|DANIEL ARROYO [0:00] ⏎ r25366c5|drteam|ARDANI DEL CURA [0:11] ⏎ r25366c11|to|1:08. ⏎ 
+r25353c11|to|1:39. ⏎ 
+r25348c11|to|1:56. ⏎ r25364c11|to|36. ⏎ r25352c11|to|35. ⏎ 
+r25366c11|to|1:09. ⏎ 

@@ -1080,3 +1080,6 @@ r61c2|si| ⏎ r61c6|ib|27.893 ⏎ r61c7|ib|36.651 ⏎ r61c8|ib|23.044 ⏎ r61|*i
 light|lf| ⏎ 
 com||<p><b>15:45</b><span data-flag="chequered"></span>Llegada</p> ⏎ dyn1|text| ⏎ 
  ⏎ 
+ ⏎ 
+ ⏎ 
+ ⏎ 

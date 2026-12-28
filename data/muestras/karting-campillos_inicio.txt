@@ -496,3 +496,104 @@ dyn1|count|61467 ⏎
 r175c2|sr| ⏎ 
 r175|*|| ⏎ 
 r170c2|sr| ⏎ r170|*|| ⏎ 
+r172c2|sr| ⏎ 
+r172|*|| ⏎ 
+r171c2|sr| ⏎ 
+r171|*|| ⏎ 
+dyn1|count|91529 ⏎ 
+r169c2|sr| ⏎ 
+r169|*|| ⏎ 
+r175c2|in| ⏎ 
+r170c2|in| ⏎ 
+r173c2|sr| ⏎ r173|*|| ⏎ 
+r172c2|in| ⏎ 
+r174c2|sr| ⏎ 
+r174|*|| ⏎ 
+r171c2|in| ⏎ 
+r169c2|in| ⏎ 
+r160c2|sr| ⏎ r160|*|| ⏎ 
+r162c2|sr| ⏎ r162|*|| ⏎ 
+r159c2|sr| ⏎ r159|*|| ⏎ 
+r173c2|in| ⏎ 
+r161c2|sr| ⏎ 
+r161|*|| ⏎ r174c2|in| ⏎ 
+r175c6|tb|29.610 ⏎ 
+r175|*i1| ⏎ r160c2|in| ⏎ 
+r159c2|in| ⏎ r162c2|in| ⏎ 
+r163c2|sr| ⏎ 
+r170c6|tb|28.480 ⏎ r175c6|ti|29.610 ⏎ r163|*|| ⏎ r170|*i1| ⏎ r164c2|sr| ⏎ 
+r164|*|| ⏎ 
+r172c6|ti|28.637 ⏎ 
+r172|*i1| ⏎ 
+r157c2|sr| ⏎ 
+r157|*|| ⏎ 
+r158c2|sr| ⏎ 
+r158|*|| ⏎ 
+r161c2|in| ⏎ 
+r171c6|ti|29.282 ⏎ r171|*i1| ⏎ 
+dyn1|count|121526 ⏎ 
+r169c6|ti|30.787 ⏎ 
+r169|*i1| ⏎ 
+r163c2|in| ⏎ 
+r164c2|in| ⏎ 
+r157c2|in| ⏎ 
+r158c2|in| ⏎ 
+r173c6|ti|30.598 ⏎ r173|*i1| ⏎ 
+r174c6|ti|33.192 ⏎ 
+r174|*i1| ⏎ 
+r160c6|ti|29.968 ⏎ r160|*i1| ⏎ 
+r162c6|ti|30.933 ⏎ 
+r162|*i1| ⏎ 
+r159c6|ti|34.349 ⏎ r159|*i1| ⏎ 
+r161c6|ti|32.145 ⏎ r161|*i1| ⏎ 
+r164c6|ti|35.043 ⏎ r164|*i1| ⏎ 
+r163c6|ti|35.347 ⏎ r163|*i1| ⏎ 
+r157c6|ti|34.652 ⏎ r157|*i1| ⏎ 
+dyn1|count|151583 ⏎ 
+r175c7|tb|38.415 ⏎ r175|*i2| ⏎ 
+r170c7|tb|37.591 ⏎ r175c7|ti|38.415 ⏎ r170|*i2| ⏎ 
+r158c6|ti|35.912 ⏎ r158|*i1| ⏎ 
+r171c7|ti|38.444 ⏎ r171|*i2| ⏎ 
+r172c7|ti|44.328 ⏎ r172|*i2| ⏎ 
+r169c7|ti|39.648 ⏎ r169|*i2| ⏎ 
+r170c6|ti|28.480 ⏎ r170c7|ti|37.591 ⏎ 
+r174c7|tb|42.875 ⏎ 
+r174|*i2| ⏎ 
+r175c1|gs| ⏎ 
+r175c2|su| ⏎ r175c3||1 ⏎ r175c6|tb|29.610 ⏎ r175c7|tb|38.415 ⏎ r175c8|tb|23.856 ⏎ r175c9|tb|1:31.881 ⏎ r175c10|ib|1:31.881 ⏎ r175c13|in|1 ⏎ r174c7|ti|42.875 ⏎ r157|#|2 ⏎ r158|#|3 ⏎ r159|#|4 ⏎ r160|#|5 ⏎ r161|#|6 ⏎ r162|#|7 ⏎ r163|#|8 ⏎ r164|#|9 ⏎ r169|#|10 ⏎ r170|#|11 ⏎ r171|#|12 ⏎ r172|#|13 ⏎ r173|#|14 ⏎ r174|#|15 ⏎ r175|*|91881|29610 ⏎ r175|#|1 ⏎ r160c7|ti|41.980 ⏎ 
+r160|*i2| ⏎ r170c1|gs| ⏎ r170c2|su| ⏎ r170c3||1 ⏎ r170c6|tb|28.480 ⏎ r170c7|tb|37.591 ⏎ r170c8|tb|23.749 ⏎ r170c9|tb|1:29.820 ⏎ r170c10|ib|1:29.820 ⏎ r170c13|in|1 ⏎ r175c2|sr| ⏎ r175c3||2 ⏎ r175c6|ti|29.610 ⏎ r175c7|ti|38.415 ⏎ r175c8|ti|23.856 ⏎ r175c9|ti|1:31.881 ⏎ r175c11|in|2.061 ⏎ r175c12|in|2.061 ⏎ r157|#|3 ⏎ r158|#|4 ⏎ r159|#|5 ⏎ r160|#|6 ⏎ r161|#|7 ⏎ r162|#|8 ⏎ r163|#|9 ⏎ r164|#|10 ⏎ r169|#|11 ⏎ r170|*|89820|28480 ⏎ r170|#|1 ⏎ r175|#|2 ⏎ 
+r159c7|ti|39.253 ⏎ 
+r159|*i2| ⏎ 
+init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#0000FF !important; color:#FFFFFF !important; ⏎ css|no2|border-bottom-color:#FF0000 !important; color:#FFFFFF !important; ⏎ css|no3|border-bottom-color:#FFFF00 !important; color:#000000 !important; ⏎ css|no4|border-bottom-color:#FFFF00 !important; color:#000000 !important; ⏎ css|no5|border-bottom-color:#E67300 !important; color:#FFFFFF !important; ⏎ css|no8|border-bottom-color:#FFB062 !important; color:#000000 !important; ⏎ css|no9|border-bottom-color:#FFFF00 !important; color:#000000 !important; ⏎ css|no10|border-bottom-color:#59FF83 !important; color:#000000 !important; ⏎ css|no6|border-bottom-color:#00FF00 !important; color:#000000 !important; ⏎ css|no7|border-bottom-color:#000000 !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1|| ⏎ title2||LIBRE ⏎ dyn1|count|179641 ⏎ light|lg| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Karting Campillos ⏎ com|| ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="18" data-min="16">Piloto</td><td data-id="c6" data-type="s1" data-pr="3" data-width="10" data-min="6">S1</td><td data-id="c7" data-type="s2" data-pr="3" data-width="10" data-min="6">S2</td><td data-id="c8" data-type="s3" data-pr="3" data-width="12" data-min="6">S3</td><td data-id="c9" data-type="llp" data-pr="2" data-width="10" data-min="7">Última vuelta</td><td data-id="c10" data-type="blp" data-pr="1" data-width="10" data-min="7">Mejor vuelta</td><td data-id="c11" data-type="gap" data-pr="4" data-width="10" data-min="7">Gap</td><td data-id="c12" data-type="int" data-pr="5" data-width="10" data-min="7">Interv.</td><td data-id="c13" data-type="tlp" data-pr="5" data-width="6" data-min="4">Vueltas</td></tr><tr data-id="r170" data-pos="1"><td data-id="r170c1" class="gs"></td><td data-id="r170c2" class="su"></td><td class="rk"><div><p data-id="r170c3" class="">1</p></div></td><td class="no"><div data-id="r170c4" class="no2">48</div></td><td data-id="r170c5" class="dr">JOSELE27</td><td data-id="r170c6" class="tb">28.480</td><td data-id="r170c7" class="tb">37.591</td><td data-id="r170c8" class="tb">23.749</td><td data-id="r170c9" class="tb">1:29.820</td><td data-id="r170c10" class="ib">1:29.820</td><td data-id="r170c11" class="in"></td><td data-id="r170c12" class="in"></td><td data-id="r170c13" class="in">1</td></tr><tr data-id="r175" data-pos="2"><td data-id="r175c1" class="gs"></td><td data-id="r175c2" class="sr"></td><td class="rk"><div><p data-id="r175c3" class="">2</p></div></td><td class="no"><div data-id="r175c4" class="no2">50</div></td><td data-id="r175c5" class="dr">EL MAS LOCO</td><td data-id="r175c6" class="ti">29.610</td><td data-id="r175c7" class="ti">38.415</td><td data-id="r175c8" class="ti">23.856</td><td data-id="r175c9" class="ti">1:31.881</td><td data-id="r175c10" class="ib">1:31.881</td><td data-id="r175c11" class="in">2.061</td><td data-id="r175c12" class="in">2.061</td><td data-id="r175c13" class="in">1</td></tr><tr data-id="r157" data-pos="3"><td data-id="r157c1" class="in"></td><td data-id="r157c2" class="in"></td><td class="rk"><div><p data-id="r157c3" class=""></p></div></td><td class="no"><div data-id="r157c4" class="no2">59</div></td><td data-id="r157c5" class="dr">ELPARRA</td><td data-id="r157c6" class="ti">34.652</td><td data-id="r157c7" class=""></td><td data-id="r157c8" class=""></td><td data-id="r157c9" class=""></td><td data-id="r157c10" class="ib"></td><td data-id="r157c11" class="in"></td><td data-id="r157c12" class="in"></td><td data-id="r157c13" class="in"></td></tr><tr data-id="r158" data-pos="4"><td data-id="r158c1" class="in"></td><td data-id="r158c2" class="in"></td><td class="rk"><div><p data-id="r158c3" class=""></p></div></td><td class="no"><div data-id="r158c4" class="no2">39</div></td><td data-id="r158c5" class="dr">CUBILESLEGIA</td><td data-id="r158c6" class="ti">35.912</td><td data-id="r158c7" class=""></td><td data-id="r158c8" class=""></td><td data-id="r158c9" class=""></td><td data-id="r158c10" class="ib"></td><td data-id="r158c11" class="in"></td><td data-id="r158c12" class="in"></td><td data-id="r158c13" class="in"></td></tr><tr data-id="r159" data-pos="5"><td data-id="r159c1" class="in"></td><td data-id="r159c2" class="in"></td><td class="rk"><div><p data-id="r159c3" class=""></p></div></td><td class="no"><div data-id="r159c4" class="no2">60</div></td><td data-id="r159c5" class="dr">XICO NOGALEJO</td><td data-id="r159c6" class="ti">34.349</td><td data-id="r159c7" class="ti">39.253</td><td data-id="r159c8" class=""></td><td data-id="r159c9" class=""></td><td data-id="r159c10" class="ib"></td><td data-id="r159c11" class="in"></td><td data-id="r159c12" class="in"></td><td data-id="r159c13" class="in"></td></tr><tr data-id="r160" data-pos="6"><td data-id="r160c1" class="in"></td><td data-id="r160c2" class="in"></td><td class="rk"><div><p data-id="r160c3" class=""></p></div></td><td class="no"><div data-id="r160c4" class="no2">46</div></td><td data-id="r160c5" class="dr">VENTA</td><td data-id="r160c6" class="ti">29.968</td><td data-id="r160c7" class="ti">41.980</td><td data-id="r160c8" class=""></td><td data-id="r160c9" class=""></td><td data-id="r160c10" class="ib"></td><td data-id="r160c11" class="in"></td><td data-id="r160c12" class="in"></td><td data-id="r160c13" class="in"></td></tr><tr data-id="r161" data-pos="7"><td data-id="r161c1" class="in"></td><td data-id="r161c2" class="in"></td><td class="rk"><div><p data-id="r161c3" class=""></p></div></td><td class="no"><div data-id="r161c4" class="no2">51</div></td><td data-id="r161c5" class="dr">CHIVE</td><td data-id="r161c6" class="ti">32.145</td><td data-id="r161c7" class=""></td><td data-id="r161c8" class=""></td><td data-id="r161c9" class=""></td><td data-id="r161c10" class="ib"></td><td data-id="r161c11" class="in"></td><td data-id="r161c12" class="in"></td><td data-id="r161c13" class="in"></td></tr><tr data-id="r162" data-pos="8"><td data-id="r162c1" class="in"></td><td data-id="r162c2" class="in"></td><td class="rk"><div><p data-id="r162c3" class=""></p></div></td><td class="no"><div data-id="r162c4" class="no2">57</div></td><td data-id="r162c5" class="dr">SANTI7UP</td><td data-id="r162c6" class="ti">30.933</td><td data-id="r162c7" class=""></td><td data-id="r162c8" class=""></td><td data-id="r162c9" class=""></td><td data-id="r162c10" class="ib"></td><td data-id="r162c11" class="in"></td><td data-id="r162c12" class="in"></td><td data-id="r162c13" class="in"></td></tr><tr data-id="r163" data-pos="9"><td data-id="r163c1" class="in"></td><td data-id="r163c2" class="in"></td><td class="rk"><div><p data-id="r163c3" class=""></p></div></td><td class="no"><div data-id="r163c4" class="no2">40</div></td><td data-id="r163c5" class="dr">RUBEN 60</td><td data-id="r163c6" class="ti">35.347</td><td data-id="r163c7" class=""></td><td data-id="r163c8" class=""></td><td data-id="r163c9" class=""></td><td data-id="r163c10" class="ib"></td><td data-id="r163c11" class="in"></td><td data-id="r163c12" class="in"></td><td data-id="r163c13" class="in"></td></tr><tr data-id="r164" data-pos="10"><td data-id="r164c1" class="in"></td><td data-id="r164c2" class="in"></td><td class="rk"><div><p data-id="r164c3" class=""></p></div></td><td class="no"><div data-id="r164c4" class="no2">31</div></td><td data-id="r164c5" class="dr">WAXI</td><td data-id="r164c6" class="ti">35.043</td><td data-id="r164c7" class=""></td><td data-id="r164c8" class=""></td><td data-id="r164c9" class=""></td><td data-id="r164c10" class="ib"></td><td data-id="r164c11" class="in"></td><td data-id="r164c12" class="in"></td><td data-id="r164c13" class="in"></td></tr><tr data-id="r169" data-pos="11"><td data-id="r169c1" class="in"></td><td data-id="r169c2" class="in"></td><td class="rk"><div><p data-id="r169c3" class=""></p></div></td><td class="no"><div data-id="r169c4" class="no2">36</div></td><td data-id="r169c5" class="dr">-JOTTA</td><td data-id="r169c6" class="ti">30.787</td><td data-id="r169c7" class="ti">39.648</td><td data-id="r169c8" class=""></td><td data-id="r169c9" class=""></td><td data-id="r169c10" class="ib"></td><td data-id="r169c11" class="in"></td><td data-id="r169c12" class="in"></td><td data-id="r169c13" class="in"></td></tr><tr data-id="r171" data-pos="12"><td data-id="r171c1" class="in"></td><td data-id="r171c2" class="in"></td><td class="rk"><div><p data-id="r171c3" class=""></p></div></td><td class="no"><div data-id="r171c4" class="no2">34</div></td><td data-id="r171c5" class="dr">SANGUITAMGUI</td><td data-id="r171c6" class="ti">29.282</td><td data-id="r171c7" class="ti">38.444</td><td data-id="r171c8" class=""></td><td data-id="r171c9" class=""></td><td data-id="r171c10" class="ib"></td><td data-id="r171c11" class="in"></td><td data-id="r171c12" class="in"></td><td data-id="r171c13" class="in"></td></tr><tr data-id="r172" data-pos="13"><td data-id="r172c1" class="in"></td><td data-id="r172c2" class="in"></td><td class="rk"><div><p data-id="r172c3" class=""></p></div></td><td class="no"><div data-id="r172c4" class="no2">58</div></td><td data-id="r172c5" class="dr">JMN17</td><td data-id="r172c6" class="ti">28.637</td><td data-id="r172c7" class="ti">44.328</td><td data-id="r172c8" class=""></td><td data-id="r172c9" class=""></td><td data-id="r172c10" class="ib"></td><td data-id="r172c11" class="in"></td><td data-id="r172c12" class="in"></td><td data-id="r172c13" class="in"></td></tr><tr data-id="r173" data-pos="14"><td data-id="r173c1" class="in"></td><td data-id="r173c2" class="in"></td><td class="rk"><div><p data-id="r173c3" class=""></p></div></td><td class="no"><div data-id="r173c4" class="no2">35</div></td><td data-id="r173c5" class="dr">JOSE 223</td><td data-id="r173c6" class="ti">30.598</td><td data-id="r173c7" class=""></td><td data-id="r173c8" class=""></td><td data-id="r173c9" class=""></td><td data-id="r173c10" class="ib"></td><td data-id="r173c11" class="in"></td><td data-id="r173c12" class="in"></td><td data-id="r173c13" class="in"></td></tr><tr data-id="r174" data-pos="15"><td data-id="r174c1" class="in"></td><td data-id="r174c2" class="in"></td><td class="rk"><div><p data-id="r174c3" class=""></p></div></td><td class="no"><div data-id="r174c4" class="no2">38</div></td><td data-id="r174c5" class="dr">CHOCOPAZ</td><td data-id="r174c6" class="ti">33.192</td><td data-id="r174c7" class="ti">42.875</td><td data-id="r174c8" class=""></td><td data-id="r174c9" class=""></td><td data-id="r174c10" class="ib"></td><td data-id="r174c11" class="in"></td><td data-id="r174c12" class="in"></td><td data-id="r174c13" class="in"></td></tr><tr data-id="r178" data-pos="16"><td data-id="r178c1" class="in"></td><td data-id="r178c2" class="so"></td><td class="rk"><div><p data-id="r178c3" class=""></p></div></td><td class="no"><div data-id="r178c4" class="no1">15</div></td><td data-id="r178c5" class="dr">KART 15</td><td data-id="r178c6" class=""></td><td data-id="r178c7" class=""></td><td data-id="r178c8" class=""></td><td data-id="r178c9" class=""></td><td data-id="r178c10" class="ib"></td><td data-id="r178c11" class="in"></td><td data-id="r178c12" class="in"></td><td data-id="r178c13" class="in"></td></tr></tbody> ⏎ msg|| ⏎ 
+r170c8|ti|23.749 ⏎ r171c1|gs| ⏎ r171c2|su| ⏎ r171c3||2 ⏎ r171c8|tb|23.453 ⏎ r171c9|ti|1:31.179 ⏎ r171c10|ib|1:31.179 ⏎ r171c11|in|1.359 ⏎ r171c12|in|1.359 ⏎ r171c13|in|1 ⏎ r175c3||3 ⏎ r175c12|in|0.702 ⏎ r175|#|3 ⏎ r157|#|4 ⏎ r158|#|5 ⏎ r159|#|6 ⏎ r160|#|7 ⏎ r161|#|8 ⏎ r162|#|9 ⏎ r163|#|10 ⏎ r164|#|11 ⏎ r169|#|12 ⏎ r171|*|91179|29282 ⏎ r171|#|2 ⏎ 
+r161c7|ti|41.454 ⏎ 
+r161|*i2| ⏎ 
+r173c7|ti|56.341 ⏎ r173|*i2| ⏎ 
+r175c2|in| ⏎ 
+r172c1|gs| ⏎ r172c2|su| ⏎ r172c3||4 ⏎ r172c8|ti|25.576 ⏎ r172c9|ti|1:38.541 ⏎ r172c10|ib|1:38.541 ⏎ r172c11|in|8.721 ⏎ r172c12|in|6.660 ⏎ r172c13|in|1 ⏎ r157|#|5 ⏎ r158|#|6 ⏎ r159|#|7 ⏎ r160|#|8 ⏎ r161|#|9 ⏎ r162|#|10 ⏎ r163|#|11 ⏎ r164|#|12 ⏎ r169|#|13 ⏎ r172|*|98541|28637 ⏎ r172|#|4 ⏎ 
+r170c2|in| ⏎ 
+r171c8|ti|23.453 ⏎ 
+r169c1|gs| ⏎ r169c2|su| ⏎ r169c3||4 ⏎ r169c8|tb|23.307 ⏎ r169c9|ti|1:33.742 ⏎ r169c10|ib|1:33.742 ⏎ r169c11|in|3.922 ⏎ r169c12|in|1.861 ⏎ r169c13|in|1 ⏎ r172c2|sr| ⏎ r172c3||5 ⏎ r172c12|in|4.799 ⏎ r157|#|6 ⏎ r158|#|7 ⏎ r159|#|8 ⏎ r160|#|9 ⏎ r161|#|10 ⏎ r162|#|11 ⏎ r163|#|12 ⏎ r164|#|13 ⏎ r169|*|93742|30787 ⏎ r169|#|4 ⏎ r172|#|5 ⏎ r162c7|ti|52.013 ⏎ r162|*i2| ⏎ 
+r171c2|in| ⏎ 
+r172c2|in| ⏎ 
+r163c7|ti|45.464 ⏎ 
+r163|*i2| ⏎ 
+r164c7|ti|46.471 ⏎ r164|*i2| ⏎ 
+r169c2|in| ⏎ 
+r158c7|ti|44.418 ⏎ 
+r158|*i2| ⏎ 
+r174c1|gs| ⏎ r174c2|su| ⏎ r174c3||6 ⏎ r174c8|ti|24.962 ⏎ r174c9|ti|1:41.029 ⏎ r174c10|ib|1:41.029 ⏎ r174c11|in|11.209 ⏎ r174c12|in|2.488 ⏎ r174c13|in|1 ⏎ r157|#|7 ⏎ r158|#|8 ⏎ r159|#|9 ⏎ r160|#|10 ⏎ r161|#|11 ⏎ r162|#|12 ⏎ r163|#|13 ⏎ r164|#|14 ⏎ r173|#|15 ⏎ r174|*|101029|33192 ⏎ r174|#|6 ⏎ 
+r160c1|gs| ⏎ 
+r160c2|su| ⏎ r160c3||5 ⏎ r160c8|ti|23.796 ⏎ r160c9|ti|1:35.744 ⏎ r160c10|ib|1:35.744 ⏎ r160c11|in|5.924 ⏎ r160c12|in|2.002 ⏎ r160c13|in|1 ⏎ r172c3||6 ⏎ r172c12|in|2.797 ⏎ r174c2|sr| ⏎ r174c3||7 ⏎ r157|#|8 ⏎ r158|#|9 ⏎ r159|#|10 ⏎ r160|*|95744|29968 ⏎ r160|#|5 ⏎ r172|#|6 ⏎ r174|#|7 ⏎ 
+r159c1|gs| ⏎ r159c2|su| ⏎ r159c3||6 ⏎ r159c8|ti|23.870 ⏎ r159c9|ti|1:37.472 ⏎ r159c10|ib|1:37.472 ⏎ r159c11|in|7.652 ⏎ r159c12|in|1.728 ⏎ r159c13|in|1 ⏎ r172c3||7 ⏎ r172c12|in|1.069 ⏎ r174c3||8 ⏎ r157|#|9 ⏎ r158|#|10 ⏎ r159|*|97472|34349 ⏎ r159|#|6 ⏎ r172|#|7 ⏎ r174|#|8 ⏎ 
+r170c6|tn|28.887 ⏎ 
+r170c7|| ⏎ r170c8|| ⏎ r170|*i1|37591 ⏎ 
+r159c1|gf| ⏎ r161c1|gl| ⏎ r161c2|su| ⏎ r161c3||7 ⏎ r161c8|ti|24.083 ⏎ r161c9|ti|1:37.682 ⏎ r161c10|ib|1:37.682 ⏎ r161c11|in|7.862 ⏎ r161c12|in|0.210 ⏎ r161c13|in|1 ⏎ r172c3||8 ⏎ r172c12|in|0.859 ⏎ r174c3||9 ⏎ r157c7|ti|54.539 ⏎ r157|*i2| ⏎ r157|#|10 ⏎ r158|#|11 ⏎ r161|*|97682|32145 ⏎ r161|#|7 ⏎ r172|#|8 ⏎ r174|#|9 ⏎ 
+r175c6|tn|29.999 ⏎ 
+r175c7|| ⏎ r175c8|| ⏎ r175|*i1|38415 ⏎ 
+r174c2|in| ⏎ 
+r171c6|ti|29.148 ⏎ 
+r171c7|| ⏎ r171c8|| ⏎ r171|*i1|38444 ⏎ dyn1|count|209654 ⏎ r160c2|in| ⏎ 
+r173c1|gs| ⏎ r173c2|su| ⏎ r173c3||10 ⏎ r173c8|ti|26.406 ⏎ r173c9|ti|1:53.345 ⏎ r173c10|ib|1:53.345 ⏎ r173c11|in|23.525 ⏎ r173c12|in|12.316 ⏎ r173c13|in|1 ⏎ r157|#|11 ⏎ r158|#|12 ⏎ r162|#|13 ⏎ r163|#|14 ⏎ r164|#|15 ⏎ r173|*|113345|30598 ⏎ r173|#|10 ⏎ 
+r159c2|in| ⏎ 
+r162c1|gs| ⏎ r162c2|su| ⏎ r162c3||10 ⏎ r162c8|ti|25.209 ⏎ r162c9|ti|1:48.155 ⏎ r162c10|ib|1:48.155 ⏎ r162c11|in|18.335 ⏎ r162c12|in|7.126 ⏎ r162c13|in|1 ⏎ r173c2|sr| ⏎ r173c3||11 ⏎ r173c12|in|5.190 ⏎ r157|#|12 ⏎ r158|#|13 ⏎ r162|*|108155|30933 ⏎ r162|#|10 ⏎ r173|#|11 ⏎ 

@@ -261,3 +261,49 @@ r97c2|sf| ⏎
 r97c6|ib|31.868 ⏎ r97c7|ib|39.244 ⏎ r97c8|ib|24.805 ⏎ 
  ⏎ 
 init|r| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#0000FF !important; color:#FFFFFF !important; ⏎ css|no2|border-bottom-color:#FF0000 !important; color:#FFFFFF !important; ⏎ css|no3|border-bottom-color:#FFFF00 !important; color:#000000 !important; ⏎ css|no4|border-bottom-color:#FFFF00 !important; color:#000000 !important; ⏎ css|no5|border-bottom-color:#E67300 !important; color:#FFFFFF !important; ⏎ css|no8|border-bottom-color:#FFB062 !important; color:#000000 !important; ⏎ css|no9|border-bottom-color:#FFFF00 !important; color:#000000 !important; ⏎ css|no10|border-bottom-color:#59FF83 !important; color:#000000 !important; ⏎ css|no6|border-bottom-color:#00FF00 !important; color:#000000 !important; ⏎ css|no7|border-bottom-color:#000000 !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1|| ⏎ title2||carrera ⏎ dyn1|count|1373 ⏎ light|lg| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Karting Campillos ⏎ com|| ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="rk" data-pr="1">Clasif.</td><td data-id="c2" data-type="dr" data-pr="1" data-width="10" data-min="16">Piloto</td><td data-id="c3" data-type="no" data-pr="1">Kart</td><td data-id="c4" data-type="s1" data-pr="3" data-width="11" data-min="6">S1</td><td data-id="c5" data-type="s2" data-pr="3" data-width="11" data-min="6">S2</td><td data-id="c6" data-type="s3" data-pr="3" data-width="11" data-min="6">S3</td><td data-id="c7" data-type="llp" data-pr="2" data-width="6" data-min="7">Última vuelta</td><td data-id="c8" data-type="gap" data-pr="1" data-width="5" data-min="8">Gap</td><td data-id="c9" data-type="int" data-pr="5" data-width="11" data-min="7">Interv.</td><td data-id="c10" data-type="blp" data-pr="6" data-width="11" data-min="7">Mejor vuelta</td><td data-id="c11" data-type="pit" data-pr="2" data-width="3" data-min="7">Pits</td><td data-id="c12" data-type="" data-pr="6" data-width="16" data-min="2">Vueltas</td></tr><tr data-id="r73" data-pos="1"><td class="rk"><div><p data-id="r73c1" class=""></p></div></td><td data-id="r73c2" class="dr">MONTYHOP</td><td class="no"><div data-id="r73c3" class="no2">57</div></td><td data-id="r73c4" class=""></td><td data-id="r73c5" class=""></td><td data-id="r73c6" class=""></td><td data-id="r73c7" class=""></td><td data-id="r73c8" class="ib"></td><td data-id="r73c9" class="in"></td><td data-id="r73c10" class="in"></td><td data-id="r73c11" class="in"></td><td data-id="r73c12" class="in"></td></tr><tr data-id="r72" data-pos="2"><td class="rk"><div><p data-id="r72c1" class=""></p></div></td><td data-id="r72c2" class="dr">ADGILD</td><td class="no"><div data-id="r72c3" class="no2">51</div></td><td data-id="r72c4" class=""></td><td data-id="r72c5" class=""></td><td data-id="r72c6" class=""></td><td data-id="r72c7" class=""></td><td data-id="r72c8" class="ib"></td><td data-id="r72c9" class="in"></td><td data-id="r72c10" class="in"></td><td data-id="r72c11" class="in"></td><td data-id="r72c12" class="in"></td></tr><tr data-id="r70" data-pos="3"><td class="rk"><div><p data-id="r70c1" class=""></p></div></td><td data-id="r70c2" class="dr">HET GEITJE</td><td class="no"><div data-id="r70c3" class="no2">31</div></td><td data-id="r70c4" class=""></td><td data-id="r70c5" class=""></td><td data-id="r70c6" class=""></td><td data-id="r70c7" class=""></td><td data-id="r70c8" class="ib"></td><td data-id="r70c9" class="in"></td><td data-id="r70c10" class="in"></td><td data-id="r70c11" class="in"></td><td data-id="r70c12" class="in"></td></tr><tr data-id="r71" data-pos="4"><td class="rk"><div><p data-id="r71c1" class=""></p></div></td><td data-id="r71c2" class="dr">MAURACE</td><td class="no"><div data-id="r71c3" class="no2">46</div></td><td data-id="r71c4" class=""></td><td data-id="r71c5" class=""></td><td data-id="r71c6" class=""></td><td data-id="r71c7" class=""></td><td data-id="r71c8" class="ib"></td><td data-id="r71c9" class="in"></td><td data-id="r71c10" class="in"></td><td data-id="r71c11" class="in"></td><td data-id="r71c12" class="in"></td></tr><tr data-id="r92" data-pos="5"><td class="rk"><div><p data-id="r92c1" class=""></p></div></td><td data-id="r92c2" class="dr">OKEKE ERIK</td><td class="no"><div data-id="r92c3" class="no2">39</div></td><td data-id="r92c4" class=""></td><td data-id="r92c5" class=""></td><td data-id="r92c6" class=""></td><td data-id="r92c7" class=""></td><td data-id="r92c8" class="ib"></td><td data-id="r92c9" class="in"></td><td data-id="r92c10" class="in"></td><td data-id="r92c11" class="in"></td><td data-id="r92c12" class="in"></td></tr><tr data-id="r93" data-pos="6"><td class="rk"><div><p data-id="r93c1" class=""></p></div></td><td data-id="r93c2" class="dr">GOKARTPROF</td><td class="no"><div data-id="r93c3" class="no2">59</div></td><td data-id="r93c4" class=""></td><td data-id="r93c5" class=""></td><td data-id="r93c6" class=""></td><td data-id="r93c7" class=""></td><td data-id="r93c8" class="ib"></td><td data-id="r93c9" class="in"></td><td data-id="r93c10" class="in"></td><td data-id="r93c11" class="in"></td><td data-id="r93c12" class="in"></td></tr></tbody> ⏎ msg|| ⏎ 
+r72|*|| ⏎ 
+r73|*|| ⏎ 
+r71|*|| ⏎ 
+r70|*|| ⏎ 
+r93|*out|0 ⏎ 
+r92|*out|0 ⏎ 
+dyn1|count|31557 ⏎ 
+r72c4|tb|33.542 ⏎ r72|*i1| ⏎ 
+r73c4|tb|32.913 ⏎ r72c4|ti|33.542 ⏎ r73|*i1| ⏎ 
+r73c4|ti|32.913 ⏎ r70c4|tb|32.504 ⏎ r70|*i1| ⏎ 
+r71c4|ti|33.614 ⏎ 
+r71|*i1| ⏎ 
+dyn1|count|61545 ⏎ 
+r73c5|tb|36.214 ⏎ r73|*i2| ⏎ 
+r72c5|ti|36.485 ⏎ r72|*i2| ⏎ 
+r73c5|ti|36.214 ⏎ r70c5|tb|35.971 ⏎ r70|*i2| ⏎ 
+r71c5|ti|36.776 ⏎ r71|*i2| ⏎ 
+dyn1|count|91581 ⏎ 
+r73c1||1 ⏎ 
+r73c6|tb|23.240 ⏎ r73c7|tb|1:32.367 ⏎ r73c8|in|Vuelta 1 ⏎ r73c10|tb|1:32.367 ⏎ r73c12|in|1 ⏎ r73|*|92367|32913 ⏎ msg||Mejor vuelta : MONTYHOP - 1:32.367 ⏎ r72c1||2 ⏎ 
+r72c6|ti|23.285 ⏎ r72c7|ti|1:33.312 ⏎ r72c8|ib|0.249 ⏎ r72c9|in|0.249 ⏎ r72c10|in|1:33.312 ⏎ r72c12|in|1 ⏎ r72|*|93312|33542 ⏎ r73c6|ti|23.240 ⏎ 
+r73c7|ti|1:32.367 ⏎ r73c10|in|1:32.367 ⏎ r70c1||3 ⏎ r70c6|tb|23.151 ⏎ r70c7|tb|1:31.626 ⏎ r70c8|ib|0.515 ⏎ r70c9|in|0.266 ⏎ r70c10|tb|1:31.626 ⏎ r70c12|in|1 ⏎ r70|*|91626|32504 ⏎ msg||Mejor vuelta : HET GEITJE - 1:31.626 ⏎ 
+r70c6|ti|23.151 ⏎ r71c1||4 ⏎ r71c6|tb|22.953 ⏎ r71c7|ti|1:33.343 ⏎ r71c8|ib|1.990 ⏎ r71c9|in|1.475 ⏎ r71c10|in|1:33.343 ⏎ r71c12|in|1 ⏎ r71|*|93343|33614 ⏎ 
+r93|*|| ⏎ r92|*|| ⏎ 
+dyn1|count|121619 ⏎ 
+r73c4|tb|26.780 ⏎ r73c5|| ⏎ r73c6|| ⏎ r70c4|ti|32.504 ⏎ r73|*i1|36214 ⏎ 
+r72c4|ti|27.154 ⏎ 
+r72c5|| ⏎ r72c6|| ⏎ r72|*i1|36485 ⏎ 
+r70c4|ti|27.151 ⏎ 
+r70c5|| ⏎ r70c6|| ⏎ r70|*i1|35971 ⏎ 
+r71c4|ti|27.728 ⏎ 
+r71c5|| ⏎ r71c6|| ⏎ r71|*i1|36776 ⏎ 
+r73c4|ti|26.780 ⏎ r93c4|tb|26.348 ⏎ r93|*i1| ⏎ 
+r92c4|ti|26.538 ⏎ 
+r92|*i1| ⏎ 
+dyn1|count|151752 ⏎ 
+r73c5|ti|36.164 ⏎ 
+r73|*i2|23240 ⏎ 
+r72c5|tb|35.895 ⏎ 
+r72|*i2|23285 ⏎ 
+r70c5|ti|35.967 ⏎ 
+r70|*i2|23151 ⏎ 
+r71c5|tn|39.309 ⏎ 
+r71|*i2|22953 ⏎ 
+r72c5|ti|35.895 ⏎ 
+r93c5|tb|35.200 ⏎ r93|*i2| ⏎ 

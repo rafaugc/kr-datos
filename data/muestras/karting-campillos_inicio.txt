@@ -348,3 +348,20 @@ light|lf| ⏎ com||<p><b>15:08</b><span data-flag="chequered"></span>Llegada</p>
 dyn1|text| ⏎ 
 r80c6|tn|35.234 ⏎ r80c7|| ⏎ r80c8|| ⏎ r80|*i1|43026 ⏎ 
 r84c2|in| ⏎ 
+ ⏎ 
+r77c2|sf| ⏎ 
+r77c6|ib|33.219 ⏎ r77c7|ib|42.210 ⏎ r77c8|ib|25.945 ⏎ 
+r83c2|sf| ⏎ 
+r83c6|ib|32.941 ⏎ r83c7|ib|42.132 ⏎ r83c8|ib|26.099 ⏎ 
+r82c2|sf| ⏎ r82c6|ib|32.213 ⏎ r82c7|ib|41.482 ⏎ r82c8|ib|25.134 ⏎ 
+r85c2|sf| ⏎ 
+r85c6|ib|33.840 ⏎ r85c7|ib|41.872 ⏎ r85c8|ib|27.378 ⏎ 
+r79c2|sf| ⏎ 
+r79c6|ib|29.672 ⏎ r79c7|ib|38.928 ⏎ r79c8|ib|23.904 ⏎ 
+r81c2|sf| ⏎ r81c6|ib|33.053 ⏎ r81c7|ib|41.221 ⏎ r81c8|ib|26.158 ⏎ 
+r84c2|sf| ⏎ r84c6|ib|30.979 ⏎ r84c7|ib|37.973 ⏎ r84c8|ib|25.132 ⏎ 
+r86c2|sf| ⏎ 
+r86c6|ib|39.710 ⏎ r86c7|ib|43.412 ⏎ r86c8|ib|25.497 ⏎ 
+r80c2|sf| ⏎ 
+r80c6|ib|34.293 ⏎ r80c7|ib|43.859 ⏎ r80c8|ib|26.404 ⏎ 
+ ⏎ 

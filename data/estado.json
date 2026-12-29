@@ -6,9 +6,9 @@
   "mensajes": 349,
   "sesiones": 0,
   "errores_lectura": 0,
-  "ultima_ejecucion": "2026-12-29 09:40 UTC",
+  "ultima_ejecucion": "2026-12-29 12:21 UTC",
   "sesiones_total": 111,
-  "ultima_conexion_ok": "2026-12-29 09:40 UTC",
+  "ultima_conexion_ok": "2026-12-29 12:21 UTC",
   "ultima_sesion": "2026-12-20 19:26 carrera3"
  },
  "kartodromo-lucas-guerrero": {
@@ -27,12 +27,12 @@
   "nombre": "Kartódromo de Viana do Castelo",
   "conectado": true,
   "conexiones": 1,
-  "mensajes": 349,
+  "mensajes": 348,
   "sesiones": 0,
   "errores_lectura": 0,
-  "ultima_ejecucion": "2026-12-29 09:40 UTC",
+  "ultima_ejecucion": "2026-12-29 12:21 UTC",
   "sesiones_total": 184,
-  "ultima_conexion_ok": "2026-12-29 09:40 UTC",
+  "ultima_conexion_ok": "2026-12-29 12:21 UTC",
   "ultima_sesion": "2026-12-23 17:13 Sessão 7"
  },
  "karting-vendrell": {
@@ -42,9 +42,9 @@
   "mensajes": 349,
   "sesiones": 0,
   "errores_lectura": 0,
-  "ultima_ejecucion": "2026-12-29 09:40 UTC",
+  "ultima_ejecucion": "2026-12-29 12:21 UTC",
   "sesiones_total": 28,
-  "ultima_conexion_ok": "2026-12-29 09:40 UTC",
+  "ultima_conexion_ok": "2026-12-29 12:21 UTC",
   "ultima_sesion": "2026-11-28 17:00 CARRERA 1 4T ZUERA"
  },
  "karting-sevilla": {
@@ -54,9 +54,9 @@
   "mensajes": 349,
   "sesiones": 0,
   "errores_lectura": 0,
-  "ultima_ejecucion": "2026-12-29 09:40 UTC",
+  "ultima_ejecucion": "2026-12-29 12:21 UTC",
   "sesiones_total": 4,
-  "ultima_conexion_ok": "2026-12-29 09:40 UTC",
+  "ultima_conexion_ok": "2026-12-29 12:21 UTC",
   "ultima_sesion": "2026-12-07 23:51 CLAUDE TEST PULSERAS - TEST PULSERAS SIM"
  },
  "karting-rivas": {
@@ -78,22 +78,22 @@
   "mensajes": 349,
   "sesiones": 0,
   "errores_lectura": 0,
-  "ultima_ejecucion": "2026-12-29 09:40 UTC",
+  "ultima_ejecucion": "2026-12-29 12:21 UTC",
   "sesiones_total": 92,
-  "ultima_conexion_ok": "2026-12-29 09:40 UTC",
+  "ultima_conexion_ok": "2026-12-29 12:21 UTC",
   "ultima_sesion": "2026-12-26 13:54 ALL KARTING - CRONOS"
  },
  "karting-campillos": {
   "nombre": "Karting Campillos",
   "conectado": true,
   "conexiones": 1,
-  "mensajes": 350,
+  "mensajes": 349,
   "sesiones": 0,
   "errores_lectura": 0,
   "titulo": "Sesión 34",
-  "ultima_ejecucion": "2026-12-29 09:40 UTC",
+  "ultima_ejecucion": "2026-12-29 12:21 UTC",
   "sesiones_total": 314,
-  "ultima_conexion_ok": "2026-12-29 09:40 UTC",
+  "ultima_conexion_ok": "2026-12-29 12:21 UTC",
   "ultima_sesion": "2026-12-27 18:31 3 tanda"
  },
  "circuito-dr7": {
@@ -116,22 +116,22 @@
   "sesiones": 0,
   "errores_lectura": 0,
   "titulo": "Sesión 44",
-  "ultima_ejecucion": "2026-12-29 09:40 UTC",
+  "ultima_ejecucion": "2026-12-29 12:21 UTC",
   "sesiones_total": 221,
-  "ultima_conexion_ok": "2026-12-29 09:40 UTC",
+  "ultima_conexion_ok": "2026-12-29 12:21 UTC",
   "ultima_sesion": "2026-12-23 18:04 Sesión 37"
  },
  "karting-los-santos": {
   "nombre": "Karting Los Santos",
   "conectado": true,
   "conexiones": 1,
-  "mensajes": 349,
+  "mensajes": 350,
   "sesiones": 0,
   "errores_lectura": 0,
   "titulo": "3H LOS SANTOS - CARRERA 3H",
-  "ultima_ejecucion": "2026-12-29 09:40 UTC",
+  "ultima_ejecucion": "2026-12-29 12:21 UTC",
   "sesiones_total": 24,
-  "ultima_conexion_ok": "2026-12-29 09:40 UTC",
+  "ultima_conexion_ok": "2026-12-29 12:21 UTC",
   "ultima_sesion": "2026-12-27 10:57 3H LOS SANTOS - CARRERA 3H"
  },
  "grancanaria-karting": {
@@ -142,9 +142,9 @@
   "sesiones": 0,
   "errores_lectura": 0,
   "titulo": "Sesión 38",
-  "ultima_ejecucion": "2026-12-29 09:40 UTC",
+  "ultima_ejecucion": "2026-12-29 12:21 UTC",
   "sesiones_total": 59,
-  "ultima_conexion_ok": "2026-12-29 09:40 UTC",
+  "ultima_conexion_ok": "2026-12-29 12:21 UTC",
   "ultima_sesion": "2026-12-26 23:46 II CHRISTMAS SERIES  - HEAT 8"
  }
 }

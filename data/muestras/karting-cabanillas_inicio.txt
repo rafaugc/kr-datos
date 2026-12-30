@@ -166,3 +166,19 @@ init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#FF8000 !important; color
  ⏎ 
  ⏎ 
  ⏎ 
+light|lg| ⏎ 
+com||<p><b>18:49</b><span data-flag="green"></span>Start</p> ⏎ r23c2|sr| ⏎ r23|*|| ⏎ dyn1|countdown|600489 ⏎ 
+r23c2|in| ⏎ 
+dyn1|countdown|570416 ⏎ 
+r26c2|sr| ⏎ 
+r26|*|| ⏎ 
+r27c2|sr| ⏎ 
+r27|*|| ⏎ 
+r29c2|sr| ⏎ r29|*|| ⏎ 
+r26c2|in| ⏎ 
+dyn1|countdown|540394 ⏎ 
+r27c2|in| ⏎ 
+r29c2|in| ⏎ 
+r23c1|gs| ⏎ r23c2|su| ⏎ r23c3||1 ⏎ r23c6|tb|1:27.197 ⏎ r23c7|ib|1:27.197 ⏎ r23c9|in|1 ⏎ r23|*|87197| ⏎ 
+dyn1|countdown|510312 ⏎ 
+r23c2|in| ⏎ 

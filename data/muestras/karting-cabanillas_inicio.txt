@@ -710,3 +710,45 @@ r33c2|in| ⏎
 r33c1|gf| ⏎ 
 r40c1|gl| ⏎ r40c2|su| ⏎ r40c3||3 ⏎ r40c6|ti|54.166 ⏎ r40c7|ib|54.166 ⏎ r40c8|in|3.880 ⏎ r40c9|in|8 ⏎ r34c3||4 ⏎ r34|#|4 ⏎ r40|*|54166| ⏎ r40|#|3 ⏎ 
 r38c2|in| ⏎ 
+r39c1|gm| ⏎ 
+r39c2|su| ⏎ r39c3||5 ⏎ r39c6|ti|54.631 ⏎ r39c7|ib|54.631 ⏎ r39c8|in|4.345 ⏎ r39c9|in|8 ⏎ r37c1|gl| ⏎ r37c3||6 ⏎ r37|#|6 ⏎ r39|*|54631| ⏎ r39|#|5 ⏎ 
+r32c2|in| ⏎ 
+r40c2|in| ⏎ 
+dyn1|countdown|59159 ⏎ 
+r39c2|in| ⏎ 
+r36c2|sr| ⏎ 
+r36c6|tn|56.999 ⏎ r36c9|in|9 ⏎ r36|*|56243| ⏎ 
+r36c2|in| ⏎ 
+r35c2|sr| ⏎ r35c6|tn|59.460 ⏎ r35c9|in|9 ⏎ r35|*|58792| ⏎ 
+r34c2|sr| ⏎ r34c6|tn|55.829 ⏎ r34c9|in|9 ⏎ r34|*|55436| ⏎ 
+r35c2|in| ⏎ 
+r34c2|in| ⏎ 
+r37c2|sr| ⏎ 
+r37c6|tn|55.295 ⏎ r37c9|in|9 ⏎ r37|*|55166| ⏎ 
+dyn1|countdown|29070 ⏎ 
+r33c2|sr| ⏎ r33c6|tn|54.189 ⏎ r33c9|in|10 ⏎ r33|*|54177| ⏎ 
+r37c2|in| ⏎ 
+r32c2|sr| ⏎ 
+r32c6|tn|53.856 ⏎ r32c9|in|11 ⏎ r32|*|50286| ⏎ 
+r38c2|sr| ⏎ 
+r38c6|tn|57.341 ⏎ r38c9|in|9 ⏎ r38|*|56377| ⏎ 
+r33c2|in| ⏎ 
+r40c1|gf| ⏎ r40c2|su| ⏎ r40c3||2 ⏎ r40c6|ti|53.741 ⏎ r40c7|ib|53.741 ⏎ r40c8|in|3.455 ⏎ r40c9|in|9 ⏎ r33c1|gl| ⏎ r33c3||3 ⏎ r33|#|3 ⏎ r40|*|53741| ⏎ r40|#|2 ⏎ 
+r32c2|in| ⏎ 
+r38c2|in| ⏎ 
+r39c2|sr| ⏎ 
+r39c6|tn|55.906 ⏎ r39c9|in|9 ⏎ r39|*|54631| ⏎ 
+r40c2|in| ⏎ 
+r39c2|in| ⏎ 
+light|lf| ⏎ com||<p><b>19:43</b><span data-flag="chequered"></span>Llegada</p><p><b>19:33</b><span data-flag="green"></span>Start</p> ⏎ 
+dyn1|text| ⏎ 
+r36c2|sf| ⏎ r36c6|tn|56.168 ⏎ r36c9|in|10 ⏎ r36|*|| ⏎ 
+r34c2|sf| ⏎ r34c6|tn|55.755 ⏎ r34c9|in|10 ⏎ r34|*|| ⏎ 
+r35c2|sf| ⏎ r35c6|tn|1:00.136 ⏎ r35c9|in|10 ⏎ r35|*|| ⏎ 
+r37c2|sf| ⏎ r37c6|tn|56.329 ⏎ r37c9|in|10 ⏎ r37|*|| ⏎ 
+r33c1|gs| ⏎ r33c2|sf| ⏎ r33c3||2 ⏎ r33c6|ti|53.142 ⏎ r33c7|ib|53.142 ⏎ r33c8|in|2.856 ⏎ r33c9|in|11 ⏎ r40c1|gs| ⏎ r40c3||3 ⏎ r33|*|| ⏎ r33|#|2 ⏎ r40|#|3 ⏎ 
+r32c2|sf| ⏎ r32c6|tn|52.069 ⏎ r32c9|in|12 ⏎ r32|*|| ⏎ 
+r36c1|gf| ⏎ r38c1|gl| ⏎ r38c2|sf| ⏎ r38c6|ti|55.709 ⏎ r38c7|ib|55.709 ⏎ r38c8|in|5.423 ⏎ r38c9|in|10 ⏎ r38|*|| ⏎ 
+r40c1|gf| ⏎ 
+r40c2|sf| ⏎ r40c3||2 ⏎ r40c6|ti|53.044 ⏎ r40c7|ib|53.044 ⏎ r40c8|in|2.758 ⏎ r40c9|in|10 ⏎ r33c1|gl| ⏎ r33c3||3 ⏎ r33|#|3 ⏎ r40|*|| ⏎ r40|#|2 ⏎ 
+r39c2|sf| ⏎ 

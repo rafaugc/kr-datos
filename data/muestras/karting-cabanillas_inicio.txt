@@ -1448,3 +1448,23 @@ r16c2|sr| ⏎ r16c6|tn|58.658 ⏎ r16c9|in|9 ⏎ r16|*|57759| ⏎
 r15c1|gf| ⏎ 
 r15c2|su| ⏎ r15c3||1 ⏎ r15c6|tb|51.302 ⏎ r15c7|ib|51.302 ⏎ r15c8|in| ⏎ r15c9|in|11 ⏎ r14c1|gm| ⏎ r14c3||2 ⏎ r14c8|in|0.185 ⏎ r18c1|gl| ⏎ r18c3||3 ⏎ r18c8|in|0.393 ⏎ r10c8|in|1.625 ⏎ r17c8|in|3.218 ⏎ r11c8|in|3.862 ⏎ r20c8|in|4.499 ⏎ r19c8|in|4.859 ⏎ r16c8|in|5.775 ⏎ r13c8|in|9.195 ⏎ r12c8|in|11.041 ⏎ r14|#|2 ⏎ r15|*|51302| ⏎ r15|#|1 ⏎ r18|#|3 ⏎ 
 r11c2|in| ⏎ 
+r16c2|in| ⏎ 
+r10c2|sr| ⏎ 
+r10c6|ti|52.650 ⏎ r10c7|ib|52.650 ⏎ r10c8|in|1.348 ⏎ r10c9|in|11 ⏎ r10|*|52650| ⏎ 
+r15c2|in| ⏎ 
+light|lf| ⏎ 
+com||<p><b>14:05</b><span data-flag="chequered"></span>Llegada</p><p><b>13:55</b><span data-flag="green"></span>Start</p> ⏎ dyn1|text| ⏎ 
+r20c2|sf| ⏎ r20c6|tn|56.521 ⏎ r20c9|in|10 ⏎ r20|*|| ⏎ 
+r10c2|in| ⏎ 
+r14c2|sf| ⏎ 
+r14c6|tn|53.084 ⏎ r14c9|in|11 ⏎ r14|*|| ⏎ 
+r18c2|sf| ⏎ r18c6|tn|53.798 ⏎ r18c9|in|11 ⏎ r18|*|| ⏎ 
+r13c2|sf| ⏎ r13c6|tn|1:03.343 ⏎ r13c9|in|9 ⏎ r13|*|| ⏎ 
+r12c2|sf| ⏎ r12c6|ti|1:02.193 ⏎ r12c7|ib|1:02.193 ⏎ r12c8|in|10.891 ⏎ r12c9|in|9 ⏎ r12|*|| ⏎ 
+r17c2|sf| ⏎ r17c6|tn|56.109 ⏎ r17c9|in|11 ⏎ r17|*|| ⏎ 
+r19c2|sf| ⏎ r19c6|tn|57.526 ⏎ r19c9|in|11 ⏎ r19|*|| ⏎ 
+r11c2|sf| ⏎ r11c6|ti|54.866 ⏎ r11c7|ib|54.866 ⏎ r11c8|in|3.564 ⏎ r11c9|in|11 ⏎ r11|*|| ⏎ 
+r15c2|sf| ⏎ 
+r16c2|sf| ⏎ 
+r10c2|sf| ⏎ 
+ ⏎ 

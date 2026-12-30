@@ -520,3 +520,5 @@ r37c2|sr| ⏎ r37|*|| ⏎
 r37c2|in| ⏎ 
 dyn1|countdown|570367 ⏎ 
 r38c2|sr| ⏎ r38|*|| ⏎ 
+r38c2|in| ⏎ 
+r32c1|gs| ⏎ 

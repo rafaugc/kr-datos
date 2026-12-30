@@ -492,3 +492,11 @@ dyn1|countdown|78069 ⏎
 r42c2|in| ⏎ 
 dyn1|countdown|48112 ⏎ 
 r42c1|gf| ⏎ r41c1|gl| ⏎ r41c2|sr| ⏎ r41c6|ti|56.827 ⏎ r41c7|ib|56.827 ⏎ r41c8|in|0.739 ⏎ r41c9|in|9 ⏎ r41|*|56827| ⏎ 
+r41c2|in| ⏎ 
+r42c2|sr| ⏎ 
+r42c6|tn|58.612 ⏎ r42c9|in|9 ⏎ r42|*|56915| ⏎ 
+r42c2|in| ⏎ 
+dyn1|countdown|18055 ⏎ 
+light|lf| ⏎ com||<p><b>19:30</b><span data-flag="chequered"></span>Llegada</p><p><b>19:20</b><span data-flag="green"></span>Start</p> ⏎ dyn1|text| ⏎ 
+r41c2|sf| ⏎ r41c6|ti|56.732 ⏎ r41c7|ib|56.732 ⏎ r41c8|in|0.644 ⏎ r41c9|in|10 ⏎ r41|*|| ⏎ 
+r42c2|sf| ⏎ 

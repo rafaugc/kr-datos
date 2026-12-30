@@ -451,3 +451,8 @@ r42c2|in| ⏎
 r41c2|in| ⏎ 
 dyn1|countdown|438858 ⏎ 
 dyn1|countdown|408892 ⏎ 
+r41c1|gs| ⏎ r41c2|sr| ⏎ r41c6|tb|1:00.508 ⏎ r41c7|ib|1:00.508 ⏎ r41c9|in|3 ⏎ r42c1|gs| ⏎ r42c8|in|1.177 ⏎ r41|*|60508| ⏎ 
+r42c2|sr| ⏎ r42c6|tn|1:08.134 ⏎ r42c9|in|3 ⏎ r42|*|61685| ⏎ 
+r41c2|in| ⏎ 
+r42c2|in| ⏎ 
+dyn1|countdown|378830 ⏎ 

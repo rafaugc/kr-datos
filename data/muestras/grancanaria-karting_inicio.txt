@@ -1,146 +1,4 @@
-init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#0080FF !important; color:#FFFFFF !important; ⏎ css|no2|border-bottom-color:#008000 !important; color:#FFFFFF !important; ⏎ css|no3|border-bottom-color:#FF8040 !important; color:#000000 !important; ⏎ css|no4|border-bottom-color:#FFFF00 !important; color:#000000 !important; ⏎ css|no5|border-bottom-color:#FF0080 !important; color:#FFFFFF !important; ⏎ css|no6|border-bottom-color:#FF80C0 !important; color:#000000 !important; ⏎ css|no7|border-bottom-color:#8080C0 !important; color:#FFFFFF !important; ⏎ css|no9|border-bottom-color:#0080C0 !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1|| ⏎ title2||Sesión 1 ⏎ dyn1|text|00:10:00 ⏎ light|lr| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Pista Junior GKC (630m) ⏎ com|| ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="31" data-min="16">Piloto</td><td data-id="c6" data-type="llp" data-pr="2" data-width="22" data-min="7">Última vuelta</td><td data-id="c7" data-type="blp" data-pr="1" data-width="22" data-min="7">Mejor vuelta</td><td data-id="c8" data-type="gap" data-pr="4" data-width="15" data-min="7">Gap</td><td data-id="c9" data-type="tlp" data-pr="5" data-width="8" data-min="4">Vueltas</td></tr></tbody> ⏎ msg|| ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
-init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#0080FF !important; color:#FFFFFF !important; ⏎ css|no2|border-bottom-color:#008000 !important; color:#FFFFFF !important; ⏎ css|no3|border-bottom-color:#FF8040 !important; color:#000000 !important; ⏎ css|no4|border-bottom-color:#FFFF00 !important; color:#000000 !important; ⏎ css|no5|border-bottom-color:#FF0080 !important; color:#FFFFFF !important; ⏎ css|no6|border-bottom-color:#FF80C0 !important; color:#000000 !important; ⏎ css|no7|border-bottom-color:#8080C0 !important; color:#FFFFFF !important; ⏎ css|no9|border-bottom-color:#0080C0 !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1||VI MSS ⏎ title2||WARM UP 1A ⏎ dyn1|text|00:05:00 ⏎ light|lr| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Pista Junior GKC (630m) ⏎ com|| ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="31" data-min="16">Piloto</td><td data-id="c6" data-type="llp" data-pr="2" data-width="22" data-min="7">Última vuelta</td><td data-id="c7" data-type="blp" data-pr="1" data-width="22" data-min="7">Mejor vuelta</td><td data-id="c8" data-type="gap" data-pr="4" data-width="15" data-min="7">Gap</td><td data-id="c9" data-type="tlp" data-pr="5" data-width="8" data-min="4">Vueltas</td></tr><tr data-id="r6531" data-pos="1"><td data-id="r6531c1" class="in"></td><td data-id="r6531c2" class="in"></td><td class="rk"><div><p data-id="r6531c3" class=""></p></div></td><td class="no"><div data-id="r6531c4" class="no7">7</div></td><td data-id="r6531c5" class="dr">ALFONSO MARISTANY</td><td data-id="r6531c6" class=""></td><td data-id="r6531c7" class="ib"></td><td data-id="r6531c8" class="in"></td><td data-id="r6531c9" class="in"></td></tr><tr data-id="r6532" data-pos="2"><td data-id="r6532c1" class="in"></td><td data-id="r6532c2" class="in"></td><td class="rk"><div><p data-id="r6532c3" class=""></p></div></td><td class="no"><div data-id="r6532c4" class="no7">3</div></td><td data-id="r6532c5" class="dr">ALISA VERIASOVA</td><td data-id="r6532c6" class=""></td><td data-id="r6532c7" class="ib"></td><td data-id="r6532c8" class="in"></td><td data-id="r6532c9" class="in"></td></tr><tr data-id="r6534" data-pos="3"><td data-id="r6534c1" class="in"></td><td data-id="r6534c2" class="in"></td><td class="rk"><div><p data-id="r6534c3" class=""></p></div></td><td class="no"><div data-id="r6534c4" class="no7">8</div></td><td data-id="r6534c5" class="dr">ANGEL GARCIA</td><td data-id="r6534c6" class=""></td><td data-id="r6534c7" class="ib"></td><td data-id="r6534c8" class="in"></td><td data-id="r6534c9" class="in"></td></tr><tr data-id="r6536" data-pos="4"><td data-id="r6536c1" class="in"></td><td data-id="r6536c2" class="in"></td><td class="rk"><div><p data-id="r6536c3" class=""></p></div></td><td class="no"><div data-id="r6536c4" class="no7">9</div></td><td data-id="r6536c5" class="dr">MARRERO ÁLAMO Cristian</td><td data-id="r6536c6" class=""></td><td data-id="r6536c7" class="ib"></td><td data-id="r6536c8" class="in"></td><td data-id="r6536c9" class="in"></td></tr><tr data-id="r6537" data-pos="5"><td data-id="r6537c1" class="in"></td><td data-id="r6537c2" class="in"></td><td class="rk"><div><p data-id="r6537c3" class=""></p></div></td><td class="no"><div data-id="r6537c4" class="no7">14</div></td><td data-id="r6537c5" class="dr">LOPEZ Daniel</td><td data-id="r6537c6" class=""></td><td data-id="r6537c7" class="ib"></td><td data-id="r6537c8" class="in"></td><td data-id="r6537c9" class="in"></td></tr></tbody> ⏎ msg|| ⏎ 
-init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#0080FF !important; color:#FFFFFF !important; ⏎ css|no2|border-bottom-color:#008000 !important; color:#FFFFFF !important; ⏎ css|no3|border-bottom-color:#FF8040 !important; color:#000000 !important; ⏎ css|no4|border-bottom-color:#FFFF00 !important; color:#000000 !important; ⏎ css|no5|border-bottom-color:#FF0080 !important; color:#FFFFFF !important; ⏎ css|no6|border-bottom-color:#FF80C0 !important; color:#000000 !important; ⏎ css|no7|border-bottom-color:#8080C0 !important; color:#FFFFFF !important; ⏎ css|no9|border-bottom-color:#0080C0 !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1||VI MSS ⏎ title2||WARM UP 1A ⏎ dyn1|text|00:05:00 ⏎ light|lr| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Pista Junior GKC (630m) ⏎ com|| ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="31" data-min="16">Piloto</td><td data-id="c6" data-type="llp" data-pr="2" data-width="22" data-min="7">Última vuelta</td><td data-id="c7" data-type="blp" data-pr="1" data-width="22" data-min="7">Mejor vuelta</td><td data-id="c8" data-type="gap" data-pr="4" data-width="15" data-min="7">Gap</td><td data-id="c9" data-type="tlp" data-pr="5" data-width="8" data-min="4">Vueltas</td></tr><tr data-id="r6531" data-pos="1"><td data-id="r6531c1" class="in"></td><td data-id="r6531c2" class="in"></td><td class="rk"><div><p data-id="r6531c3" class=""></p></div></td><td class="no"><div data-id="r6531c4" class="no7">7</div></td><td data-id="r6531c5" class="dr">ALFONSO MARISTANY</td><td data-id="r6531c6" class=""></td><td data-id="r6531c7" class="ib"></td><td data-id="r6531c8" class="in"></td><td data-id="r6531c9" class="in"></td></tr><tr data-id="r6532" data-pos="2"><td data-id="r6532c1" class="in"></td><td data-id="r6532c2" class="in"></td><td class="rk"><div><p data-id="r6532c3" class=""></p></div></td><td class="no"><div data-id="r6532c4" class="no7">3</div></td><td data-id="r6532c5" class="dr">ALISA VERIASOVA</td><td data-id="r6532c6" class=""></td><td data-id="r6532c7" class="ib"></td><td data-id="r6532c8" class="in"></td><td data-id="r6532c9" class="in"></td></tr><tr data-id="r6534" data-pos="3"><td data-id="r6534c1" class="in"></td><td data-id="r6534c2" class="in"></td><td class="rk"><div><p data-id="r6534c3" class=""></p></div></td><td class="no"><div data-id="r6534c4" class="no7">8</div></td><td data-id="r6534c5" class="dr">ANGEL GARCIA</td><td data-id="r6534c6" class=""></td><td data-id="r6534c7" class="ib"></td><td data-id="r6534c8" class="in"></td><td data-id="r6534c9" class="in"></td></tr><tr data-id="r6536" data-pos="4"><td data-id="r6536c1" class="in"></td><td data-id="r6536c2" class="in"></td><td class="rk"><div><p data-id="r6536c3" class=""></p></div></td><td class="no"><div data-id="r6536c4" class="no7">9</div></td><td data-id="r6536c5" class="dr">MARRERO ÁLAMO Cristian</td><td data-id="r6536c6" class=""></td><td data-id="r6536c7" class="ib"></td><td data-id="r6536c8" class="in"></td><td data-id="r6536c9" class="in"></td></tr><tr data-id="r6537" data-pos="5"><td data-id="r6537c1" class="in"></td><td data-id="r6537c2" class="in"></td><td class="rk"><div><p data-id="r6537c3" class=""></p></div></td><td class="no"><div data-id="r6537c4" class="no7">14</div></td><td data-id="r6537c5" class="dr">LOPEZ Daniel</td><td data-id="r6537c6" class=""></td><td data-id="r6537c7" class="ib"></td><td data-id="r6537c8" class="in"></td><td data-id="r6537c9" class="in"></td></tr><tr data-id="r6541" data-pos="6"><td data-id="r6541c1" class="in"></td><td data-id="r6541c2" class="in"></td><td class="rk"><div><p data-id="r6541c3" class=""></p></div></td><td class="no"><div data-id="r6541c4" class="no7">5</div></td><td data-id="r6541c5" class="dr">HIGUERA Diego</td><td data-id="r6541c6" class=""></td><td data-id="r6541c7" class="ib"></td><td data-id="r6541c8" class="in"></td><td data-id="r6541c9" class="in"></td></tr><tr data-id="r6542" data-pos="7"><td data-id="r6542c1" class="in"></td><td data-id="r6542c2" class="in"></td><td class="rk"><div><p data-id="r6542c3" class=""></p></div></td><td class="no"><div data-id="r6542c4" class="no7">4</div></td><td data-id="r6542c5" class="dr">REDONDO NÚÑEZ Erik</td><td data-id="r6542c6" class=""></td><td data-id="r6542c7" class="ib"></td><td data-id="r6542c8" class="in"></td><td data-id="r6542c9" class="in"></td></tr><tr data-id="r6543" data-pos="8"><td data-id="r6543c1" class="in"></td><td data-id="r6543c2" class="in"></td><td class="rk"><div><p data-id="r6543c3" class=""></p></div></td><td class="no"><div data-id="r6543c4" class="no7">1</div></td><td data-id="r6543c5" class="dr">GARCIA LOPEZ Federico</td><td data-id="r6543c6" class=""></td><td data-id="r6543c7" class="ib"></td><td data-id="r6543c8" class="in"></td><td data-id="r6543c9" class="in"></td></tr><tr data-id="r6546" data-pos="9"><td data-id="r6546c1" class="in"></td><td data-id="r6546c2" class="in"></td><td class="rk"><div><p data-id="r6546c3" class=""></p></div></td><td class="no"><div data-id="r6546c4" class="no7">12</div></td><td data-id="r6546c5" class="dr">SANTANA Héctor</td><td data-id="r6546c6" class=""></td><td data-id="r6546c7" class="ib"></td><td data-id="r6546c8" class="in"></td><td data-id="r6546c9" class="in"></td></tr><tr data-id="r6547" data-pos="10"><td data-id="r6547c1" class="in"></td><td data-id="r6547c2" class="in"></td><td class="rk"><div><p data-id="r6547c3" class=""></p></div></td><td class="no"><div data-id="r6547c4" class="no7">6</div></td><td data-id="r6547c5" class="dr">PLANELLS Jaimilton</td><td data-id="r6547c6" class=""></td><td data-id="r6547c7" class="ib"></td><td data-id="r6547c8" class="in"></td><td data-id="r6547c9" class="in"></td></tr></tbody> ⏎ msg|| ⏎ 
-init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#0080FF !important; color:#FFFFFF !important; ⏎ css|no2|border-bottom-color:#008000 !important; color:#FFFFFF !important; ⏎ css|no3|border-bottom-color:#FF8040 !important; color:#000000 !important; ⏎ css|no4|border-bottom-color:#FFFF00 !important; color:#000000 !important; ⏎ css|no5|border-bottom-color:#FF0080 !important; color:#FFFFFF !important; ⏎ css|no6|border-bottom-color:#FF80C0 !important; color:#000000 !important; ⏎ css|no7|border-bottom-color:#8080C0 !important; color:#FFFFFF !important; ⏎ css|no9|border-bottom-color:#0080C0 !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1||VI MSS ⏎ title2||WARM UP 1A ⏎ dyn1|text|00:05:00 ⏎ light|lr| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Pista Junior GKC (630m) ⏎ com|| ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="31" data-min="16">Piloto</td><td data-id="c6" data-type="llp" data-pr="2" data-width="22" data-min="7">Última vuelta</td><td data-id="c7" data-type="blp" data-pr="1" data-width="22" data-min="7">Mejor vuelta</td><td data-id="c8" data-type="gap" data-pr="4" data-width="15" data-min="7">Gap</td><td data-id="c9" data-type="tlp" data-pr="5" data-width="8" data-min="4">Vueltas</td></tr><tr data-id="r6531" data-pos="1"><td data-id="r6531c1" class="in"></td><td data-id="r6531c2" class="in"></td><td class="rk"><div><p data-id="r6531c3" class=""></p></div></td><td class="no"><div data-id="r6531c4" class="no7">7</div></td><td data-id="r6531c5" class="dr">ALFONSO MARISTANY</td><td data-id="r6531c6" class=""></td><td data-id="r6531c7" class="ib"></td><td data-id="r6531c8" class="in"></td><td data-id="r6531c9" class="in"></td></tr><tr data-id="r6532" data-pos="2"><td data-id="r6532c1" class="in"></td><td data-id="r6532c2" class="in"></td><td class="rk"><div><p data-id="r6532c3" class=""></p></div></td><td class="no"><div data-id="r6532c4" class="no7">3</div></td><td data-id="r6532c5" class="dr">ALISA VERIASOVA</td><td data-id="r6532c6" class=""></td><td data-id="r6532c7" class="ib"></td><td data-id="r6532c8" class="in"></td><td data-id="r6532c9" class="in"></td></tr><tr data-id="r6534" data-pos="3"><td data-id="r6534c1" class="in"></td><td data-id="r6534c2" class="in"></td><td class="rk"><div><p data-id="r6534c3" class=""></p></div></td><td class="no"><div data-id="r6534c4" class="no7">8</div></td><td data-id="r6534c5" class="dr">ANGEL GARCIA</td><td data-id="r6534c6" class=""></td><td data-id="r6534c7" class="ib"></td><td data-id="r6534c8" class="in"></td><td data-id="r6534c9" class="in"></td></tr><tr data-id="r6536" data-pos="4"><td data-id="r6536c1" class="in"></td><td data-id="r6536c2" class="in"></td><td class="rk"><div><p data-id="r6536c3" class=""></p></div></td><td class="no"><div data-id="r6536c4" class="no7">9</div></td><td data-id="r6536c5" class="dr">MARRERO ÁLAMO Cristian</td><td data-id="r6536c6" class=""></td><td data-id="r6536c7" class="ib"></td><td data-id="r6536c8" class="in"></td><td data-id="r6536c9" class="in"></td></tr><tr data-id="r6537" data-pos="5"><td data-id="r6537c1" class="in"></td><td data-id="r6537c2" class="in"></td><td class="rk"><div><p data-id="r6537c3" class=""></p></div></td><td class="no"><div data-id="r6537c4" class="no7">14</div></td><td data-id="r6537c5" class="dr">LOPEZ Daniel</td><td data-id="r6537c6" class=""></td><td data-id="r6537c7" class="ib"></td><td data-id="r6537c8" class="in"></td><td data-id="r6537c9" class="in"></td></tr><tr data-id="r6541" data-pos="6"><td data-id="r6541c1" class="in"></td><td data-id="r6541c2" class="in"></td><td class="rk"><div><p data-id="r6541c3" class=""></p></div></td><td class="no"><div data-id="r6541c4" class="no7">5</div></td><td data-id="r6541c5" class="dr">HIGUERA Diego</td><td data-id="r6541c6" class=""></td><td data-id="r6541c7" class="ib"></td><td data-id="r6541c8" class="in"></td><td data-id="r6541c9" class="in"></td></tr><tr data-id="r6542" data-pos="7"><td data-id="r6542c1" class="in"></td><td data-id="r6542c2" class="in"></td><td class="rk"><div><p data-id="r6542c3" class=""></p></div></td><td class="no"><div data-id="r6542c4" class="no7">4</div></td><td data-id="r6542c5" class="dr">REDONDO NÚÑEZ Erik</td><td data-id="r6542c6" class=""></td><td data-id="r6542c7" class="ib"></td><td data-id="r6542c8" class="in"></td><td data-id="r6542c9" class="in"></td></tr><tr data-id="r6543" data-pos="8"><td data-id="r6543c1" class="in"></td><td data-id="r6543c2" class="in"></td><td class="rk"><div><p data-id="r6543c3" class=""></p></div></td><td class="no"><div data-id="r6543c4" class="no7">1</div></td><td data-id="r6543c5" class="dr">GARCIA LOPEZ Federico</td><td data-id="r6543c6" class=""></td><td data-id="r6543c7" class="ib"></td><td data-id="r6543c8" class="in"></td><td data-id="r6543c9" class="in"></td></tr><tr data-id="r6546" data-pos="9"><td data-id="r6546c1" class="in"></td><td data-id="r6546c2" class="in"></td><td class="rk"><div><p data-id="r6546c3" class=""></p></div></td><td class="no"><div data-id="r6546c4" class="no7">12</div></td><td data-id="r6546c5" class="dr">SANTANA Héctor</td><td data-id="r6546c6" class=""></td><td data-id="r6546c7" class="ib"></td><td data-id="r6546c8" class="in"></td><td data-id="r6546c9" class="in"></td></tr><tr data-id="r6547" data-pos="10"><td data-id="r6547c1" class="in"></td><td data-id="r6547c2" class="in"></td><td class="rk"><div><p data-id="r6547c3" class=""></p></div></td><td class="no"><div data-id="r6547c4" class="no7">6</div></td><td data-id="r6547c5" class="dr">PLANELLS Jaimilton</td><td data-id="r6547c6" class=""></td><td data-id="r6547c7" class="ib"></td><td data-id="r6547c8" class="in"></td><td data-id="r6547c9" class="in"></td></tr><tr data-id="r6548" data-pos="11"><td data-id="r6548c1" class="in"></td><td data-id="r6548c2" class="in"></td><td class="rk"><div><p data-id="r6548c3" class=""></p></div></td><td class="no"><div data-id="r6548c4" class="no7">10</div></td><td data-id="r6548c5" class="dr">CASTELLANO RODRIGUEZ Jorge</td><td data-id="r6548c6" class=""></td><td data-id="r6548c7" class="ib"></td><td data-id="r6548c8" class="in"></td><td data-id="r6548c9" class="in"></td></tr><tr data-id="r6550" data-pos="12"><td data-id="r6550c1" class="in"></td><td data-id="r6550c2" class="in"></td><td class="rk"><div><p data-id="r6550c3" class=""></p></div></td><td class="no"><div data-id="r6550c4" class="no7">13</div></td><td data-id="r6550c5" class="dr">CHICHARRO BÁEZ Jose Luis</td><td data-id="r6550c6" class=""></td><td data-id="r6550c7" class="ib"></td><td data-id="r6550c8" class="in"></td><td data-id="r6550c9" class="in"></td></tr><tr data-id="r6554" data-pos="13"><td data-id="r6554c1" class="in"></td><td data-id="r6554c2" class="in"></td><td class="rk"><div><p data-id="r6554c3" class=""></p></div></td><td class="no"><div data-id="r6554c4" class="no7">15</div></td><td data-id="r6554c5" class="dr">GODOY Nacor</td><td data-id="r6554c6" class=""></td><td data-id="r6554c7" class="ib"></td><td data-id="r6554c8" class="in"></td><td data-id="r6554c9" class="in"></td></tr><tr data-id="r6555" data-pos="14"><td data-id="r6555c1" class="in"></td><td data-id="r6555c2" class="in"></td><td class="rk"><div><p data-id="r6555c3" class=""></p></div></td><td class="no"><div data-id="r6555c4" class="no7">2</div></td><td data-id="r6555c5" class="dr">CASTELLANO Néstor</td><td data-id="r6555c6" class=""></td><td data-id="r6555c7" class="ib"></td><td data-id="r6555c8" class="in"></td><td data-id="r6555c9" class="in"></td></tr><tr data-id="r6556" data-pos="15"><td data-id="r6556c1" class="in"></td><td data-id="r6556c2" class="in"></td><td class="rk"><div><p data-id="r6556c3" class=""></p></div></td><td class="no"><div data-id="r6556c4" class="no7">16</div></td><td data-id="r6556c5" class="dr">TORRES Oliver</td><td data-id="r6556c6" class=""></td><td data-id="r6556c7" class="ib"></td><td data-id="r6556c8" class="in"></td><td data-id="r6556c9" class="in"></td></tr><tr data-id="r6559" data-pos="16"><td data-id="r6559c1" class="in"></td><td data-id="r6559c2" class="in"></td><td class="rk"><div><p data-id="r6559c3" class=""></p></div></td><td class="no"><div data-id="r6559c4" class="no7">11</div></td><td data-id="r6559c5" class="dr">REDONDO RODRÍGUEZ Roberto</td><td data-id="r6559c6" class=""></td><td data-id="r6559c7" class="ib"></td><td data-id="r6559c8" class="in"></td><td data-id="r6559c9" class="in"></td></tr></tbody> ⏎ msg|| ⏎ 
 init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#0080FF !important; color:#FFFFFF !important; ⏎ css|no2|border-bottom-color:#008000 !important; color:#FFFFFF !important; ⏎ css|no3|border-bottom-color:#FF8040 !important; color:#000000 !important; ⏎ css|no4|border-bottom-color:#FFFF00 !important; color:#000000 !important; ⏎ css|no5|border-bottom-color:#FF0080 !important; color:#FFFFFF !important; ⏎ css|no6|border-bottom-color:#FF80C0 !important; color:#000000 !important; ⏎ css|no7|border-bottom-color:#8080C0 !important; color:#FFFFFF !important; ⏎ css|no9|border-bottom-color:#0080C0 !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1||VI MSS ⏎ title2||WARM UP 1A ⏎ dyn1|text|00:05:00 ⏎ light|lr| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Pista Junior GKC (630m) ⏎ com|| ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="31" data-min="16">Piloto</td><td data-id="c6" data-type="llp" data-pr="2" data-width="22" data-min="7">Última vuelta</td><td data-id="c7" data-type="blp" data-pr="1" data-width="22" data-min="7">Mejor vuelta</td><td data-id="c8" data-type="gap" data-pr="4" data-width="15" data-min="7">Gap</td><td data-id="c9" data-type="tlp" data-pr="5" data-width="8" data-min="4">Vueltas</td></tr><tr data-id="r6531" data-pos="1"><td data-id="r6531c1" class="in"></td><td data-id="r6531c2" class="in"></td><td class="rk"><div><p data-id="r6531c3" class=""></p></div></td><td class="no"><div data-id="r6531c4" class="no7">7</div></td><td data-id="r6531c5" class="dr">ALFONSO MARISTANY</td><td data-id="r6531c6" class=""></td><td data-id="r6531c7" class="ib"></td><td data-id="r6531c8" class="in"></td><td data-id="r6531c9" class="in"></td></tr><tr data-id="r6532" data-pos="2"><td data-id="r6532c1" class="in"></td><td data-id="r6532c2" class="in"></td><td class="rk"><div><p data-id="r6532c3" class=""></p></div></td><td class="no"><div data-id="r6532c4" class="no7">3</div></td><td data-id="r6532c5" class="dr">ALISA VERIASOVA</td><td data-id="r6532c6" class=""></td><td data-id="r6532c7" class="ib"></td><td data-id="r6532c8" class="in"></td><td data-id="r6532c9" class="in"></td></tr><tr data-id="r6534" data-pos="3"><td data-id="r6534c1" class="in"></td><td data-id="r6534c2" class="in"></td><td class="rk"><div><p data-id="r6534c3" class=""></p></div></td><td class="no"><div data-id="r6534c4" class="no7">8</div></td><td data-id="r6534c5" class="dr">ANGEL GARCIA</td><td data-id="r6534c6" class=""></td><td data-id="r6534c7" class="ib"></td><td data-id="r6534c8" class="in"></td><td data-id="r6534c9" class="in"></td></tr><tr data-id="r6536" data-pos="4"><td data-id="r6536c1" class="in"></td><td data-id="r6536c2" class="in"></td><td class="rk"><div><p data-id="r6536c3" class=""></p></div></td><td class="no"><div data-id="r6536c4" class="no7">9</div></td><td data-id="r6536c5" class="dr">MARRERO ÁLAMO Cristian</td><td data-id="r6536c6" class=""></td><td data-id="r6536c7" class="ib"></td><td data-id="r6536c8" class="in"></td><td data-id="r6536c9" class="in"></td></tr><tr data-id="r6537" data-pos="5"><td data-id="r6537c1" class="in"></td><td data-id="r6537c2" class="in"></td><td class="rk"><div><p data-id="r6537c3" class=""></p></div></td><td class="no"><div data-id="r6537c4" class="no7">14</div></td><td data-id="r6537c5" class="dr">LOPEZ Daniel</td><td data-id="r6537c6" class=""></td><td data-id="r6537c7" class="ib"></td><td data-id="r6537c8" class="in"></td><td data-id="r6537c9" class="in"></td></tr><tr data-id="r6541" data-pos="6"><td data-id="r6541c1" class="in"></td><td data-id="r6541c2" class="in"></td><td class="rk"><div><p data-id="r6541c3" class=""></p></div></td><td class="no"><div data-id="r6541c4" class="no7">5</div></td><td data-id="r6541c5" class="dr">HIGUERA Diego</td><td data-id="r6541c6" class=""></td><td data-id="r6541c7" class="ib"></td><td data-id="r6541c8" class="in"></td><td data-id="r6541c9" class="in"></td></tr><tr data-id="r6542" data-pos="7"><td data-id="r6542c1" class="in"></td><td data-id="r6542c2" class="in"></td><td class="rk"><div><p data-id="r6542c3" class=""></p></div></td><td class="no"><div data-id="r6542c4" class="no7">4</div></td><td data-id="r6542c5" class="dr">REDONDO NÚÑEZ Erik</td><td data-id="r6542c6" class=""></td><td data-id="r6542c7" class="ib"></td><td data-id="r6542c8" class="in"></td><td data-id="r6542c9" class="in"></td></tr><tr data-id="r6543" data-pos="8"><td data-id="r6543c1" class="in"></td><td data-id="r6543c2" class="in"></td><td class="rk"><div><p data-id="r6543c3" class=""></p></div></td><td class="no"><div data-id="r6543c4" class="no7">1</div></td><td data-id="r6543c5" class="dr">GARCIA LOPEZ Federico</td><td data-id="r6543c6" class=""></td><td data-id="r6543c7" class="ib"></td><td data-id="r6543c8" class="in"></td><td data-id="r6543c9" class="in"></td></tr><tr data-id="r6546" data-pos="9"><td data-id="r6546c1" class="in"></td><td data-id="r6546c2" class="in"></td><td class="rk"><div><p data-id="r6546c3" class=""></p></div></td><td class="no"><div data-id="r6546c4" class="no7">12</div></td><td data-id="r6546c5" class="dr">SANTANA Héctor</td><td data-id="r6546c6" class=""></td><td data-id="r6546c7" class="ib"></td><td data-id="r6546c8" class="in"></td><td data-id="r6546c9" class="in"></td></tr><tr data-id="r6547" data-pos="10"><td data-id="r6547c1" class="in"></td><td data-id="r6547c2" class="in"></td><td class="rk"><div><p data-id="r6547c3" class=""></p></div></td><td class="no"><div data-id="r6547c4" class="no7">6</div></td><td data-id="r6547c5" class="dr">PLANELLS Jaimilton</td><td data-id="r6547c6" class=""></td><td data-id="r6547c7" class="ib"></td><td data-id="r6547c8" class="in"></td><td data-id="r6547c9" class="in"></td></tr><tr data-id="r6548" data-pos="11"><td data-id="r6548c1" class="in"></td><td data-id="r6548c2" class="in"></td><td class="rk"><div><p data-id="r6548c3" class=""></p></div></td><td class="no"><div data-id="r6548c4" class="no7">10</div></td><td data-id="r6548c5" class="dr">CASTELLANO RODRIGUEZ Jorge</td><td data-id="r6548c6" class=""></td><td data-id="r6548c7" class="ib"></td><td data-id="r6548c8" class="in"></td><td data-id="r6548c9" class="in"></td></tr><tr data-id="r6550" data-pos="12"><td data-id="r6550c1" class="in"></td><td data-id="r6550c2" class="in"></td><td class="rk"><div><p data-id="r6550c3" class=""></p></div></td><td class="no"><div data-id="r6550c4" class="no7">13</div></td><td data-id="r6550c5" class="dr">CHICHARRO BÁEZ Jose Luis</td><td data-id="r6550c6" class=""></td><td data-id="r6550c7" class="ib"></td><td data-id="r6550c8" class="in"></td><td data-id="r6550c9" class="in"></td></tr><tr data-id="r6554" data-pos="13"><td data-id="r6554c1" class="in"></td><td data-id="r6554c2" class="in"></td><td class="rk"><div><p data-id="r6554c3" class=""></p></div></td><td class="no"><div data-id="r6554c4" class="no7">15</div></td><td data-id="r6554c5" class="dr">GODOY Nacor</td><td data-id="r6554c6" class=""></td><td data-id="r6554c7" class="ib"></td><td data-id="r6554c8" class="in"></td><td data-id="r6554c9" class="in"></td></tr><tr data-id="r6555" data-pos="14"><td data-id="r6555c1" class="in"></td><td data-id="r6555c2" class="in"></td><td class="rk"><div><p data-id="r6555c3" class=""></p></div></td><td class="no"><div data-id="r6555c4" class="no7">2</div></td><td data-id="r6555c5" class="dr">CASTELLANO Néstor</td><td data-id="r6555c6" class=""></td><td data-id="r6555c7" class="ib"></td><td data-id="r6555c8" class="in"></td><td data-id="r6555c9" class="in"></td></tr><tr data-id="r6556" data-pos="15"><td data-id="r6556c1" class="in"></td><td data-id="r6556c2" class="in"></td><td class="rk"><div><p data-id="r6556c3" class=""></p></div></td><td class="no"><div data-id="r6556c4" class="no7">16</div></td><td data-id="r6556c5" class="dr">TORRES Oliver</td><td data-id="r6556c6" class=""></td><td data-id="r6556c7" class="ib"></td><td data-id="r6556c8" class="in"></td><td data-id="r6556c9" class="in"></td></tr><tr data-id="r6559" data-pos="16"><td data-id="r6559c1" class="in"></td><td data-id="r6559c2" class="in"></td><td class="rk"><div><p data-id="r6559c3" class=""></p></div></td><td class="no"><div data-id="r6559c4" class="no7">11</div></td><td data-id="r6559c5" class="dr">REDONDO RODRÍGUEZ Roberto</td><td data-id="r6559c6" class=""></td><td data-id="r6559c7" class="ib"></td><td data-id="r6559c8" class="in"></td><td data-id="r6559c9" class="in"></td></tr><tr data-id="r6563" data-pos="17"><td data-id="r6563c1" class="in"></td><td data-id="r6563c2" class="in"></td><td class="rk"><div><p data-id="r6563c3" class=""></p></div></td><td class="no"><div data-id="r6563c4" class="no7">34</div></td><td data-id="r6563c5" class="dr">SEBASTIAN NIENHUIS</td><td data-id="r6563c6" class=""></td><td data-id="r6563c7" class="ib"></td><td data-id="r6563c8" class="in"></td><td data-id="r6563c9" class="in"></td></tr></tbody> ⏎ msg|| ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
  ⏎ 
 init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#0080FF !important; color:#FFFFFF !important; ⏎ css|no2|border-bottom-color:#008000 !important; color:#FFFFFF !important; ⏎ css|no3|border-bottom-color:#FF8040 !important; color:#000000 !important; ⏎ css|no4|border-bottom-color:#FFFF00 !important; color:#000000 !important; ⏎ css|no5|border-bottom-color:#FF0080 !important; color:#FFFFFF !important; ⏎ css|no6|border-bottom-color:#FF80C0 !important; color:#000000 !important; ⏎ css|no7|border-bottom-color:#8080C0 !important; color:#FFFFFF !important; ⏎ css|no9|border-bottom-color:#0080C0 !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1|| ⏎ title2||Sesión 1 ⏎ dyn1|text|00:10:00 ⏎ light|lr| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Pista Junior GKC (630m) ⏎ com|| ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="31" data-min="16">Piloto</td><td data-id="c6" data-type="llp" data-pr="2" data-width="22" data-min="7">Última vuelta</td><td data-id="c7" data-type="blp" data-pr="1" data-width="22" data-min="7">Mejor vuelta</td><td data-id="c8" data-type="gap" data-pr="4" data-width="15" data-min="7">Gap</td><td data-id="c9" data-type="tlp" data-pr="5" data-width="8" data-min="4">Vueltas</td></tr></tbody> ⏎ msg|| ⏎ 
 init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#0080FF !important; color:#FFFFFF !important; ⏎ css|no2|border-bottom-color:#008000 !important; color:#FFFFFF !important; ⏎ css|no3|border-bottom-color:#FF8040 !important; color:#000000 !important; ⏎ css|no4|border-bottom-color:#FFFF00 !important; color:#000000 !important; ⏎ css|no5|border-bottom-color:#FF0080 !important; color:#FFFFFF !important; ⏎ css|no6|border-bottom-color:#FF80C0 !important; color:#000000 !important; ⏎ css|no7|border-bottom-color:#8080C0 !important; color:#FFFFFF !important; ⏎ css|no9|border-bottom-color:#0080C0 !important; color:#FFFFFF !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1|| ⏎ title2||Sesión 1 ⏎ dyn1|text|00:10:00 ⏎ light|lr| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Pista Junior GKC (630m) ⏎ com|| ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="31" data-min="16">Piloto</td><td data-id="c6" data-type="llp" data-pr="2" data-width="22" data-min="7">Última vuelta</td><td data-id="c7" data-type="blp" data-pr="1" data-width="22" data-min="7">Mejor vuelta</td><td data-id="c8" data-type="gap" data-pr="4" data-width="15" data-min="7">Gap</td><td data-id="c9" data-type="tlp" data-pr="5" data-width="8" data-min="4">Vueltas</td></tr><tr data-id="r127" data-pos="1"><td data-id="r127c1" class="in"></td><td data-id="r127c2" class="in"></td><td class="rk"><div><p data-id="r127c3" class=""></p></div></td><td class="no"><div data-id="r127c4" class="no7">2</div></td><td data-id="r127c5" class="dr">ANGELO</td><td data-id="r127c6" class=""></td><td data-id="r127c7" class="ib"></td><td data-id="r127c8" class="in"></td><td data-id="r127c9" class="in"></td></tr></tbody> ⏎ msg|| ⏎ 
@@ -510,3 +368,103 @@ r143c2|su| ⏎
 r143c3||3 ⏎ r143c6|ti|41.627 ⏎ r143c7|ib|41.627 ⏎ r143c8|in|0.456 ⏎ r143c9|in|4 ⏎ r140c3||4 ⏎ r144c3||5 ⏎ r141c3||6 ⏎ r145c3||7 ⏎ r140|#|4 ⏎ r141|#|6 ⏎ r143|*|41627| ⏎ r143|#|3 ⏎ r144|#|5 ⏎ r145|#|7 ⏎ 
 r144c1|gm| ⏎ 
 r144c2|sr| ⏎ r144c3||4 ⏎ r144c6|ti|41.770 ⏎ r144c7|ib|41.770 ⏎ r144c8|in|0.599 ⏎ r144c9|in|4 ⏎ r140c3||5 ⏎ r141c1|gf| ⏎ r140|#|5 ⏎ r144|*|41770| ⏎ r144|#|4 ⏎ 
+r140c2|sr| ⏎ 
+r140c6|tn|42.460 ⏎ r140c9|in|4 ⏎ r140|*|42085| ⏎ r141c2|sr| ⏎ r141c6|tn|42.905 ⏎ r141c9|in|4 ⏎ r141|*|42592| ⏎ 
+r145c2|sr| ⏎ r145c6|tn|42.870 ⏎ r145c9|in|4 ⏎ r145|*|42601| ⏎ 
+r147c2|in| ⏎ 
+dyn1|countdown|420776 ⏎ r146c1|gm| ⏎ 
+r146c2|su| ⏎ r146c3||7 ⏎ r146c6|ti|42.589 ⏎ r146c7|ib|42.589 ⏎ r146c8|in|1.418 ⏎ r146c9|in|4 ⏎ r145c3||8 ⏎ r150c1|gl| ⏎ r150c3||9 ⏎ r145|#|8 ⏎ r146|*|42589| ⏎ r146|#|7 ⏎ r150|#|9 ⏎ 
+r142c2|in| ⏎ 
+r143c2|in| ⏎ 
+r144c2|in| ⏎ 
+r140c2|in| ⏎ r150c2|sr| ⏎ r150c6|tn|42.953 ⏎ r150c9|in|4 ⏎ r150|*|42926| ⏎ 
+r149c2|sr| ⏎ r149c6|tn|43.382 ⏎ r149c9|in|4 ⏎ r149|*|43339| ⏎ r141c2|in| ⏎ 
+r145c2|in| ⏎ 
+r151c2|sr| ⏎ r151c6|ti|43.678 ⏎ r151c7|ib|43.678 ⏎ r151c8|in|2.507 ⏎ r151c9|in|4 ⏎ r151|*|43678| ⏎ 
+r146c2|in| ⏎ 
+r151c1|gm| ⏎ r148c1|gl| ⏎ r148c2|sr| ⏎ r148c6|ti|43.768 ⏎ r148c7|ib|43.768 ⏎ r148c8|in|2.597 ⏎ r148c9|in|4 ⏎ r148|*|43768| ⏎ 
+r150c2|in| ⏎ 
+r149c2|in| ⏎ 
+r151c2|in| ⏎ 
+r148c2|in| ⏎ 
+dyn1|countdown|390151 ⏎ 
+r147c2|sr| ⏎ 
+r147c6|tb|41.112 ⏎ r147c7|ib|41.112 ⏎ r147c9|in|5 ⏎ r142c8|in|0.230 ⏎ r143c8|in|0.515 ⏎ r144c8|in|0.658 ⏎ r140c8|in|0.973 ⏎ r141c8|in|1.437 ⏎ r146c8|in|1.477 ⏎ r145c8|in|1.489 ⏎ r150c8|in|1.814 ⏎ r149c8|in|2.227 ⏎ r151c8|in|2.566 ⏎ r148c8|in|2.656 ⏎ r147|*|41112| ⏎ 
+r142c2|sr| ⏎ 
+r142c6|ti|41.186 ⏎ r142c7|ib|41.186 ⏎ r142c8|in|0.074 ⏎ r142c9|in|5 ⏎ r142|*|41186| ⏎ 
+r143c2|sr| ⏎ r143c6|ti|41.397 ⏎ r143c7|ib|41.397 ⏎ r143c8|in|0.285 ⏎ r143c9|in|5 ⏎ r143|*|41397| ⏎ 
+r144c2|sr| ⏎ r144c6|ti|41.714 ⏎ r144c7|ib|41.714 ⏎ r144c8|in|0.602 ⏎ r144c9|in|5 ⏎ r144|*|41714| ⏎ 
+r140c1|gm| ⏎ 
+r140c2|su| ⏎ r140c3||3 ⏎ r140c6|ti|41.273 ⏎ r140c7|ib|41.273 ⏎ r140c8|in|0.161 ⏎ r140c9|in|5 ⏎ r143c3||4 ⏎ r144c1|gl| ⏎ r144c3||5 ⏎ r140|*|41273| ⏎ r140|#|3 ⏎ r143|#|4 ⏎ r144|#|5 ⏎ 
+r144c1|gm| ⏎ 
+r141c1|gl| ⏎ r141c2|sr| ⏎ r141c6|ti|41.888 ⏎ r141c7|ib|41.888 ⏎ r141c8|in|0.776 ⏎ r141c9|in|5 ⏎ r146c1|gf| ⏎ r141|*|41888| ⏎ 
+r145c2|sr| ⏎ r145c6|tn|42.647 ⏎ r145c9|in|5 ⏎ r145|*|42624| ⏎ 
+r147c2|in| ⏎ 
+r146c2|sr| ⏎ 
+r146c6|ti|42.284 ⏎ r146c7|ib|42.284 ⏎ r146c8|in|1.172 ⏎ r146c9|in|5 ⏎ r146|*|42284| ⏎ r142c2|in| ⏎ 
+r143c2|in| ⏎ 
+r144c2|in| ⏎ 
+r140c2|in| ⏎ 
+r141c2|in| ⏎ 
+r149c2|sr| ⏎ r149c6|ti|43.294 ⏎ r149c7|ib|43.294 ⏎ r149c8|in|2.182 ⏎ r149c9|in|5 ⏎ r149|*|43294| ⏎ 
+r150c2|sr| ⏎ 
+r150c6|tn|43.995 ⏎ r150c9|in|5 ⏎ r150|*|42939| ⏎ 
+r145c2|in| ⏎ 
+r146c2|in| ⏎ 
+r151c2|sr| ⏎ r151c6|tn|44.513 ⏎ r151c9|in|5 ⏎ r151|*|43678| ⏎ 
+r148c1|gm| ⏎ r148c2|su| ⏎ r148c3||11 ⏎ r148c6|ti|43.497 ⏎ r148c7|ib|43.497 ⏎ r148c8|in|2.385 ⏎ r148c9|in|5 ⏎ r151c1|gl| ⏎ r151c3||12 ⏎ r148|*|43497| ⏎ r148|#|11 ⏎ r151|#|12 ⏎ 
+r149c2|in| ⏎ 
+r150c2|in| ⏎ 
+dyn1|countdown|360519 ⏎ 
+r151c2|in| ⏎ 
+r148c2|in| ⏎ 
+r147c2|sr| ⏎ r147c6|tb|41.111 ⏎ r147c7|ib|41.111 ⏎ r147c9|in|6 ⏎ r142c8|in|0.075 ⏎ r140c8|in|0.162 ⏎ r143c8|in|0.286 ⏎ r144c8|in|0.603 ⏎ r141c8|in|0.777 ⏎ r146c8|in|1.173 ⏎ r145c8|in|1.490 ⏎ r150c8|in|1.815 ⏎ r149c8|in|2.183 ⏎ r148c8|in|2.386 ⏎ r151c8|in|2.567 ⏎ r147|*|41111| ⏎ 
+r142c2|sr| ⏎ r142c6|tn|41.278 ⏎ r142c9|in|6 ⏎ r142|*|41186| ⏎ 
+r143c2|sr| ⏎ r143c6|tn|41.424 ⏎ r143c9|in|6 ⏎ r143|*|41397| ⏎ 
+r144c2|sr| ⏎ r144c6|tn|41.864 ⏎ r144c9|in|6 ⏎ r144|*|41714| ⏎ 
+r140c2|sr| ⏎ r140c6|tn|41.617 ⏎ r140c9|in|6 ⏎ r140|*|41273| ⏎ 
+r141c1|gm| ⏎ 
+r141c2|su| ⏎ r141c3||5 ⏎ r141c6|ti|41.680 ⏎ r141c7|ib|41.680 ⏎ r141c8|in|0.569 ⏎ r141c9|in|6 ⏎ r144c1|gl| ⏎ r144c3||6 ⏎ r141|*|41680| ⏎ r141|#|5 ⏎ r144|#|6 ⏎ 
+r147c2|in| ⏎ r144c1|gm| ⏎ 
+r145c1|gl| ⏎ r145c2|su| ⏎ r145c3||7 ⏎ r145c6|ti|42.051 ⏎ r145c7|ib|42.051 ⏎ r145c8|in|0.940 ⏎ r145c9|in|6 ⏎ r146c3||8 ⏎ r145|*|42051| ⏎ r145|#|7 ⏎ r146|#|8 ⏎ 
+r142c2|in| ⏎ 
+r143c2|in| ⏎ 
+r146c2|sr| ⏎ r146c6|tn|43.725 ⏎ r146c9|in|6 ⏎ r146|*|42284| ⏎ 
+r144c2|in| ⏎ 
+r140c2|in| ⏎ 
+r141c2|in| ⏎ 
+r149c2|su| ⏎ 
+r149c3||8 ⏎ r149c6|ti|42.245 ⏎ r149c7|ib|42.245 ⏎ r149c8|in|1.134 ⏎ r149c9|in|6 ⏎ r146c1|gm| ⏎ r146c3||9 ⏎ r150c3||10 ⏎ r148c1|gf| ⏎ r146|#|9 ⏎ r149|*|42245| ⏎ r149|#|8 ⏎ r150|#|10 ⏎ 
+r150c2|sr| ⏎ r150c6|ti|42.572 ⏎ r150c7|ib|42.572 ⏎ r150c8|in|1.461 ⏎ r150c9|in|6 ⏎ r150|*|42572| ⏎ 
+dyn1|countdown|330542 ⏎ 
+r145c2|in| ⏎ 
+r146c2|in| ⏎ 
+r151c2|sr| ⏎ r151c6|tn|43.892 ⏎ r151c9|in|6 ⏎ r151|*|43785| ⏎ 
+r148c2|sr| ⏎ 
+r148c6|tn|43.875 ⏎ r148c9|in|6 ⏎ r148|*|43497| ⏎ 
+r149c2|in| ⏎ 
+r150c2|in| ⏎ 
+r151c2|in| ⏎ 
+r148c2|in| ⏎ 
+r147c2|sr| ⏎ r147c6|tb|40.851 ⏎ r147c7|ib|40.851 ⏎ r147c9|in|7 ⏎ r142c8|in|0.335 ⏎ r140c8|in|0.422 ⏎ r143c8|in|0.546 ⏎ r141c8|in|0.829 ⏎ r144c1|gl| ⏎ r144c8|in|0.863 ⏎ r145c1|gf| ⏎ r145c8|in|1.200 ⏎ r149c1|gm| ⏎ r149c8|in|1.394 ⏎ r146c8|in|1.433 ⏎ r150c8|in|1.721 ⏎ r148c8|in|2.646 ⏎ r151c8|in|2.827 ⏎ r147|*|40851| ⏎ 
+r142c2|sr| ⏎ r142c6|ti|41.165 ⏎ r142c7|ib|41.165 ⏎ r142c8|in|0.314 ⏎ r142c9|in|7 ⏎ r142|*|41165| ⏎ 
+r143c2|sr| ⏎ 
+r143c6|tn|41.506 ⏎ r143c9|in|7 ⏎ r143|*|41410| ⏎ 
+r140c2|sr| ⏎ r140c6|tn|42.321 ⏎ r140c9|in|7 ⏎ r144c2|sr| ⏎ r144c6|tn|42.833 ⏎ r144c9|in|7 ⏎ r140|*|41446| ⏎ r144|*|41789| ⏎ 
+r141c2|sr| ⏎ r141c6|tn|41.854 ⏎ r141c9|in|7 ⏎ r141|*|41680| ⏎ 
+dyn1|countdown|300323 ⏎ 
+r147c2|in| ⏎ 
+r145c2|sr| ⏎ r145c6|tn|42.165 ⏎ r145c9|in|7 ⏎ r145|*|42051| ⏎ 
+r142c2|in| ⏎ 
+r143c2|in| ⏎ 
+r146c1|gf| ⏎ r146c2|su| ⏎ r146c3||7 ⏎ r146c6|ti|41.954 ⏎ r146c7|ib|41.954 ⏎ r146c8|in|1.103 ⏎ r146c9|in|7 ⏎ r145c1|gm| ⏎ r145c3||8 ⏎ r149c3||9 ⏎ r145|#|8 ⏎ r146|*|41954| ⏎ r146|#|7 ⏎ r149|#|9 ⏎ 
+r140c2|in| ⏎ 
+r144c2|in| ⏎ 
+r141c2|in| ⏎ 
+r149c2|sr| ⏎ 
+r149c6|tn|42.274 ⏎ r149c9|in|7 ⏎ r149|*|42245| ⏎ 
+r150c2|sr| ⏎ 
+r150c6|ti|42.341 ⏎ r150c7|ib|42.341 ⏎ r150c8|in|1.490 ⏎ r150c9|in|7 ⏎ r150|*|42341| ⏎ 
+r145c2|in| ⏎ 
+r146c2|in| ⏎ 
+r151c2|sr| ⏎ r151c6|ti|43.523 ⏎ r151c7|ib|43.523 ⏎ r151c8|in|2.672 ⏎ r151c9|in|7 ⏎ r151|*|43523| ⏎ 

@@ -1071,3 +1071,10 @@ init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#FF8000 !important; color
  ⏎ 
  ⏎ 
 dyn1|countdown|1167117 ⏎ 
+dyn1|countdown|1137126 ⏎ 
+dyn1|countdown|1106973 ⏎ 
+dyn1|countdown|1076884 ⏎ 
+dyn1|countdown|1046895 ⏎ 
+r40c2|sr| ⏎ 
+r40c6|tn|2:39.896 ⏎ r40|*|| ⏎ 
+r40c2|in| ⏎ 

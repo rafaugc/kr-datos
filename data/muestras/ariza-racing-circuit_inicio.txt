@@ -1101,3 +1101,12 @@ dyn1|countdown|88181 ⏎
 r39c2|sr| ⏎ r39c6|tb|57.899 ⏎ r39c7|ib|57.899 ⏎ r39c9|in|10 ⏎ r38c8|in|6.949 ⏎ r39|*|57899| ⏎ 
 dyn1|countdown|58126 ⏎ 
 r39c2|in| ⏎ 
+r38c2|sr| ⏎ 
+r38c6|tn|1:05.657 ⏎ r38c9|in|8 ⏎ r38|*|65430| ⏎ 
+r38c2|in| ⏎ 
+dyn1|countdown|28100 ⏎ 
+r39c2|sr| ⏎ r39c6|tn|58.464 ⏎ r39c9|in|11 ⏎ r39|*|57899| ⏎ 
+light|lf| ⏎ com||<p><b>17:17</b><span data-flag="chequered"></span>Llegada</p> ⏎ 
+dyn1|text| ⏎ 
+r39c2|in| ⏎ 
+r38c2|sf| ⏎ r38c6|tn|1:11.668 ⏎ r38c9|in|9 ⏎ r38|*|| ⏎ 

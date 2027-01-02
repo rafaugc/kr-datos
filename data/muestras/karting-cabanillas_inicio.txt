@@ -571,3 +571,15 @@ r46c2|sf| ⏎ r46c6|tn|1:03.576 ⏎ r46c9|in|10 ⏎ r46|*|| ⏎
  ⏎ 
  ⏎ 
  ⏎ 
+ ⏎ 
+light|lg| ⏎ com||<p><b>18:02</b><span data-flag="green"></span>Start</p> ⏎ r2682c2|sr| ⏎ r2682|*|| ⏎ dyn1|countdown|1800422 ⏎ 
+r2674c2|sr| ⏎ r2674|*|| ⏎ 
+r2680c2|sr| ⏎ 
+r2680|*|| ⏎ 
+r2682c2|in| ⏎ 
+r2679c2|sr| ⏎ 
+r2679|*|| ⏎ r2674c2|in| ⏎ 
+r2683c2|sr| ⏎ 
+r2683|*|| ⏎ r2680c2|in| ⏎ 
+r2679c2|in| ⏎ 
+r2675c2|sr| ⏎ r2675|*|| ⏎ 

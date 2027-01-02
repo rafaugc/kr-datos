@@ -292,3 +292,11 @@ init|p| ⏎ best|hide| ⏎ css|no1|border-bottom-color:#FF8000 !important; color
  ⏎ 
  ⏎ 
  ⏎ 
+ ⏎ 
+ ⏎ 
+r52c2|sr| ⏎ r52|*|| ⏎ 
+r47c2|in| ⏎ 
+r65c2|sr| ⏎ r65|*|| ⏎ 
+r62c2|in| ⏎ 
+r52c2|in| ⏎ 
+r55c2|sr| ⏎ r55|*|| ⏎ 

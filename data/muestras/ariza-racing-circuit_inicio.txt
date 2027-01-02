@@ -340,3 +340,28 @@ r3|*|| ⏎
 r1|*|| ⏎ 
 r5|*|| ⏎ 
 r2|*|| ⏎ 
+dyn1|text|Vuelta 1/12 ⏎ r4c1|gs| ⏎ r4c2|su| ⏎ r4c3||1 ⏎ r4c6|tb|55.949 ⏎ r4c7|in|Vuelta 1 ⏎ r4c8|tb|55.949 ⏎ r1|#|2 ⏎ r2|#|3 ⏎ r3|#|4 ⏎ r4|*|55949| ⏎ r4|#|1 ⏎ msg||Mejor vuelta : LUCAS PÉREZ FERREIRA - 55.949 (45.04 Km/h) ⏎ 
+r4c1|gf| ⏎ r4c6|ti|55.949 ⏎ r4c8|in|55.949 ⏎ r1c1|gl| ⏎ r1c2|sd| ⏎ r1c3||2 ⏎ r1c6|tb|55.344 ⏎ r1c7|ib|0.473 ⏎ r1c8|tb|55.344 ⏎ r1|*|55344| ⏎ msg||Mejor vuelta : ULISES GARCÍA ROBINET - 55.344 (45.53 Km/h) ⏎ 
+r1c1|gm| ⏎ r5c1|gl| ⏎ r5c2|su| ⏎ r5c3||3 ⏎ r5c6|ti|55.750 ⏎ r5c7|ib|1.199 ⏎ r5c8|in|55.750 ⏎ r2|#|4 ⏎ r3|#|5 ⏎ r5|*|55750| ⏎ r5|#|3 ⏎ 
+r2c1|gs| ⏎ 
+r2c2|sd| ⏎ r2c3||4 ⏎ r2c6|ti|57.301 ⏎ r2c7|ib|3.133 ⏎ r2c8|in|57.301 ⏎ r2|*|57301| ⏎ 
+r3c1|gs| ⏎ r3c2|sd| ⏎ r3c3||5 ⏎ r3c6|ti|1:01.723 ⏎ r3c7|ib|6.285 ⏎ r3c8|in|1:01.723 ⏎ r3|*|61723| ⏎ 
+r4c2|sr| ⏎ 
+r1c2|sr| ⏎ 
+r5c2|sr| ⏎ 
+r2c2|sr| ⏎ 
+r3c2|sr| ⏎ 
+dyn1|text|Vuelta 2/12 ⏎ r1c1|gf| ⏎ r1c2|su| ⏎ r1c3||1 ⏎ r1c6|tb|52.320 ⏎ r1c7|in|Vuelta 2 ⏎ r1c8|tb|52.320 ⏎ r4c1|gl| ⏎ r4c2|sd| ⏎ r4c3||2 ⏎ r4c7|ib| ⏎ r5c1|gs| ⏎ r5c2|in| ⏎ r5c7|ib|0.726 ⏎ r2c2|in| ⏎ r2c7|ib|2.660 ⏎ r3c2|in| ⏎ r3c7|ib|5.812 ⏎ r1|*|52320| ⏎ r1|#|1 ⏎ r4|#|2 ⏎ msg||Mejor vuelta : ULISES GARCÍA ROBINET - 52.320 (48.17 Km/h) ⏎ 
+r4c6|ti|53.219 ⏎ 
+r4c7|ib|0.426 ⏎ r4c8|in|53.219 ⏎ r4|*|53219| ⏎ 
+r4c1|gm| ⏎ r5c1|gl| ⏎ r5c2|sr| ⏎ r5c6|ti|52.406 ⏎ r5c7|ib|0.812 ⏎ r5c8|in|52.406 ⏎ r5|*|52406| ⏎ 
+r2c2|sr| ⏎ 
+r2c6|ti|54.043 ⏎ r2c7|ib|4.383 ⏎ r2c8|in|54.043 ⏎ r2|*|54043| ⏎ 
+r3c2|sr| ⏎ 
+r3c6|ti|58.445 ⏎ r3c7|ib|11.937 ⏎ r3c8|in|58.445 ⏎ r3|*|58445| ⏎ 
+r1c2|sr| ⏎ 
+r4c2|sr| ⏎ 
+dyn1|text|Vuelta 3/12 ⏎ r1c6|tb|51.965 ⏎ r1c7|in|Vuelta 3 ⏎ r1c8|tb|51.965 ⏎ r4c2|in| ⏎ r5c2|in| ⏎ r2c2|in| ⏎ r3c2|in| ⏎ r1|*|51965| ⏎ msg||Mejor vuelta : ULISES GARCÍA ROBINET - 51.965 (48.49 Km/h) ⏎ 
+r4c2|sr| ⏎ r4c6|ti|52.070 ⏎ r4c7|ib|0.531 ⏎ r4c8|in|52.070 ⏎ r4|*|52070| ⏎ 
+r5c2|sr| ⏎ r5c6|ti|52.266 ⏎ r5c7|ib|1.113 ⏎ r5c8|in|52.266 ⏎ r5|*|52266| ⏎ 
+r2c2|sr| ⏎ r2c6|ti|53.840 ⏎ r2c7|ib|6.258 ⏎ r2c8|in|53.840 ⏎ r2|*|53840| ⏎ 

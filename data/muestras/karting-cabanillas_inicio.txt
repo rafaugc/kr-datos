@@ -428,3 +428,13 @@ r17c1|gf| ⏎ r16c1|gl| ⏎ r16c2|sr| ⏎ r16c6|ti|51.302 ⏎ r16c7|ib|51.302 �
 r17c2|in| ⏎ 
 r16c2|in| ⏎ 
 dyn1|countdown|15778 ⏎ 
+r15c2|sr| ⏎ r15c6|tn|49.920 ⏎ r15c9|in|10 ⏎ r15|*|49711| ⏎ 
+light|lf| ⏎ 
+com||<p><b>13:22</b><span data-flag="chequered"></span>Llegada</p><p><b>13:12</b><span data-flag="green"></span>Start</p> ⏎ dyn1|text| ⏎ 
+r15c2|in| ⏎ 
+r17c2|sf| ⏎ r17c6|tn|52.385 ⏎ r17c9|in|11 ⏎ r17|*|| ⏎ 
+r16c2|sf| ⏎ 
+r16c6|tn|52.273 ⏎ r16c9|in|11 ⏎ r16|*|| ⏎ 
+r15c2|sf| ⏎ r15c6|tb|49.642 ⏎ r15c7|ib|49.642 ⏎ r15c9|in|11 ⏎ r17c8|in|1.532 ⏎ r16c8|in|1.660 ⏎ r15|*|| ⏎ 
+r17|*in|0 ⏎ 
+r16|*in|0 ⏎ 

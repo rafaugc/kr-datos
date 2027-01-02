@@ -1110,3 +1110,6 @@ light|lf| ⏎ com||<p><b>17:17</b><span data-flag="chequered"></span>Llegada</p>
 dyn1|text| ⏎ 
 r39c2|in| ⏎ 
 r38c2|sf| ⏎ r38c6|tn|1:11.668 ⏎ r38c9|in|9 ⏎ r38|*|| ⏎ 
+r39c2|sf| ⏎ 
+ ⏎ 
+ ⏎ 

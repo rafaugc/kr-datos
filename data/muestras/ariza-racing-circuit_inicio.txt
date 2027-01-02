@@ -518,14 +518,6 @@ r2c6|tn|55.887 ⏎ r2c7|ib|29.070 ⏎ r2|*|| ⏎
  ⏎ 
  ⏎ 
  ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
- ⏎ 
 init|p| ⏎ best|hide| ⏎ css|no6|border-bottom-color:#000000 !important; color:#FFFFFF !important; ⏎ css|no2|border-bottom-color:#0000FF !important; color:#FFFFFF !important; ⏎ css|no5|border-bottom-color:#FFFF00 !important; color:#000000 !important; ⏎ css|no7|border-bottom-color:#FF0000 !important; color:#FFFFFF !important; ⏎ css|no8|border-bottom-color:#FF8000 !important; color:#FFFFFF !important; ⏎ css|no9|border-bottom-color:#00FF00 !important; color:#000000 !important; ⏎ css|no10|border-bottom-color:#FF00FF !important; color:#FFFFFF !important; ⏎ css|no1|border-bottom-color:#00FFFF !important; color:#000000 !important; ⏎ css|no3|border-bottom-color:#FF8000 !important; color:#FFFFFF !important; ⏎ css|no4|border-bottom-color:#00FF00 !important; color:#000000 !important; ⏎ css|pena1|color:#f00; font-size:11px; font-weight: bold; text-align:center; ⏎ effects||Mostrar Efectos ⏎ comments||Comentarios ⏎ title1|| ⏎ title2||Sesión 17 ⏎ dyn1|text|00:12:00 ⏎ light|lr| ⏎ wth1|| ⏎ wth2|| ⏎ wth3|| ⏎ track||Pista Principal (700m) ⏎ com|| ⏎ grid||<tbody><tr data-id="r0" class="head" data-pos="0"><td data-id="c1" data-type="grp" data-pr="6"></td><td data-id="c2" data-type="sta" data-pr="1"></td><td data-id="c3" data-type="rk" data-pr="1">Clasif.</td><td data-id="c4" data-type="no" data-pr="1">Kart</td><td data-id="c5" data-type="dr" data-pr="1" data-width="31" data-min="16">Piloto</td><td data-id="c6" data-type="llp" data-pr="2" data-width="22" data-min="7">Última vuelta</td><td data-id="c7" data-type="blp" data-pr="1" data-width="22" data-min="7">Mejor vuelta</td><td data-id="c8" data-type="gap" data-pr="4" data-width="15" data-min="7">Gap</td><td data-id="c9" data-type="tlp" data-pr="5" data-width="8" data-min="4">Vueltas</td></tr><tr data-id="r22" data-pos="1"><td data-id="r22c1" class="in"></td><td data-id="r22c2" class="in"></td><td class="rk"><div><p data-id="r22c3" class=""></p></div></td><td class="no"><div data-id="r22c4" class="no10">9</div></td><td data-id="r22c5" class="dr">DIEGO.M</td><td data-id="r22c6" class=""></td><td data-id="r22c7" class="ib"></td><td data-id="r22c8" class="in"></td><td data-id="r22c9" class="in"></td></tr><tr data-id="r23" data-pos="2"><td data-id="r23c1" class="in"></td><td data-id="r23c2" class="in"></td><td class="rk"><div><p data-id="r23c3" class=""></p></div></td><td class="no"><div data-id="r23c4" class="no10">17</div></td><td data-id="r23c5" class="dr">NACHO.M</td><td data-id="r23c6" class=""></td><td data-id="r23c7" class="ib"></td><td data-id="r23c8" class="in"></td><td data-id="r23c9" class="in"></td></tr><tr data-id="r24" data-pos="3"><td data-id="r24c1" class="in"></td><td data-id="r24c2" class="in"></td><td class="rk"><div><p data-id="r24c3" class=""></p></div></td><td class="no"><div data-id="r24c4" class="no10">14</div></td><td data-id="r24c5" class="dr">POPOTE</td><td data-id="r24c6" class=""></td><td data-id="r24c7" class="ib"></td><td data-id="r24c8" class="in"></td><td data-id="r24c9" class="in"></td></tr><tr data-id="r25" data-pos="4"><td data-id="r25c1" class="in"></td><td data-id="r25c2" class="in"></td><td class="rk"><div><p data-id="r25c3" class=""></p></div></td><td class="no"><div data-id="r25c4" class="no10">6</div></td><td data-id="r25c5" class="dr">ADRI_011</td><td data-id="r25c6" class=""></td><td data-id="r25c7" class="ib"></td><td data-id="r25c8" class="in"></td><td data-id="r25c9" class="in"></td></tr></tbody> ⏎ msg|| ⏎ 
  ⏎ 
 light|lg| ⏎ 
@@ -590,8 +582,28 @@ r22c6|tb|47.925 ⏎ r22c7|ib|47.925 ⏎ r22c9|in|5 ⏎ r23c8|in|2.649 ⏎ r25c8|
 r23c2|sr| ⏎ r23c6|tn|58.293 ⏎ r23c9|in|5 ⏎ r23|*|50574| ⏎ 
 dyn1|countdown|449811 ⏎ 
 r22c2|in| ⏎ 
-r23c2|in| ⏎ 
 r25c2|sr| ⏎ 
 r25c6|tn|1:08.136 ⏎ r25c9|in|4 ⏎ r25|*|68114| ⏎ 
 dyn1|countdown|419740 ⏎ 
 r25c2|in| ⏎ 
+r22c2|sr| ⏎ r22c6|tb|47.739 ⏎ r22c7|ib|47.739 ⏎ r22c9|in|6 ⏎ r23c8|in|2.835 ⏎ r25c8|in|20.375 ⏎ r24c8|in|23.429 ⏎ r22|*|47739| ⏎ 
+r24c2|sr| ⏎ r24c6|ti|1:11.110 ⏎ r24c7|ib|1:11.110 ⏎ r24c8|in|23.371 ⏎ r24c9|in|4 ⏎ r24|*|71110| ⏎ 
+r22c2|in| ⏎ 
+r23c2|sr| ⏎ 
+r23c6|tn|56.528 ⏎ r23c9|in|6 ⏎ r23|*|53574| ⏎ 
+r24c2|in| ⏎ 
+dyn1|countdown|389568 ⏎ 
+r23c2|in| ⏎ 
+dyn1|countdown|359565 ⏎ 
+r22c2|sr| ⏎ 
+r22c6|tn|48.761 ⏎ r22c9|in|7 ⏎ r22|*|47739| ⏎ 
+r22c2|in| ⏎ 
+r25c2|sr| ⏎ 
+r25c6|tn|1:17.938 ⏎ r25c9|in|5 ⏎ r25|*|68125| ⏎ 
+r23c2|sr| ⏎ r23c6|tn|52.000 ⏎ r23c9|in|7 ⏎ r23|*|51600| ⏎ 
+r24c2|su| ⏎ 
+r24c3||3 ⏎ r24c6|ti|1:06.230 ⏎ r24c7|ib|1:06.230 ⏎ r24c8|in|18.491 ⏎ r24c9|in|5 ⏎ r25c3||4 ⏎ r24|*|66230| ⏎ r24|#|3 ⏎ r25|#|4 ⏎ 
+r25c2|in| ⏎ 
+r23c2|in| ⏎ 
+dyn1|countdown|329452 ⏎ 
+r24c2|in| ⏎ 

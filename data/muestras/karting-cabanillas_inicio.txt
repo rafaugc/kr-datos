@@ -865,3 +865,8 @@ r36c2|si| ⏎
 r36|*in|0 ⏎ 
 dyn1|countdown|7951692 ⏎ 
 r36c2|so| ⏎ r36c6|tn|27.015 ⏎ r36c9|in|11 ⏎ r36|*out|0 ⏎ 
+dyn1|countdown|7921600 ⏎ 
+r36c2|si| ⏎ r36|*in|0 ⏎ 
+dyn1|countdown|7891485 ⏎ 
+dyn1|countdown|7861341 ⏎ 
+dyn1|countdown|7831300 ⏎ 

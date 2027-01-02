@@ -1087,3 +1087,10 @@ dyn1|countdown|956622 ⏎
 r40c2|sr| ⏎ r40c6|tb|51.653 ⏎ r40c7|ib|51.653 ⏎ r40c9|in|4 ⏎ r40|*|51653| ⏎ 
 dyn1|countdown|926704 ⏎ 
 r40c2|in| ⏎ 
+dyn1|countdown|896528 ⏎ 
+r40c2|sr| ⏎ r40c6|tn|56.316 ⏎ r40c9|in|5 ⏎ r40|*|51653| ⏎ 
+dyn1|countdown|866478 ⏎ 
+r40c2|in| ⏎ 
+dyn1|countdown|836401 ⏎ 
+r40c2|si| ⏎ r40|*in|0 ⏎ 
+dyn1|countdown|806366 ⏎ 

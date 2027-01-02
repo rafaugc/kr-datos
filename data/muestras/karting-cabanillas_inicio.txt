@@ -1078,3 +1078,12 @@ dyn1|countdown|1046895 ⏎
 r40c2|sr| ⏎ 
 r40c6|tn|2:39.896 ⏎ r40|*|| ⏎ 
 r40c2|in| ⏎ 
+dyn1|countdown|1016825 ⏎ 
+dyn1|countdown|986742 ⏎ 
+r40c1|gs| ⏎ 
+r40c2|su| ⏎ r40c3||1 ⏎ r40c6|tb|52.608 ⏎ r40c7|ib|52.608 ⏎ r40c9|in|3 ⏎ r40|*|52608| ⏎ 
+r40c2|in| ⏎ 
+dyn1|countdown|956622 ⏎ 
+r40c2|sr| ⏎ r40c6|tb|51.653 ⏎ r40c7|ib|51.653 ⏎ r40c9|in|4 ⏎ r40|*|51653| ⏎ 
+dyn1|countdown|926704 ⏎ 
+r40c2|in| ⏎ 

@@ -365,3 +365,16 @@ dyn1|text|Vuelta 3/12 ⏎ r1c6|tb|51.965 ⏎ r1c7|in|Vuelta 3 ⏎ r1c8|tb|51.965
 r4c2|sr| ⏎ r4c6|ti|52.070 ⏎ r4c7|ib|0.531 ⏎ r4c8|in|52.070 ⏎ r4|*|52070| ⏎ 
 r5c2|sr| ⏎ r5c6|ti|52.266 ⏎ r5c7|ib|1.113 ⏎ r5c8|in|52.266 ⏎ r5|*|52266| ⏎ 
 r2c2|sr| ⏎ r2c6|ti|53.840 ⏎ r2c7|ib|6.258 ⏎ r2c8|in|53.840 ⏎ r2|*|53840| ⏎ 
+r3c2|sr| ⏎ 
+r3c6|ti|52.059 ⏎ r3c7|ib|12.031 ⏎ r3c8|in|52.059 ⏎ r3|*|52059| ⏎ 
+dyn1|text|Vuelta 4/12 ⏎ r1c6|tb|51.125 ⏎ r1c7|in|Vuelta 4 ⏎ r1c8|tb|51.125 ⏎ r4c2|in| ⏎ r5c2|in| ⏎ r2c2|in| ⏎ r3c2|in| ⏎ r1|*|51125| ⏎ msg||Mejor vuelta : ULISES GARCÍA ROBINET - 51.125 (49.29 Km/h) ⏎ 
+r4c2|sr| ⏎ r4c6|ti|51.559 ⏎ r4c7|ib|0.965 ⏎ r4c8|in|51.559 ⏎ r4|*|51559| ⏎ 
+r5c2|sr| ⏎ r5c6|ti|51.500 ⏎ r5c7|ib|1.488 ⏎ r5c8|in|51.500 ⏎ r5|*|51500| ⏎ 
+r2c2|sr| ⏎ r2c6|ti|53.457 ⏎ r2c7|ib|8.590 ⏎ r2c8|in|53.457 ⏎ r2|*|53457| ⏎ 
+r3c2|sr| ⏎ r3c6|ti|51.973 ⏎ r3c7|ib|12.879 ⏎ r3c8|in|51.973 ⏎ r3|*|51973| ⏎ 
+dyn1|text|Vuelta 5/12 ⏎ r1c6|tn|51.168 ⏎ r1c7|in|Vuelta 5 ⏎ r4c2|in| ⏎ r5c2|in| ⏎ r2c2|in| ⏎ r3c2|in| ⏎ r1|*|51125| ⏎ 
+r1c1|gs| ⏎ r4c1|gf| ⏎ r4c2|sr| ⏎ r4c6|tn|51.980 ⏎ r4c7|ib|1.777 ⏎ r5c2|sr| ⏎ r5c6|tn|51.523 ⏎ r5c7|ib|1.843 ⏎ r4|*|51559| ⏎ r5|*|51500| ⏎ 
+r2c2|sr| ⏎ 
+r2c6|tn|53.925 ⏎ r2c7|ib|11.347 ⏎ r2|*|53457| ⏎ 
+r3c2|sr| ⏎ 
+r3c6|tn|52.164 ⏎ r3c7|ib|13.875 ⏎ r3|*|51973| ⏎ 

@@ -640,3 +640,13 @@ dyn1|countdown|12057511 ⏎
 dyn1|countdown|12027462 ⏎ 
 dyn1|countdown|11997413 ⏎ 
 dyn1|countdown|11967388 ⏎ 
+dyn1|countdown|11937229 ⏎ 
+dyn1|countdown|11907205 ⏎ 
+dyn1|countdown|11877065 ⏎ 
+dyn1|countdown|11847094 ⏎ 
+r12c2|so| ⏎ 
+r12c6|tn|31:22.026 ⏎ r12c9|in|19 ⏎ r12|*out|0 ⏎ 
+r12c2|sr| ⏎ 
+r12c6|tn|4.233 ⏎ r12c9|in|20 ⏎ r12|*|56648| ⏎ 
+r12c2|in| ⏎ 
+dyn1|countdown|11816941 ⏎ 

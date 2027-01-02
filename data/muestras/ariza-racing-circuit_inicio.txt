@@ -592,3 +592,5 @@ r20c6|tn|45.598 ⏎ r20c7|ib|16.750 ⏎ r20|*|44910| ⏎
 r12c2|sr| ⏎ r12c6|tn|45.234 ⏎ r12c7|ib|21.332 ⏎ r12|*|45113| ⏎ 
 dyn1|countdown|89848 ⏎ 
 r13c6|tb|43.316 ⏎ r13c7|in|Vuelta 12 ⏎ r13c8|tb|43.316 ⏎ r14c2|in| ⏎ r16c2|in| ⏎ r17c2|in| ⏎ r15c2|in| ⏎ r20c2|in| ⏎ r12c2|in| ⏎ r13|*|43316| ⏎ msg||Mejor vuelta : HUGO GARCIA - 43.316 (58.18 Km/h) ⏎ 
+r14c2|sr| ⏎ r14c6|ti|43.434 ⏎ r14c7|ib|4.075 ⏎ r14c8|in|43.434 ⏎ r14|*|43434| ⏎ 
+r14c1|gs| ⏎ r16c1|gs| ⏎ r16c2|sr| ⏎ r16c6|tn|43.934 ⏎ r16c7|ib|5.528 ⏎ r16|*|43871| ⏎ 

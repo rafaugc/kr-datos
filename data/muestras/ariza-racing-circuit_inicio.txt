@@ -378,3 +378,18 @@ r2c2|sr| ⏎
 r2c6|tn|53.925 ⏎ r2c7|ib|11.347 ⏎ r2|*|53457| ⏎ 
 r3c2|sr| ⏎ 
 r3c6|tn|52.164 ⏎ r3c7|ib|13.875 ⏎ r3|*|51973| ⏎ 
+dyn1|text|Vuelta 6/12 ⏎ 
+r1c6|tn|51.883 ⏎ r1c7|in|Vuelta 6 ⏎ r4c2|in| ⏎ r5c2|in| ⏎ r2c2|in| ⏎ r3c2|in| ⏎ r1|*|51146| ⏎ 
+r4c2|sr| ⏎ r4c6|tn|54.328 ⏎ r4c7|ib|4.222 ⏎ r4|*|51771| ⏎ 
+r4c1|gs| ⏎ r5c1|gs| ⏎ r5c2|sr| ⏎ r5c6|tn|57.582 ⏎ r5c7|ib|7.542 ⏎ r5|*|51511| ⏎ 
+r2c2|sr| ⏎ 
+r2c6|tn|54.625 ⏎ r2c7|ib|14.089 ⏎ r2|*|53692| ⏎ 
+r2c1|gf| ⏎ 
+r3c1|gl| ⏎ r3c2|sr| ⏎ r3c6|tn|52.875 ⏎ r3c7|ib|14.867 ⏎ r3|*|52069| ⏎ 
+dyn1|text|Vuelta 7/12 ⏎ 
+r1c6|tn|51.687 ⏎ r1c7|in|Vuelta 7 ⏎ r4c2|in| ⏎ r5c2|in| ⏎ r2c2|in| ⏎ r3c2|in| ⏎ r1|*|51417| ⏎ 
+r4c2|sr| ⏎ 
+r4c6|tn|51.731 ⏎ r4c7|ib|4.266 ⏎ r4|*|51682| ⏎ 
+r5c2|sr| ⏎ r5c6|tn|52.161 ⏎ r5c7|ib|8.016 ⏎ r5|*|51838| ⏎ 
+r3c1|gf| ⏎ r3c2|su| ⏎ r3c3||4 ⏎ r3c6|tn|54.004 ⏎ r3c7|ib|17.184 ⏎ r2c1|gl| ⏎ r2c2|sd| ⏎ r2c3||5 ⏎ r2|#|5 ⏎ r3|*|52468| ⏎ r3|#|4 ⏎ r2c6|tn|54.961 ⏎ r2c7|ib|17.363 ⏎ r2|*|54146| ⏎ 
+r3c2|sr| ⏎ r2c2|sr| ⏎ 

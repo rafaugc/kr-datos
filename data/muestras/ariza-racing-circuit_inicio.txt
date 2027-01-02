@@ -177,3 +177,29 @@ r5c2|in| ⏎
 r1c2|in| ⏎ 
 r2c2|in| ⏎ 
 dyn1|countdown|89609 ⏎ 
+r4c1|gf| ⏎ 
+r4c2|su| ⏎ r4c3||1 ⏎ r4c6|tb|51.137 ⏎ r4c7|ib|51.137 ⏎ r4c8|in| ⏎ r4c9|in|8 ⏎ r3c1|gm| ⏎ r3c3||2 ⏎ r3c6|ti|51.218 ⏎ r3c8|in|0.081 ⏎ r5c8|in|0.491 ⏎ r1c8|in|0.691 ⏎ r2c8|in|1.265 ⏎ r3|#|2 ⏎ r4|*|51137| ⏎ r4|#|1 ⏎ 
+r3c1|gf| ⏎ 
+r3c2|sr| ⏎ r3c3||1 ⏎ r3c6|tb|51.059 ⏎ r3c7|ib|51.059 ⏎ r3c8|in| ⏎ r3c9|in|8 ⏎ r4c1|gm| ⏎ r4c2|sr| ⏎ r4c3||2 ⏎ r4c6|ti|51.137 ⏎ r4c8|in|0.078 ⏎ r5c8|in|0.569 ⏎ r1c8|in|0.769 ⏎ r2c8|in|1.343 ⏎ r3|*|51059| ⏎ r3|#|1 ⏎ r4|#|2 ⏎ 
+dyn1|countdown|59542 ⏎ r5c2|sr| ⏎ r5c6|tn|52.008 ⏎ r5c9|in|8 ⏎ r5|*|51628| ⏎ 
+r1c2|sr| ⏎ r1c6|tn|51.832 ⏎ r1c9|in|8 ⏎ r1|*|51830| ⏎ 
+r4c2|in| ⏎ 
+r3c2|in| ⏎ 
+r2c2|sr| ⏎ 
+r2c6|tn|52.918 ⏎ r2c9|in|8 ⏎ r2|*|52662| ⏎ r5c2|in| ⏎ 
+r1c2|in| ⏎ 
+r2c2|in| ⏎ 
+dyn1|countdown|29465 ⏎ 
+r4c2|sr| ⏎ r4c6|tn|51.195 ⏎ r4c9|in|9 ⏎ r4|*|51137| ⏎ 
+r3c2|sr| ⏎ 
+r3c6|tn|51.492 ⏎ r3c9|in|9 ⏎ r3|*|51059| ⏎ 
+r5c2|sr| ⏎ 
+r5c6|tn|52.016 ⏎ r5c9|in|9 ⏎ r5|*|51819| ⏎ 
+r1c2|sr| ⏎ r1c6|tn|52.203 ⏎ r1c9|in|9 ⏎ r1|*|51830| ⏎ 
+r4c2|in| ⏎ 
+r3c2|in| ⏎ 
+light|lf| ⏎ 
+com||<p><b>13:17</b><span data-flag="chequered"></span>Llegada</p><p><b>13:09</b><span data-flag="green"></span>Start</p> ⏎ dyn1|text| ⏎ 
+r5c2|in| ⏎ 
+r2c2|sf| ⏎ r2c6|tn|52.617 ⏎ r2c9|in|9 ⏎ r2|*|| ⏎ 
+r1c2|in| ⏎ 

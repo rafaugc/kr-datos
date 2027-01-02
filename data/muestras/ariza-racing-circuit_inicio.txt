@@ -203,3 +203,10 @@ com||<p><b>13:17</b><span data-flag="chequered"></span>Llegada</p><p><b>13:09</b
 r5c2|in| ⏎ 
 r2c2|sf| ⏎ r2c6|tn|52.617 ⏎ r2c9|in|9 ⏎ r2|*|| ⏎ 
 r1c2|in| ⏎ 
+r4c2|sf| ⏎ r4c6|tn|51.203 ⏎ r4c9|in|10 ⏎ r4|*|| ⏎ 
+r3c2|sf| ⏎ 
+r3c6|tn|51.149 ⏎ r3c9|in|10 ⏎ r3|*|| ⏎ 
+r5c2|sf| ⏎ r5c6|tn|51.890 ⏎ r5c9|in|10 ⏎ r5|*|| ⏎ 
+r1c2|sf| ⏎ 
+r1c6|ti|51.657 ⏎ r1c7|ib|51.657 ⏎ r1c8|in|0.598 ⏎ r1c9|in|10 ⏎ r1|*|| ⏎ 
+ ⏎ 

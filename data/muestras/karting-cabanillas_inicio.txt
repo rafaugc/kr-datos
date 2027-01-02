@@ -525,3 +525,9 @@ r23c2|ss| ⏎
 r28c2|sr| ⏎ r28c6|tn|1:51.148 ⏎ r28c9|in|9 ⏎ r28|*|52811| ⏎ 
 r30c2|ss| ⏎ 
 dyn1|countdown|3277 ⏎ 
+light|lf| ⏎ com||<p><b>13:42</b><span data-flag="chequered"></span>Llegada</p><p><b>13:32</b><span data-flag="green"></span>Start</p> ⏎ r30c2|sf| ⏎ r29c2|sf| ⏎ r23c2|sf| ⏎ 
+dyn1|text| ⏎ 
+r28c2|in| ⏎ 
+r23c6|tn|2:10.920 ⏎ r23c9|in|8 ⏎ r23|*|| ⏎ 
+ ⏎ 
+r28c2|sf| ⏎ 

@@ -244,3 +244,26 @@ r2c6|ti|52.383 ⏎
 r2c7|ib|6.140 ⏎ r2c8|in|52.383 ⏎ r2|*|52383| ⏎ 
 r1c2|sr| ⏎ 
 r2c2|sr| ⏎ 
+dyn1|text|Vuelta 4/12 ⏎ r4c6|tb|50.527 ⏎ r4c7|in|Vuelta 4 ⏎ r4c8|tb|50.527 ⏎ r3c2|in| ⏎ r5c2|in| ⏎ r1c2|in| ⏎ r2c2|in| ⏎ r4|*|50527| ⏎ msg||Mejor vuelta : LUCAS PÉREZ FERREIRA - 50.527 (49.87 Km/h) ⏎ 
+r3c2|sr| ⏎ 
+r3c6|tn|51.660 ⏎ r3c7|ib|3.859 ⏎ r3|*|51381| ⏎ 
+r5c2|sr| ⏎ 
+r5c6|ti|51.305 ⏎ r5c7|ib|4.465 ⏎ r5c8|in|51.305 ⏎ r5|*|51305| ⏎ 
+r1c2|sr| ⏎ r1c6|ti|51.684 ⏎ r1c7|ib|6.797 ⏎ r1c8|in|51.684 ⏎ r1|*|51684| ⏎ 
+r2c2|sr| ⏎ 
+r2c6|ti|51.903 ⏎ r2c7|ib|7.516 ⏎ r2c8|in|51.903 ⏎ r2|*|51903| ⏎ 
+dyn1|text|Vuelta 5/12 ⏎ r4c6|tn|50.769 ⏎ r4c7|in|Vuelta 5 ⏎ r3c2|in| ⏎ r5c2|in| ⏎ r1c2|in| ⏎ r2c2|in| ⏎ r4|*|50527| ⏎ 
+r3c2|sr| ⏎ r3c6|tn|51.407 ⏎ r3c7|ib|4.497 ⏎ r3|*|51378| ⏎ 
+r5c2|sr| ⏎ 
+r5c6|ti|51.273 ⏎ r5c7|ib|4.969 ⏎ r5c8|in|51.273 ⏎ r5|*|51273| ⏎ 
+r1c2|sr| ⏎ r1c6|tn|51.707 ⏎ r1c7|ib|7.735 ⏎ r1|*|51684| ⏎ 
+r2c2|sr| ⏎ 
+r2c6|ti|51.668 ⏎ r2c7|ib|8.415 ⏎ r2c8|in|51.668 ⏎ r2|*|51668| ⏎ 
+dyn1|text|Vuelta 6/12 ⏎ r4c6|tb|50.520 ⏎ r4c7|in|Vuelta 6 ⏎ r4c8|tb|50.520 ⏎ r3c2|in| ⏎ r5c2|in| ⏎ r1c2|in| ⏎ r2c2|in| ⏎ r4|*|50520| ⏎ msg||Mejor vuelta : LUCAS PÉREZ FERREIRA - 50.520 (49.88 Km/h) ⏎ 
+r3c2|sr| ⏎ r3c6|ti|50.738 ⏎ r3c7|ib|4.715 ⏎ r3c8|in|50.738 ⏎ r3|*|50738| ⏎ 
+r3c1|gs| ⏎ 
+r5c1|gs| ⏎ r5c2|sr| ⏎ r5c6|tn|51.391 ⏎ r5c7|ib|5.840 ⏎ r5|*|51273| ⏎ 
+r1c2|sr| ⏎ 
+r1c6|tn|51.773 ⏎ r1c7|ib|8.988 ⏎ r1|*|51695| ⏎ 
+r2c2|sr| ⏎ 
+r2c6|tn|51.886 ⏎ r2c7|ib|9.781 ⏎ r2|*|51668| ⏎ 

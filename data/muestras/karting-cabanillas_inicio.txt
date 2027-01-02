@@ -992,3 +992,13 @@ r36c2|in| ⏎
 dyn1|countdown|6630990 ⏎ 
 r36c2|sr| ⏎ 
 r36c6|tn|51.066 ⏎ r36c9|in|29 ⏎ r36|*|49740| ⏎ 
+r36c2|in| ⏎ 
+dyn1|countdown|6600863 ⏎ 
+dyn1|countdown|6570866 ⏎ 
+r36c2|sr| ⏎ r36c6|tn|49.822 ⏎ r36c9|in|30 ⏎ r36|*|49422| ⏎ 
+r36c2|in| ⏎ 
+dyn1|countdown|6540815 ⏎ 
+dyn1|countdown|6510701 ⏎ 
+r36c2|sr| ⏎ 
+r36c6|tn|1:05.448 ⏎ r36c9|in|31 ⏎ r36|*|49679| ⏎ 
+r36c2|in| ⏎ 

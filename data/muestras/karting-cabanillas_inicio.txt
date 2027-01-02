@@ -982,3 +982,13 @@ dyn1|countdown|6751338 ⏎
 r37c2|si| ⏎ r37|*in|0 ⏎ 
 r12c2|si| ⏎ 
 r12|*in|0 ⏎ 
+dyn1|countdown|6721262 ⏎ 
+r36c2|sr| ⏎ r36c6|tn|48.394 ⏎ r36c9|in|27 ⏎ r36|*|48394| ⏎ 
+r36c2|in| ⏎ 
+dyn1|countdown|6691105 ⏎ 
+r36c2|sr| ⏎ r36c6|tn|55.895 ⏎ r36c9|in|28 ⏎ r36|*|48394| ⏎ 
+dyn1|countdown|6661062 ⏎ 
+r36c2|in| ⏎ 
+dyn1|countdown|6630990 ⏎ 
+r36c2|sr| ⏎ 
+r36c6|tn|51.066 ⏎ r36c9|in|29 ⏎ r36|*|49740| ⏎ 

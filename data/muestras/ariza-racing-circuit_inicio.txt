@@ -281,3 +281,19 @@ r5c2|sr| ⏎ r5c6|tn|51.313 ⏎ r5c7|ib|7.254 ⏎ r5|*|51199| ⏎
 r1c2|sr| ⏎ r1c6|tn|51.492 ⏎ r1c7|ib|10.855 ⏎ r1|*|51473| ⏎ 
 r2c2|sr| ⏎ 
 r2c6|tn|52.203 ⏎ r2c7|ib|13.000 ⏎ r2|*|51939| ⏎ 
+dyn1|text|Vuelta 9/12 ⏎ r4c6|tn|51.214 ⏎ r4c7|in|Vuelta 9 ⏎ r3c2|in| ⏎ r5c2|in| ⏎ r1c2|in| ⏎ r2c2|in| ⏎ r4|*|50544| ⏎ 
+r3c2|sr| ⏎ r3c6|tn|51.555 ⏎ r3c7|ib|6.032 ⏎ r3|*|51031| ⏎ 
+r5c2|sr| ⏎ 
+r5c6|tn|51.562 ⏎ r5c7|ib|7.602 ⏎ r5|*|51256| ⏎ 
+r1c2|sr| ⏎ 
+r1c6|tn|52.379 ⏎ r1c7|ib|12.020 ⏎ r1|*|51482| ⏎ 
+r2c2|sr| ⏎ r2c6|tn|52.683 ⏎ r2c7|ib|14.469 ⏎ r2|*|52073| ⏎ 
+dyn1|text|Vuelta 10/12 ⏎ 
+r4c6|tn|51.551 ⏎ r4c7|in|Vuelta 10 ⏎ r3c2|in| ⏎ r5c2|in| ⏎ r1c2|in| ⏎ r2c2|in| ⏎ r4|*|50881| ⏎ 
+r3c2|sr| ⏎ 
+r3c6|tn|50.933 ⏎ r3c7|ib|5.414 ⏎ r3|*|50883| ⏎ 
+r5c2|sr| ⏎ 
+r5c6|tn|51.648 ⏎ r5c7|ib|7.699 ⏎ r5|*|51406| ⏎ 
+r1c2|sr| ⏎ r1c6|tn|51.574 ⏎ r1c7|ib|12.043 ⏎ r1|*|51528| ⏎ 
+r2c2|sr| ⏎ r2c6|tn|52.719 ⏎ r2c7|ib|15.637 ⏎ r2|*|52397| ⏎ 
+dyn1|text|Vuelta 11/12 ⏎ r4c6|tn|50.567 ⏎ r4c7|in|Vuelta 11 ⏎ r3c2|in| ⏎ r5c2|in| ⏎ r1c2|in| ⏎ r2c2|in| ⏎ r4|*|50563| ⏎ 

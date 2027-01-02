@@ -549,3 +549,8 @@ r10933|*|| ⏎
 r10797|*|| ⏎ 
 dyn1|countdown|870340 ⏎ 
 dyn1|countdown|840254 ⏎ 
+light|lr| ⏎ r10810c10|in| ⏎ r10840c10|in| ⏎ r10935c10|in| ⏎ r10818c10|in| ⏎ r10842c10|in| ⏎ r10836c10|in| ⏎ r10827c10|in| ⏎ r10937c10|in| ⏎ r10794c10|in| ⏎ r10817c10|in| ⏎ r10804c10|in| ⏎ r10814c10|in| ⏎ r10834c10|in| ⏎ r10839c10|in| ⏎ r10795c10|in| ⏎ r10800c10|in| ⏎ r10802c10|in| ⏎ r10813c10|in| ⏎ r10793c10|in| ⏎ r10936c10|in| ⏎ r10933c10|in| ⏎ r10797c10|in| ⏎ 
+light|lg| ⏎ com||<p><b>17:21</b><span data-flag="green"></span>Start</p><p><b>17:20</b><span data-flag="green"></span>Start</p> ⏎ r10810c10|in|0:00 ⏎ r10840c10|in|0:00 ⏎ r10935c10|in|0:00 ⏎ r10818c10|in|0:00 ⏎ r10842c10|in|0:00 ⏎ r10836c10|in|0:00 ⏎ r10827c10|in|0:00 ⏎ r10937c10|in|0:00 ⏎ r10794c10|in|0:00 ⏎ r10817c10|in|0:00 ⏎ r10804c10|in|0:00 ⏎ r10814c10|in|0:00 ⏎ r10834c10|in|0:00 ⏎ r10839c10|in|0:00 ⏎ r10795c10|in|0:00 ⏎ r10800c10|in|0:00 ⏎ r10802c10|in|0:00 ⏎ r10813c10|in|0:00 ⏎ r10793c10|in|0:00 ⏎ r10936c10|in|0:00 ⏎ r10933c10|in|0:00 ⏎ r10797c10|in|0:00 ⏎ dyn1|countdown|900880 ⏎ 
+light|lr| ⏎ r10810c10|in| ⏎ r10840c10|in| ⏎ r10935c10|in| ⏎ r10818c10|in| ⏎ r10842c10|in| ⏎ r10836c10|in| ⏎ r10827c10|in| ⏎ r10937c10|in| ⏎ r10794c10|in| ⏎ r10817c10|in| ⏎ r10804c10|in| ⏎ r10814c10|in| ⏎ r10834c10|in| ⏎ r10839c10|in| ⏎ r10795c10|in| ⏎ r10800c10|in| ⏎ r10802c10|in| ⏎ r10813c10|in| ⏎ r10793c10|in| ⏎ r10936c10|in| ⏎ r10933c10|in| ⏎ r10797c10|in| ⏎ 
+dyn1|text|00:15:00 ⏎ 
+ ⏎ 
